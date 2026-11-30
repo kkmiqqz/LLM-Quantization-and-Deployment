@@ -1,0 +1,199 @@
+{
+  "status": "passed",
+  "benchmark_rows": 18,
+  "repetitions": 90,
+  "telemetry_samples": 302,
+  "expected_parameters": {
+    "n_batch": 512,
+    "n_ubatch": 128,
+    "n_threads": 4,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "flash_attn": 0,
+    "n_depth": 0
+  },
+  "source_revision": "f477f795cb071baf5b8af6488378366a72034ac4",
+  "limitations": [
+    "Jetson binary reports unknown build: source revision is retained in environment.txt.",
+    "GGUF file checksums are not present in these result archives; equal tensor sizes are not a byte-identity proof.",
+    "Telemetry covers complete mixed-phase runs; no per-stage energy, J/token or process-only RAM estimate.",
+    "Samples are within-run repetitions, not five independent process launches; no cross-device significance claim."
+  ],
+  "raw_files": [
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/bench_help.txt",
+      "bytes": 4506,
+      "sha256": "1cf79fed89021d811b15c7a6312b0ee107e79b03c52c45a445cf2529d157f549"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/environment.txt",
+      "bytes": 388,
+      "sha256": "1828290dae73b3f0f67b33bd7435c255ccfaa797812d232e095f74c501d08dc1"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/f16_bench.json",
+      "bytes": 3763,
+      "sha256": "eedd96abf75b23b6cbb4bd5538b676c771ddb1f93a7a805369563a68711e9c40"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/f16_bench.log",
+      "bytes": 493519,
+      "sha256": "46272bc5e47d364ba5dd4f26bf87c5b2ca19013d87c32b901eef973e6af32849"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/f16_end.txt",
+      "bytes": 26,
+      "sha256": "417ba385d08bcad13c33f874daf7ca49c86f10c45e7c65dadc20474eaf3b4806"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/f16_memory_before.txt",
+      "bytes": 207,
+      "sha256": "9ef193730da41c511db41ed458f9dbba59bc7bc60fe35784f47d84f17e242f32"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/f16_start.txt",
+      "bytes": 26,
+      "sha256": "248684db25de52844e3cc435383d35865c0c0c2910f012fb4e32f64c2c1b5780"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/f16_tegrastats.log",
+      "bytes": 44722,
+      "sha256": "ac805a58d8ed814392e524f612b8b49f1c0a52406a129cd1dc813eccaf16b922"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/power_mode.txt",
+      "bytes": 21,
+      "sha256": "8e27fa387f9240cfd2001e84528fc82cd275639472f875b11b1d2d0231424e42"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q4_bench.json",
+      "bytes": 3782,
+      "sha256": "e306b6d05c8fd6ea515174362194d94dd0fa3ccd19662bf8be1629788c78ee79"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q4_bench.log",
+      "bytes": 493570,
+      "sha256": "49b0052c1053622052130a121fcba2862b8d023af9b9b55ed1a3616aebd37129"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q4_end.txt",
+      "bytes": 26,
+      "sha256": "20e41cdb7132a280eac05403eb4973707c527ae6555aee529f13f63a8cb62665"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q4_memory_before.txt",
+      "bytes": 207,
+      "sha256": "e41235db3bfcad382d24e897f35bc8a7808262826de3f0203367f73fca1b2d4e"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q4_start.txt",
+      "bytes": 26,
+      "sha256": "ec79648afc93383f25af5275d55c59000f3a182907b5af63ff93ede0567e91ee"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q4_tegrastats.log",
+      "bytes": 23814,
+      "sha256": "37fe6468ff99f98b4fb836e0a9241d47f0b9322e9b78c2d01a47edfd1dac6d41"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q8_bench.json",
+      "bytes": 3759,
+      "sha256": "82ae24d6e11a536768c096ea9d59ddaddb8b08156a5d9eeadec1351ee4a33ca1"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q8_bench.log",
+      "bytes": 493519,
+      "sha256": "89b9610397e8e4bb010112e38adc078b9d16ccfcc7f6a5f850bc57e7fe0277f8"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q8_end.txt",
+      "bytes": 26,
+      "sha256": "e8f27c91c41071e2b49796766d0faacdf59023c0822e58d7a70974a67852d4a8"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q8_memory_before.txt",
+      "bytes": 207,
+      "sha256": "cc2b78f3b9e38e17e9de10181124b783016806273bf4d5466307f5906793a192"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q8_start.txt",
+      "bytes": 26,
+      "sha256": "6b9046c680c8ada9eee533b2e0b479d7d89ee5b9a599abbbc9b6ab868b34b057"
+    },
+    {
+      "platform": "jetson_orin_nx8gb",
+      "path": "results/hardware_comparison/jetson_orin_nx8gb/common_15w_20261130_134136/q8_tegrastats.log",
+      "bytes": 29007,
+      "sha256": "c7168759fb379c9b6c4c15602b3ce70a3fd8e9e7ed539965514855acd5ba259e"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/bench_help.txt",
+      "bytes": 4523,
+      "sha256": "3139053d7ed1a14d2b64f20adbce0b913ada561991c1751f00da4768ae1c3000"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/environment.txt",
+      "bytes": 1882,
+      "sha256": "3392077381ff6b060a67f6c26e97c84ad2a4b39671db58120bc64589ca75fc3a"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/f16_bench.json",
+      "bytes": 3799,
+      "sha256": "56bf8e01a2bd661d83ef5b9bbb6193188526f52ad4cc4153e14fdee2261b75ad"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/f16_bench.log",
+      "bytes": 492956,
+      "sha256": "70278613f8131d2cead00093249f5cca8657057b504b69b8ec0c23db6f4a27d0"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/q4_bench.json",
+      "bytes": 3825,
+      "sha256": "01d14a299d04762ed734f7ed99afa7bdeab8f42b153cac81f894d4d86f478b4b"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/q4_bench.log",
+      "bytes": 493008,
+      "sha256": "70d19855bc45d66332eb9a12d16d594321986131ebe25621161944f289f12f8b"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/q8_bench.json",
+      "bytes": 3802,
+      "sha256": "8cd63a64c1fc23c80960626481560f2371a56dae0ff720e1f2903f8add09a388"
+    },
+    {
+      "platform": "rtx3090",
+      "path": "results/hardware_comparison/rtx3090/run_20261130_055157/q8_bench.log",
+      "bytes": 492956,
+      "sha256": "9c80d4d7f4b2819f42062e90c11beb1fe2aacb191692fc240d1506eca2867bd9"
+    }
+  ]
+}

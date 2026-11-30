@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10-blue.svg)]()
 [![CUDA](https://img.shields.io/badge/CUDA-11.8%2F12.1-green.svg)]()
 [![Model](https://img.shields.io/badge/Model-Qwen2.5--1.5B-orange.svg)]()
-[![Hardware](https://img.shields.io/badge/Hardware-RTX%203090-red.svg)]()
+[![Hardware](https://img.shields.io/badge/Hardware-RTX%203090%20%2B%20Jetson%20Orin%20NX-red.svg)]()
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ## 🏆 核心 Benchmark 数据 (Performance Benchmarks)
 
-在控制变量的严格测试下（RTX 3090），各方案的实测性能表现如下：
+以下为 RTX 3090 上不同阶段的历史结果，各框架的输入、生成长度与计时范围不完全一致，不作为严格的跨框架加速比。新增的同配置跨硬件测试见下方 Jetson 共同基线。
 
 | 部署方案 | 推理框架 / 格式 | 权重体积 | 生成速度 | 并发吞吐 (Batch=16) | 首字延迟 (TTFT) | 适用场景 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -34,7 +34,7 @@
 
 ## 🔬 核心工程结论 (Key Findings)
 
-1. **长文本下的带宽红利**：在 Prefill 阶段，当 Prompt 长度超过 512 Token 时，Q4_K_M 模型因显著降低“内存墙（Memory Wall）”压力，计算核心利用率提升，吞吐量全面**反超原生 FP16**。
+1. **量化收益依赖阶段与配置**：新增共同基线中，PP128/PP512 均为 FP16 最快，TG64 为 Q4_K_M 最快；Q4 的生成吞吐在 Jetson 15W 上为 FP16 的 **2.06 倍**，3090 上为 **1.85 倍**。旧长文本测试的排序仅适用于其具体条件，不能泛化为“低比特 Prefill 一定更快”；当前也没有 profiler 证据定位具体瓶颈。
 2. **云端内核调优的极限反杀**：在 vLLM 中开启 `awq_marlin` 汇编级内核与 `CUDA Graph`，抵消反量化与 CPU 调度开销。AWQ 生成速度达 **714 t/s**（反超 FP16 30%）；首字延迟低至 **2.93 ms**；节省的显存转化为额外的 KV Cache Block，**并发容量提升 38%**。
 3. **跨平台交付的性能碾压**：将模型导出为静态计算图并通过 ORT 运行，消除 Python 动态图开销，速度达 **116 t/s**，是原生 PyTorch 的 **7.5 倍**。
 4. **INT8 权重无损压缩的熵边界**：结合数据压缩背景，对 Q8_0 权重实测定长索引与静态 Huffman 编码。在计入分块索引开销的前提下，Huffman 编码仍实现 **3.36%** 的存储收益，论证了 INT8 权重的有效熵极限。
@@ -42,13 +42,39 @@
 <table>
   <tr>
     <td align="center"><b>KV Cache 显存增长实测与理论对比</b></td>
-    <td align="center"><b>端侧 Prefill 吞吐量：长文本下的带宽红利</b></td>
+    <td align="center"><b>RTX 3090 历史 Prefill 曲线（配置见 Day 8）</b></td>
   </tr>
   <tr>
     <td><img src="./results/kv_memory_curve.png" width="100%"></td>
     <td><img src="./results/bench_prefill_curve.png" width="100%"></td>
   </tr>
 </table>
+
+---
+
+## Jetson 真机部署与共同基线（2026-11-30）
+
+在 Orin NX 8GB 上原生构建 CUDA 版 llama.cpp，完成 Q4 中文生成与三档 GPU 加载验收；在 RTX 3090 上补跑同配置基线。源码提交为 `f477f795cb071baf5b8af6488378366a72034ac4`，三档均确认 **29/29 层 GPU offload**。
+
+统一条件：threads=4，batch=512，microbatch=128，KV=FP16，Flash Attention 关闭，PP128/PP512/TG64 各重复 5 次；PP 和 TG 独立测试，保留全部样本。
+
+| 平台 | 模型 | PP128 / t/s | PP512 / t/s | TG64 / t/s |
+|---|---|---:|---:|---:|
+| Jetson Orin NX 8GB / 15W | FP16 | 674.06 | 772.54 | 6.26 |
+| Jetson Orin NX 8GB / 15W | Q8_0 | 553.11 | 582.16 | 10.55 |
+| Jetson Orin NX 8GB / 15W | Q4_K_M | 517.49 | 524.99 | **12.90** |
+| RTX 3090 | FP16 | 12268.33 | 12283.71 | 211.64 |
+| RTX 3090 | Q8_0 | 9824.69 | 10535.25 | 322.60 |
+| RTX 3090 | Q4_K_M | 8980.99 | 9698.34 | **391.93** |
+
+上表为均值；标准差、90 次测量、Jetson 监控与原始文件哈希均保留于 [结果目录](./results/hardware_comparison/)。这些是当前配置的平台表现，不代表各平台最优性能。
+
+![量化的阶段性收益](./results/hardware_comparison/summary/quantization_gain.png)
+
+- [Jetson Day 1：部署、排错、测量边界与结果分析](./notes/Jetson_Day01_部署验收与共同基线.md)
+- [共同基准采集脚本](./scripts/jetson/bench_common.sh) / [汇总与绘图脚本](./scripts/jetson/analyze_common.py)
+- **已完成：**GPU 部署、三档同配置基准、跨硬件对照及原始数据归档。
+- **待完成：**Q4 纯 CPU 对照、KV/历史长度、本地 HTTP 服务、持续运行与有时限的 ORT 可行性检查。基准期间的短监控不等于长期稳定性实验。
 
 ---
 

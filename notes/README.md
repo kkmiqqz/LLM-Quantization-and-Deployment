@@ -105,3 +105,7 @@
 - **《Transformer到底是个啥？一个动画彻底搞懂》**
   - [B站视频链接](https://www.bilibili.com/video/BV1Pyta66EDh)
   - **观看建议**：建议配合 Day 2 和 Day 3 的笔记观看，该系列动画极其生动地解释了神经网络、Attention、KV Cache 和 GQA 等底层逻辑，能把枯燥的数学公式具象化。
+
+## Jetson 真机实验记录
+
+- [Jetson Day 1：部署验收与 RTX 3090 共同基线](./Jetson_Day01_部署验收与共同基线.md)（2026-11-30）：完成 Orin NX 8GB GPU 部署及 FP16/Q8/Q4 跨平台基准；Q4 在 Jetson 15W 下生成 12.90 tokens/s，为同机 FP16 的 2.06 倍。包含排错、原始结果、监控、图表与分析代码；下一步为 Q4 纯 CPU 对照。

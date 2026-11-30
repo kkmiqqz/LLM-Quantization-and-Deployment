@@ -3,3 +3,6 @@ models/
 __pycache__/
 .ipynb_checkpoints/
 *.gguf
+
+# Track hardware experiment logs.
+!results/hardware_comparison/**/*.log

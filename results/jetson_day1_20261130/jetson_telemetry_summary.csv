@@ -1,0 +1,4 @@
+model,samples,sample_interval_ms,approximate_span_s,system_ram_peak_mb,system_swap_first_mb,system_swap_peak_mb,system_swap_last_mb,module_input_mean_w,module_input_peak_w,gpu_temp_first_c,gpu_temp_peak_c,cpu_temp_peak_c,window
+FP16,138,500,68.5,6558.0,915.0,1302.0,1298.0,11.949014492753625,14.497,63.593,67.312,69.718,entire run: baseline/loading/warmup/PP/TG/teardown; not decode-only
+Q8_0,90,500,44.5,5328.0,844.0,915.0,915.0,11.561722222222222,12.922,61.031,65.125,67.312,entire run: baseline/loading/warmup/PP/TG/teardown; not decode-only
+Q4_K_M,74,500,36.5,4720.0,842.0,844.0,844.0,10.026554054054053,10.612,58.875,62.25,64.531,entire run: baseline/loading/warmup/PP/TG/teardown; not decode-only
