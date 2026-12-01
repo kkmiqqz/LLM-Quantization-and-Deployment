@@ -1,0 +1,5 @@
+﻿history_tokens,output_tokens,allocated_cells,allocated_kv_mib,kib_per_cell,mean_tps,sd_tps,throughput_drop_pct,ms_per_token,source
+0,64,256,7.0,28.0,12.720597,0.049858,0.0,78.61266259751802,raw/day2_context/q4_depth.json
+512,64,768,21.0,28.0,12.721172,0.047086,-0.00452022809935837,78.60910928647141,raw/day2_context/q4_depth.json
+1024,64,1280,35.0,28.0,12.383002,0.022422,2.6539241829609095,80.75586194688493,raw/day2_context/q4_depth.json
+2048,64,2304,63.0,28.0,12.126207,0.02696,4.67265805213386,82.46601760962847,raw/day2_context/q4_depth.json

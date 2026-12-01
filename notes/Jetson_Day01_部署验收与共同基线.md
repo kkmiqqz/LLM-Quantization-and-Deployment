@@ -1,6 +1,6 @@
 # Jetson Day 1：GPU 部署与量化收益的跨平台验证
 
-> 模型：Qwen2.5-1.5B-Instruct。平台：Jetson Orin NX 8GB、RTX 3090。实验日期：2026-11-30。
+> 模型：Qwen2.5-1.5B-Instruct。平台：Jetson Orin NX 8GB、RTX 3090。
 
 ## 1. 实验目的：量化方案迁移到端侧后，还值得使用吗？
 

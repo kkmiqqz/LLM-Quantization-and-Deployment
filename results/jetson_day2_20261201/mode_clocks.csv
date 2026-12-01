@@ -1,0 +1,5 @@
+﻿run_id,online_cpus,cpu_max_mhz,gpu_max_mhz,active_gpu_tpcs,emc_max_mhz,emc_freq_override,source
+power10,0-3,1190.4,612.0,2,2133.0,0,raw/day2_power_10w_20261201_194239/clocks_before.txt
+power15,0-3,1420.8,612.0,2,3199.0,0,raw/day2_power_15w_20261201_173705/clocks_before.txt
+power20,0-5,1497.6,408.0,4,3199.0,0,raw/day2_power_20w_20261201_174331/clocks_before.txt
+sustained20,0-5,1497.6,408.0,4,3199.0,0,raw/day2_sustained_20w_20261201_191103/clocks_before.txt
