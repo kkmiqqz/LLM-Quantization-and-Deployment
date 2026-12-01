@@ -1,0 +1,96 @@
+ 2./root/rivermind-data/下内容，释放实例时不保存，制作镜像时也不保存。 
+root@jupyter-ozqlfu2n0nhdbf4z:~# cd /root/rivermind-fs/llama.cpp
+
+./build/bin/llama-bench \
+  -m /root/rivermind-data/models/qwen-f16.gguf \
+  -m /root/rivermind-data/models/qwen-q8.gguf \
+  -ngl 99 -t 4 \
+  -b 512 -ub 128,512 \
+  -ctk f16 -ctv f16 -fa off \
+  -p 512 -n 0 -r 5
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):
+  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB
+| model                          |       size |     params | backend    | ngl | threads | n_batch | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ------: | -------: | --: | --------------: | -------------------: |
+| qwen2 1.5B F16                 |   2.88 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      128 |   0 |           pp512 |    12367.06 ± 655.71 |
+| qwen2 1.5B F16                 |   2.88 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      512 |   0 |           pp512 |    17321.19 ± 454.48 |
+| qwen2 1.5B Q8_0                |   1.53 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      128 |   0 |           pp512 |    10399.26 ± 765.36 |
+| qwen2 1.5B Q8_0                |   1.53 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      512 |   0 |           pp512 |    19312.66 ± 515.97 |
+
+build: f477f79 (1)
+root@jupyter-ozqlfu2n0nhdbf4z:~/rivermind-fs/llama.cpp# ./build/bin/llama-bench   -m /root/rivermind-data/models/qwen-f16.gguf   -m /root/rivermind-data/models/qwen-q8.gguf   -ngl 99 -t 4   -b 512 -ub 128,512   -ctk f16 -ctv f16 -fa off   -p 512 -n 0 -r 5
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):
+  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB
+| model                          |       size |     params | backend    | ngl | threads | n_batch | n_ubatch |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ------: | -------: | --: | --------------: | -------------------: |
+| qwen2 1.5B F16                 |   2.88 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      128 |   0 |           pp512 |    11840.75 ± 736.76 |
+| qwen2 1.5B F16                 |   2.88 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      512 |   0 |           pp512 |    17470.45 ± 731.01 |
+| qwen2 1.5B Q8_0                |   1.53 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      128 |   0 |           pp512 |    10726.93 ± 321.74 |
+| qwen2 1.5B Q8_0                |   1.53 GiB |     1.54 B | CUDA       |  99 |       4 |     512 |      512 |   0 |           pp512 |    19349.96 ± 548.06 |
+
+build: f477f79 (1)
+root@jupyter-ozqlfu2n0nhdbf4z:~/rivermind-fs/llama.cpp# cd /root/rivermind-fs/llama.cpp
+mkdir -p bench-results
+
+# 第一轮：F16 → Q8_0
+./build/bin/llama-bench \
+  -m /root/rivermind-data/models/qwen-f16.gguf \
+  -m /root/rivermind-data/models/qwen-q8.gguf \
+  -ngl 99 -t 4 \
+  -b 512 -ub 128,256,512 \
+  -ctk f16 -ctv f16 -fa off \
+  -p 512 -n 0 -r 20 \
+  -o json > bench-results/pp512_f16_first.json
+
+# 第二轮：Q8_0 → F16
+./build/bin/llama-bench \
+  -m /root/rivermind-data/models/qwen-q8.gguf \
+  -m /root/rivermind-data/models/qwen-f16.gguf \
+  -ngl 99 -t 4 \
+  -b 512 -ub 128,256,512 \
+  -ctk f16 -ctv f16 -fa off \
+  -p 512 -n 0 -r 20 \
+  -o json > bench-results/pp512_q8_first.json
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):
+  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24124 MiB):
+  Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, VRAM: 24124 MiB
+root@jupyter-ozqlfu2n0nhdbf4z:~/rivermind-fs/llama.cpp# python3 - <<'PY'
+import json
+from pathlib import Path
+
+for name in ("pp512_f16_first.json", "pp512_q8_first.json"):
+    path = Path("bench-results") / name
+    rows = json.loads(path.read_text())
+    print(f"\n{name}")
+    print(f"{'model':<24} {'ub':>5} {'tok/s':>12} {'stddev':>10} {'CV':>8}")
+    for row in rows:
+        mean = row["avg_ts"]
+        std = row["stddev_ts"]
+        cv = 100 * std / mean
+        print(
+            f"{row['model_type']:<24} "
+            f"{row['n_ubatch']:>5} "
+            f"{mean:>12.2f} "
+            f"{std:>10.2f} "
+            f"{cv:>7.2f}%"
+        )
+PY
+
+pp512_f16_first.json
+model                       ub        tok/s     stddev       CV
+qwen2 1.5B F16             128     12393.75     533.94    4.31%
+qwen2 1.5B F16             256     17802.90     621.59    3.49%
+qwen2 1.5B F16             512     17309.62     457.16    2.64%
+qwen2 1.5B Q8_0            128     10517.42     400.05    3.80%
+qwen2 1.5B Q8_0            256     14705.45     514.96    3.50%
+qwen2 1.5B Q8_0            512     19267.54     306.41    1.59%
+
+pp512_q8_first.json
+model                       ub        tok/s     stddev       CV
+qwen2 1.5B Q8_0            128     10760.04     277.92    2.58%
+qwen2 1.5B Q8_0            256     14873.21     475.02    3.19%
+qwen2 1.5B Q8_0            512     19306.99     430.51    2.23%
+qwen2 1.5B F16             128     12570.55     339.42    2.70%
+qwen2 1.5B F16             256     17753.54     667.58    3.76%
+qwen2 1.5B F16             512     17305.51     526.31    3.04%
