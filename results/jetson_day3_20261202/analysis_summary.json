@@ -1,0 +1,498 @@
+{
+  "groups": {
+    "short_no_cache": {
+      "label": "38 tokens\nNo reuse",
+      "metrics": {
+        "ttft_ms": {
+          "mean": 117.8652264,
+          "stdev": 3.6822489011458495,
+          "median": 116.140987,
+          "min": 114.268007,
+          "max": 122.822771
+        },
+        "e2e_ms": {
+          "mean": 2025.9203976000001,
+          "stdev": 11.045159373440187,
+          "median": 2023.763265,
+          "min": 2014.704216,
+          "max": 2041.973202
+        },
+        "server_prompt_ms": {
+          "mean": 112.868,
+          "stdev": 1.5914867263034251,
+          "median": 112.536,
+          "min": 110.822,
+          "max": 114.71
+        },
+        "server_generation_ms": {
+          "mean": 1908.6906,
+          "stdev": 12.506292168344737,
+          "median": 1908.29,
+          "min": 1896.368,
+          "max": 1927.517
+        },
+        "server_tps": {
+          "mean": 15.1941822909325,
+          "stdev": 0.09924263960503765,
+          "median": 15.196851631565432,
+          "min": 15.045262895217009,
+          "max": 15.292390506483976
+        }
+      },
+      "samples": [
+        {
+          "group": "short_no_cache",
+          "index": 0,
+          "warmup": true,
+          "prompt_tokens": 38,
+          "processed_prompt_tokens": 38,
+          "cached_tokens": 0,
+          "completion_tokens": 30,
+          "ttft_ms": 148.438582,
+          "e2e_ms": 2031.778384,
+          "server_prompt_ms": 141.022,
+          "server_generation_ms": 1883.281,
+          "server_tps": 15.398657980407599,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+          "raw_record": "raw/results/day3_service/stream_20261202_133447/request_00.json"
+        },
+        {
+          "group": "short_no_cache",
+          "index": 1,
+          "warmup": false,
+          "prompt_tokens": 38,
+          "processed_prompt_tokens": 38,
+          "cached_tokens": 0,
+          "completion_tokens": 30,
+          "ttft_ms": 120.662463,
+          "e2e_ms": 2031.51765,
+          "server_prompt_ms": 114.71,
+          "server_generation_ms": 1912.73,
+          "server_tps": 15.161575339959116,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+          "raw_record": "raw/results/day3_service/stream_20261202_133447/request_01.json"
+        },
+        {
+          "group": "short_no_cache",
+          "index": 2,
+          "warmup": false,
+          "prompt_tokens": 38,
+          "processed_prompt_tokens": 38,
+          "cached_tokens": 0,
+          "completion_tokens": 30,
+          "ttft_ms": 115.431904,
+          "e2e_ms": 2023.763265,
+          "server_prompt_ms": 112.064,
+          "server_generation_ms": 1908.29,
+          "server_tps": 15.196851631565432,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+          "raw_record": "raw/results/day3_service/stream_20261202_133447/request_02.json"
+        },
+        {
+          "group": "short_no_cache",
+          "index": 3,
+          "warmup": false,
+          "prompt_tokens": 38,
+          "processed_prompt_tokens": 38,
+          "cached_tokens": 0,
+          "completion_tokens": 30,
+          "ttft_ms": 122.822771,
+          "e2e_ms": 2017.643655,
+          "server_prompt_ms": 114.208,
+          "server_generation_ms": 1896.368,
+          "server_tps": 15.292390506483976,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+          "raw_record": "raw/results/day3_service/stream_20261202_133447/request_03.json"
+        },
+        {
+          "group": "short_no_cache",
+          "index": 4,
+          "warmup": false,
+          "prompt_tokens": 38,
+          "processed_prompt_tokens": 38,
+          "cached_tokens": 0,
+          "completion_tokens": 30,
+          "ttft_ms": 116.140987,
+          "e2e_ms": 2014.704216,
+          "server_prompt_ms": 112.536,
+          "server_generation_ms": 1898.548,
+          "server_tps": 15.274831081436972,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+          "raw_record": "raw/results/day3_service/stream_20261202_133447/request_04.json"
+        },
+        {
+          "group": "short_no_cache",
+          "index": 5,
+          "warmup": false,
+          "prompt_tokens": 38,
+          "processed_prompt_tokens": 38,
+          "cached_tokens": 0,
+          "completion_tokens": 30,
+          "ttft_ms": 114.268007,
+          "e2e_ms": 2041.973202,
+          "server_prompt_ms": 110.822,
+          "server_generation_ms": 1927.517,
+          "server_tps": 15.045262895217009,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+          "raw_record": "raw/results/day3_service/stream_20261202_133447/request_05.json"
+        }
+      ],
+      "request": {
+        "model": "qwen-q4.gguf",
+        "messages": [
+          {
+            "role": "user",
+            "content": "请用两句话解释什么是模型量化。"
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 64,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "cache_prompt": false
+      }
+    },
+    "long_no_cache": {
+      "label": "285 tokens\nNo reuse",
+      "metrics": {
+        "ttft_ms": {
+          "mean": 535.4810332,
+          "stdev": 6.151746429676266,
+          "median": 534.760225,
+          "min": 527.31403,
+          "max": 544.507205
+        },
+        "e2e_ms": {
+          "mean": 2493.125066,
+          "stdev": 17.49030022046065,
+          "median": 2488.827595,
+          "min": 2472.89886,
+          "max": 2515.17217
+        },
+        "server_prompt_ms": {
+          "mean": 529.1894,
+          "stdev": 5.659017962509052,
+          "median": 529.625,
+          "min": 521.958,
+          "max": 537.255
+        },
+        "server_generation_ms": {
+          "mean": 1956.9182,
+          "stdev": 18.092412462134483,
+          "median": 1954.381,
+          "min": 1935.996,
+          "max": 1978.413
+        },
+        "server_tps": {
+          "mean": 14.309189527452045,
+          "stdev": 0.13219911564214143,
+          "median": 14.326786844530313,
+          "min": 14.152757791219527,
+          "max": 14.462839799255782
+        }
+      },
+      "samples": [
+        {
+          "group": "long_no_cache",
+          "index": 0,
+          "warmup": true,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 285,
+          "cached_tokens": 0,
+          "completion_tokens": 29,
+          "ttft_ms": 566.176896,
+          "e2e_ms": 2528.268634,
+          "server_prompt_ms": 549.314,
+          "server_generation_ms": 1962.588,
+          "server_tps": 14.266876185934082,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_long_20261202_133857/request_00.json"
+        },
+        {
+          "group": "long_no_cache",
+          "index": 1,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 285,
+          "cached_tokens": 0,
+          "completion_tokens": 29,
+          "ttft_ms": 536.568374,
+          "e2e_ms": 2515.17217,
+          "server_prompt_ms": 530.763,
+          "server_generation_ms": 1978.413,
+          "server_tps": 14.152757791219527,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_long_20261202_133857/request_01.json"
+        },
+        {
+          "group": "long_no_cache",
+          "index": 2,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 285,
+          "cached_tokens": 0,
+          "completion_tokens": 29,
+          "ttft_ms": 527.31403,
+          "e2e_ms": 2481.975188,
+          "server_prompt_ms": 521.958,
+          "server_generation_ms": 1954.381,
+          "server_tps": 14.326786844530313,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_long_20261202_133857/request_02.json"
+        },
+        {
+          "group": "long_no_cache",
+          "index": 3,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 285,
+          "cached_tokens": 0,
+          "completion_tokens": 29,
+          "ttft_ms": 544.507205,
+          "e2e_ms": 2488.827595,
+          "server_prompt_ms": 537.255,
+          "server_generation_ms": 1943.737,
+          "server_tps": 14.405241038268036,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_long_20261202_133857/request_03.json"
+        },
+        {
+          "group": "long_no_cache",
+          "index": 4,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 285,
+          "cached_tokens": 0,
+          "completion_tokens": 29,
+          "ttft_ms": 534.760225,
+          "e2e_ms": 2472.89886,
+          "server_prompt_ms": 529.625,
+          "server_generation_ms": 1935.996,
+          "server_tps": 14.462839799255782,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_long_20261202_133857/request_04.json"
+        },
+        {
+          "group": "long_no_cache",
+          "index": 5,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 285,
+          "cached_tokens": 0,
+          "completion_tokens": 29,
+          "ttft_ms": 534.255332,
+          "e2e_ms": 2506.751517,
+          "server_prompt_ms": 526.346,
+          "server_generation_ms": 1972.064,
+          "server_tps": 14.198322163986564,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_long_20261202_133857/request_05.json"
+        }
+      ],
+      "request": {
+        "model": "qwen-q4.gguf",
+        "messages": [
+          {
+            "role": "user",
+            "content": "下面是供参考的背景材料：\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n请用两句话解释什么是模型量化。"
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 64,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "cache_prompt": false
+      }
+    },
+    "long_cached": {
+      "label": "285 tokens\n284 reused",
+      "metrics": {
+        "ttft_ms": {
+          "mean": 85.703208,
+          "stdev": 12.235453182494426,
+          "median": 81.123345,
+          "min": 77.980676,
+          "max": 107.191857
+        },
+        "e2e_ms": {
+          "mean": 2043.8602238,
+          "stdev": 17.221896574359135,
+          "median": 2047.909965,
+          "min": 2016.205071,
+          "max": 2062.834962
+        },
+        "server_prompt_ms": {
+          "mean": 79.7994,
+          "stdev": 11.938153910885886,
+          "median": 75.123,
+          "min": 72.269,
+          "max": 100.789
+        },
+        "server_generation_ms": {
+          "mean": 1957.983,
+          "stdev": 12.51461068111988,
+          "median": 1960.6,
+          "min": 1937.431,
+          "max": 1969.597
+        },
+        "server_tps": {
+          "mean": 14.300900527028356,
+          "stdev": 0.09190522440727972,
+          "median": 14.281342446189944,
+          "min": 14.216106137448424,
+          "max": 14.452127585446913
+        }
+      },
+      "samples": [
+        {
+          "group": "long_cached",
+          "index": 0,
+          "warmup": true,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 1,
+          "cached_tokens": 284,
+          "completion_tokens": 29,
+          "ttft_ms": 90.495095,
+          "e2e_ms": 2052.385362,
+          "server_prompt_ms": 83.387,
+          "server_generation_ms": 1961.616,
+          "server_tps": 14.273945563249892,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_cached_20261202_134309/request_00.json"
+        },
+        {
+          "group": "long_cached",
+          "index": 1,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 1,
+          "cached_tokens": 284,
+          "completion_tokens": 29,
+          "ttft_ms": 78.440161,
+          "e2e_ms": 2016.205071,
+          "server_prompt_ms": 72.269,
+          "server_generation_ms": 1937.431,
+          "server_tps": 14.452127585446913,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_cached_20261202_134309/request_01.json"
+        },
+        {
+          "group": "long_cached",
+          "index": 2,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 1,
+          "cached_tokens": 284,
+          "completion_tokens": 29,
+          "ttft_ms": 81.123345,
+          "e2e_ms": 2042.027986,
+          "server_prompt_ms": 75.123,
+          "server_generation_ms": 1960.6,
+          "server_tps": 14.281342446189944,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_cached_20261202_134309/request_02.json"
+        },
+        {
+          "group": "long_cached",
+          "index": 3,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 1,
+          "cached_tokens": 284,
+          "completion_tokens": 29,
+          "ttft_ms": 77.980676,
+          "e2e_ms": 2047.909965,
+          "server_prompt_ms": 72.921,
+          "server_generation_ms": 1969.597,
+          "server_tps": 14.216106137448424,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_cached_20261202_134309/request_03.json"
+        },
+        {
+          "group": "long_cached",
+          "index": 4,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 1,
+          "cached_tokens": 284,
+          "completion_tokens": 29,
+          "ttft_ms": 83.780001,
+          "e2e_ms": 2050.323135,
+          "server_prompt_ms": 77.895,
+          "server_generation_ms": 1965.746,
+          "server_tps": 14.243956238496732,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_cached_20261202_134309/request_04.json"
+        },
+        {
+          "group": "long_cached",
+          "index": 5,
+          "warmup": false,
+          "prompt_tokens": 285,
+          "processed_prompt_tokens": 1,
+          "cached_tokens": 284,
+          "completion_tokens": 29,
+          "ttft_ms": 107.191857,
+          "e2e_ms": 2062.834962,
+          "server_prompt_ms": 100.789,
+          "server_generation_ms": 1956.541,
+          "server_tps": 14.31097022755976,
+          "finish_reason": "stop",
+          "response_text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+          "raw_record": "raw/results/day3_service/stream_cached_20261202_134309/request_05.json"
+        }
+      ],
+      "request": {
+        "model": "qwen-q4.gguf",
+        "messages": [
+          {
+            "role": "user",
+            "content": "下面是供参考的背景材料：\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n模型量化需要同时考虑权重精度、模型体积、推理速度和任务质量。实际收益与硬件、算子实现及输入长度有关。\n请用两句话解释什么是模型量化。"
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 64,
+        "stream": true,
+        "stream_options": {
+          "include_usage": true
+        },
+        "cache_prompt": true
+      }
+    }
+  },
+  "comparisons": {
+    "long_vs_short_ttft_ratio": 4.5431638283435225,
+    "long_vs_short_ttft_added_ms": 417.6158068,
+    "cache_ttft_saved_ms": 449.77782519999994,
+    "cache_ttft_reduction_percent": 83.99509923108887,
+    "cache_ttft_speedup": 6.248086223330169,
+    "cache_e2e_saved_ms": 449.2648422,
+    "cache_e2e_reduction_percent": 18.02014862097576,
+    "cache_server_prompt_saved_ms": 449.39,
+    "cache_server_tps_change_percent": -0.057927812108338195
+  },
+  "measurement": "client first nonempty content event; completion at SSE [DONE]",
+  "warmups": 3,
+  "measured_requests": 15
+}

@@ -1,0 +1,31 @@
+{
+  "index": 3,
+  "warmup": false,
+  "ttft_ms": 544.507205,
+  "e2e_ms": 2488.827595,
+  "prompt_tokens": 285,
+  "completion_tokens": 29,
+  "cached_tokens": 0,
+  "server_tps": 14.405241038268036,
+  "finish_reason": "stop",
+  "text": "模型量化是一种通过降低模型参数的精确度来减少计算资源消耗的技术，旨在优化模型在特定硬件环境下的性能表现。",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 285,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 285,
+    "prompt_ms": 537.255,
+    "prompt_per_token_ms": 1.8851052631578946,
+    "prompt_per_second": 530.4743557528548,
+    "predicted_n": 29,
+    "predicted_ms": 1943.737,
+    "predicted_per_token_ms": 69.41917857142857,
+    "predicted_per_second": 14.405241038268036
+  }
+}

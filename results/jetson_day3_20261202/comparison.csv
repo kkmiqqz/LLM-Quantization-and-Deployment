@@ -1,0 +1,2 @@
+long_vs_short_ttft_ratio,long_vs_short_ttft_added_ms,cache_ttft_saved_ms,cache_ttft_reduction_percent,cache_ttft_speedup,cache_e2e_saved_ms,cache_e2e_reduction_percent,cache_server_prompt_saved_ms,cache_server_tps_change_percent
+4.5431638283435225,417.6158068,449.77782519999994,83.99509923108887,6.248086223330169,449.2648422,18.02014862097576,449.39,-0.057927812108338195
