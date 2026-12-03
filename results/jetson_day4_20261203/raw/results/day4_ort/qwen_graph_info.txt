@@ -1,0 +1,45 @@
+[0;93m2026-12-03 13:57:11.240340922 [W:onnxruntime:Default, device_discovery.cc:211 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:91 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+ORT 构建信息： ORT Build Info: git-branch=rel-1.24.0, git-commit-id=526e527c85, build type=Release
+ONNX IR 版本： 10
+Opset： [('ai.onnx', 21), ('com.microsoft', 1)]
+
+输入数量： 58
+{'name': 'input_ids', 'dtype': 'INT64', 'shape': ['batch_size', 'sequence_length']}
+{'name': 'attention_mask', 'dtype': 'INT64', 'shape': ['batch_size', 'total_sequence_length']}
+{'name': 'past_key_values.0.key', 'dtype': 'FLOAT16', 'shape': ['batch_size', 2, 'past_sequence_length', 128]}
+{'name': 'past_key_values.0.value', 'dtype': 'FLOAT16', 'shape': ['batch_size', 2, 'past_sequence_length', 128]}
+{'name': 'past_key_values.1.key', 'dtype': 'FLOAT16', 'shape': ['batch_size', 2, 'past_sequence_length', 128]}
+最后一个输入： {'name': 'past_key_values.27.value', 'dtype': 'FLOAT16', 'shape': ['batch_size', 2, 'past_sequence_length', 128]}
+
+输出数量： 57
+{'name': 'logits', 'dtype': 'FLOAT16', 'shape': ['batch_size', 'sequence_length', 151936]}
+{'name': 'present.0.key', 'dtype': 'FLOAT16', 'shape': ['batch_size', 2, 'total_sequence_length', 128]}
+{'name': 'present.0.value', 'dtype': 'FLOAT16', 'shape': ['batch_size', 2, 'total_sequence_length', 128]}
+最后一个输出： {'name': 'present.27.value', 'dtype': 'FLOAT16', 'shape': ['batch_size', 2, 'total_sequence_length', 128]}
+
+权重张量类型统计：
+{'FLOAT16': 228}
+
+主要算子：
+ai.onnx::MatMul 141
+com.microsoft::SkipSimplifiedLayerNormalization 56
+ai.onnx::Mul 56
+ai.onnx::Add 28
+com.microsoft::GroupQueryAttention 28
+ai.onnx::Sigmoid 28
+ai.onnx::Constant 2
+ai.onnx::Cast 2
+ai.onnx::Gather 2
+ai.onnx::ReduceSum 1
+ai.onnx::Sub 1
+ai.onnx::Shape 1
+
+第一个 Attention 算子的属性：
+com.microsoft GroupQueryAttention
+num_heads 12
+kv_num_heads 2
+scale 0.0883883461356163
+local_window_size 32768
+softcap 0.0
+do_rotary 1
+rotary_interleaved 0

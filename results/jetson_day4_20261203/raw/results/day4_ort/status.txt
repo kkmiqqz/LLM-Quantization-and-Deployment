@@ -1,0 +1,8 @@
+环境：Orin NX 8GB，JetPack 6.2.3，ARM64，Python 3.10.12，
+CUDA 12.6，cuDNN 9.3。
+模型：qwen-ort-cuda 目录已存在，包含计算图、外部权重和 tokenizer。
+PyPI：排除代理故障后，未找到匹配的 onnxruntime-genai-cuda wheel。
+Jetson jp6/cu126 索引：未找到匹配包。
+Docker：未安装。
+结果：原生预编译安装路线受阻，未完成 Jetson ORT GPU 推理验证。
+容器部署与源码构建尚未验证。

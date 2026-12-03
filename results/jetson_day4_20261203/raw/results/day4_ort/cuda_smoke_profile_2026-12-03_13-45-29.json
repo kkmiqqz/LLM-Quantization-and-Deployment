@@ -1,0 +1,7 @@
+[
+{"cat" : "Session","pid" :2527893,"tid" :2527893,"dur" :3804,"ts" :4,"ph" : "X","name" :"model_loading_array","args" : {}},
+{"cat" : "Session","pid" :2527893,"tid" :2527893,"dur" :61724,"ts" :262513,"ph" : "X","name" :"session_initialization","args" : {}},
+{"cat" : "Node","pid" :2527893,"tid" :2527893,"dur" :71966,"ts" :326390,"ph" : "X","name" :"MatMul_0_kernel_time","args" : {"thread_scheduling_stats" : {"main_thread": {"thread_pool_name": "session-1-intra-op", "thread_id": "281473296237600", "block_size": [], "core": -1, "Distribution": 0, "DistributionEnqueue": 0, "Run": 0, "Wait": 0, "WaitRevoke": 0}, "sub_threads": {"281472987492640": {"num_run": 0, "core": -1},"281472979038496": {"num_run": 0, "core": -1},"281472970584352": {"num_run": 0, "core": -1}}},"output_type_shape" : [{"float":[2,2]}],"output_size" : "16","parameter_size" : "0","activation_size" : "32","node_index" : "0","input_type_shape" : [{"float":[2,2]},{"float":[2,2]}],"provider" : "CUDAExecutionProvider","op_name" : "MatMul"}},
+{"cat" : "Session","pid" :2527893,"tid" :2527893,"dur" :72022,"ts" :326371,"ph" : "X","name" :"SequentialExecutor::Execute","args" : {}},
+{"cat" : "Session","pid" :2527893,"tid" :2527893,"dur" :73843,"ts" :324828,"ph" : "X","name" :"model_run","args" : {}}
+]

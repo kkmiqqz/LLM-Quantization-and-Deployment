@@ -1,0 +1,82 @@
+{
+  "ort_version": "1.24.0",
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "question": "1+1等于几？只回答数字。",
+  "rendered_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n1+1等于几？只回答数字。<|im_end|>\n<|im_start|>assistant\n",
+  "prompt_token_ids": [
+    151644,
+    8948,
+    198,
+    2610,
+    525,
+    1207,
+    16948,
+    11,
+    3465,
+    553,
+    54364,
+    14817,
+    13,
+    1446,
+    525,
+    264,
+    10950,
+    17847,
+    13,
+    151645,
+    198,
+    151644,
+    872,
+    198,
+    16,
+    10,
+    16,
+    107106,
+    99195,
+    11319,
+    91680,
+    102104,
+    82587,
+    1773,
+    151645,
+    198,
+    151644,
+    77091,
+    198
+  ],
+  "prompt_tokens": 39,
+  "generated_token_ids": [
+    17,
+    151645
+  ],
+  "generated_tokens_including_eos": 2,
+  "answer": "2",
+  "finish_reason": "eos",
+  "max_new_tokens": 16,
+  "sampling": "greedy",
+  "load_seconds": 4.142318133992376,
+  "generation_loop_seconds": 1.567711429001065,
+  "steps": [
+    {
+      "index": 1,
+      "phase": "prefill",
+      "token_id": 17,
+      "step_ms": 776.9367470027646,
+      "elapsed_ms": 776.9624119973741,
+      "kv_length": 39
+    },
+    {
+      "index": 2,
+      "phase": "decode",
+      "token_id": 151645,
+      "step_ms": 790.5437939916737,
+      "elapsed_ms": 1567.6121940050507,
+      "kv_length": 40
+    }
+  ],
+  "profiling_enabled": false,
+  "note": "单次功能验证；生成循环含日志与 logits 回传，不是服务 TTFT 或正式吞吐基准。"
+}

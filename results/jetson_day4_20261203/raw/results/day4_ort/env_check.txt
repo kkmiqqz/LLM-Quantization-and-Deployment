@@ -1,0 +1,35 @@
+aarch64
+Python 3.10.12
+# R36 (release), REVISION: 5.0, GCID: 43688277, BOARD: generic, EABI: aarch64, DATE: Fri Jan 16 03:50:45 UTC 2026
+# KERNEL_VARIANT: oot
+TARGET_USERSPACE_LIB_DIR=nvidia
+TARGET_USERSPACE_LIB_DIR_PATH=usr/lib/aarch64-linux-gnu/nvidia
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Wed_Aug_14_10:14:07_PDT_2024
+Cuda compilation tools, release 12.6, V12.6.68
+Build cuda_12.6.r12.6/compiler.34714021_0
+libcudnn9	
+libcudnn9-cuda-12	9.3.0.75-1
+libcudnn9-dev	
+libcudnn9-dev-cuda-12	9.3.0.75-1
+libcudnn9-samples	9.3.0.75-1
+nvidia-jetpack	6.2.3+b81
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       3.6Gi       1.1Gi        52Mi       2.7Gi       3.5Gi
+Swap:          3.7Gi          0B       3.7Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1  116G   47G   64G  43% /
+
+Python 路径： /usr/bin/python3
+numpy: 1.21.5
+onnx: 未安装
+onnxruntime: 未安装
+onnxruntime-gpu: 未安装
+onnxruntime-genai: 未安装
+onnxruntime-genai-cuda: 未安装
+
+ORT 导入结果： ModuleNotFoundError No module named 'onnxruntime'
+
+已有 ORT GenAI 模型配置：
+/home/nvidia/qwen-jetson/models/qwen-ort-cuda/genai_config.json

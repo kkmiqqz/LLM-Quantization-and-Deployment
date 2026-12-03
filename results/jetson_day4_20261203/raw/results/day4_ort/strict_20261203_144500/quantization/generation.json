@@ -1,0 +1,351 @@
+{
+  "ort_version": "1.24.0",
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "question": "请用两句话解释什么是模型量化。",
+  "rendered_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n请用两句话解释什么是模型量化。<|im_end|>\n<|im_start|>assistant\n",
+  "prompt_token_ids": [
+    151644,
+    8948,
+    198,
+    2610,
+    525,
+    1207,
+    16948,
+    11,
+    3465,
+    553,
+    54364,
+    14817,
+    13,
+    1446,
+    525,
+    264,
+    10950,
+    17847,
+    13,
+    151645,
+    198,
+    151644,
+    872,
+    198,
+    14880,
+    11622,
+    77540,
+    100908,
+    104136,
+    106582,
+    104949,
+    108048,
+    1773,
+    151645,
+    198,
+    151644,
+    77091,
+    198
+  ],
+  "prompt_tokens": 38,
+  "generated_token_ids": [
+    104949,
+    108048,
+    101158,
+    44063,
+    102217,
+    100134,
+    104949,
+    9370,
+    32665,
+    45181,
+    100825,
+    27442,
+    8863,
+    105359,
+    17714,
+    101358,
+    27442,
+    8863,
+    105080,
+    3837,
+    23031,
+    101940,
+    104949,
+    9370,
+    100768,
+    102181,
+    26381,
+    33108,
+    111390,
+    100354,
+    1773,
+    151645
+  ],
+  "generated_tokens_including_eos": 32,
+  "answer": "模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。",
+  "finish_reason": "eos",
+  "max_new_tokens": 64,
+  "sampling": "greedy",
+  "load_seconds": 4.265335445001256,
+  "generation_loop_seconds": 6.6703354329947615,
+  "steps": [
+    {
+      "index": 1,
+      "phase": "prefill",
+      "token_id": 104949,
+      "step_ms": 724.3562520015985,
+      "elapsed_ms": 724.3960609921487,
+      "kv_length": 38
+    },
+    {
+      "index": 2,
+      "phase": "decode",
+      "token_id": 108048,
+      "step_ms": 407.3827789979987,
+      "elapsed_ms": 1131.8984919926152,
+      "kv_length": 39
+    },
+    {
+      "index": 3,
+      "phase": "decode",
+      "token_id": 101158,
+      "step_ms": 208.25467401300557,
+      "elapsed_ms": 1340.6455959921004,
+      "kv_length": 40
+    },
+    {
+      "index": 4,
+      "phase": "decode",
+      "token_id": 44063,
+      "step_ms": 188.92172900086734,
+      "elapsed_ms": 1529.653056000825,
+      "kv_length": 41
+    },
+    {
+      "index": 5,
+      "phase": "decode",
+      "token_id": 102217,
+      "step_ms": 191.4743469969835,
+      "elapsed_ms": 1721.2148289981997,
+      "kv_length": 42
+    },
+    {
+      "index": 6,
+      "phase": "decode",
+      "token_id": 100134,
+      "step_ms": 198.64399499783758,
+      "elapsed_ms": 1919.9777399917366,
+      "kv_length": 43
+    },
+    {
+      "index": 7,
+      "phase": "decode",
+      "token_id": 104949,
+      "step_ms": 194.92676699883305,
+      "elapsed_ms": 2115.0274539977545,
+      "kv_length": 44
+    },
+    {
+      "index": 8,
+      "phase": "decode",
+      "token_id": 9370,
+      "step_ms": 196.87242299551144,
+      "elapsed_ms": 2311.9957509916276,
+      "kv_length": 45
+    },
+    {
+      "index": 9,
+      "phase": "decode",
+      "token_id": 32665,
+      "step_ms": 183.40323300799355,
+      "elapsed_ms": 2495.637262996752,
+      "kv_length": 46
+    },
+    {
+      "index": 10,
+      "phase": "decode",
+      "token_id": 45181,
+      "step_ms": 175.67116899590474,
+      "elapsed_ms": 2671.399314000155,
+      "kv_length": 47
+    },
+    {
+      "index": 11,
+      "phase": "decode",
+      "token_id": 100825,
+      "step_ms": 172.96443499799352,
+      "elapsed_ms": 2844.4541189965094,
+      "kv_length": 48
+    },
+    {
+      "index": 12,
+      "phase": "decode",
+      "token_id": 27442,
+      "step_ms": 193.04892000218388,
+      "elapsed_ms": 3037.6672669954132,
+      "kv_length": 49
+    },
+    {
+      "index": 13,
+      "phase": "decode",
+      "token_id": 8863,
+      "step_ms": 175.30501299188472,
+      "elapsed_ms": 3213.067578995833,
+      "kv_length": 50
+    },
+    {
+      "index": 14,
+      "phase": "decode",
+      "token_id": 105359,
+      "step_ms": 198.86799999221694,
+      "elapsed_ms": 3412.04841400031,
+      "kv_length": 51
+    },
+    {
+      "index": 15,
+      "phase": "decode",
+      "token_id": 17714,
+      "step_ms": 192.40816398814786,
+      "elapsed_ms": 3604.581446998054,
+      "kv_length": 52
+    },
+    {
+      "index": 16,
+      "phase": "decode",
+      "token_id": 101358,
+      "step_ms": 173.37247700197622,
+      "elapsed_ms": 3778.0625989980763,
+      "kv_length": 53
+    },
+    {
+      "index": 17,
+      "phase": "decode",
+      "token_id": 27442,
+      "step_ms": 188.24878000305034,
+      "elapsed_ms": 3966.425109989359,
+      "kv_length": 54
+    },
+    {
+      "index": 18,
+      "phase": "decode",
+      "token_id": 8863,
+      "step_ms": 183.65302999154665,
+      "elapsed_ms": 4150.177119998261,
+      "kv_length": 55
+    },
+    {
+      "index": 19,
+      "phase": "decode",
+      "token_id": 105080,
+      "step_ms": 225.21167300874367,
+      "elapsed_ms": 4375.496380991535,
+      "kv_length": 56
+    },
+    {
+      "index": 20,
+      "phase": "decode",
+      "token_id": 3837,
+      "step_ms": 182.50192499544937,
+      "elapsed_ms": 4558.108324999921,
+      "kv_length": 57
+    },
+    {
+      "index": 21,
+      "phase": "decode",
+      "token_id": 23031,
+      "step_ms": 180.6058700021822,
+      "elapsed_ms": 4739.006810996216,
+      "kv_length": 58
+    },
+    {
+      "index": 22,
+      "phase": "decode",
+      "token_id": 101940,
+      "step_ms": 170.88776399032213,
+      "elapsed_ms": 4910.13771899452,
+      "kv_length": 59
+    },
+    {
+      "index": 23,
+      "phase": "decode",
+      "token_id": 104949,
+      "step_ms": 174.71814800228458,
+      "elapsed_ms": 5085.060031997273,
+      "kv_length": 60
+    },
+    {
+      "index": 24,
+      "phase": "decode",
+      "token_id": 9370,
+      "step_ms": 188.43841599300504,
+      "elapsed_ms": 5273.597202991368,
+      "kv_length": 61
+    },
+    {
+      "index": 25,
+      "phase": "decode",
+      "token_id": 100768,
+      "step_ms": 180.0036119966535,
+      "elapsed_ms": 5453.722737991484,
+      "kv_length": 62
+    },
+    {
+      "index": 26,
+      "phase": "decode",
+      "token_id": 102181,
+      "step_ms": 170.61479600670282,
+      "elapsed_ms": 5624.481057995581,
+      "kv_length": 63
+    },
+    {
+      "index": 27,
+      "phase": "decode",
+      "token_id": 26381,
+      "step_ms": 170.07420399750117,
+      "elapsed_ms": 5794.653409000603,
+      "kv_length": 64
+    },
+    {
+      "index": 28,
+      "phase": "decode",
+      "token_id": 33108,
+      "step_ms": 178.05974700604565,
+      "elapsed_ms": 5972.807366997586,
+      "kv_length": 65
+    },
+    {
+      "index": 29,
+      "phase": "decode",
+      "token_id": 111390,
+      "step_ms": 166.89910300192423,
+      "elapsed_ms": 6139.793033988099,
+      "kv_length": 66
+    },
+    {
+      "index": 30,
+      "phase": "decode",
+      "token_id": 100354,
+      "step_ms": 177.89619001268875,
+      "elapsed_ms": 6317.79981899308,
+      "kv_length": 67
+    },
+    {
+      "index": 31,
+      "phase": "decode",
+      "token_id": 1773,
+      "step_ms": 178.48167900228873,
+      "elapsed_ms": 6496.459166999557,
+      "kv_length": 68
+    },
+    {
+      "index": 32,
+      "phase": "decode",
+      "token_id": 151645,
+      "step_ms": 173.59558600583114,
+      "elapsed_ms": 6670.188131989562,
+      "kv_length": 69
+    }
+  ],
+  "profiling_enabled": false,
+  "note": "单次功能验证；生成循环含日志与 logits 回传，不是服务 TTFT 或正式吞吐基准。"
+}

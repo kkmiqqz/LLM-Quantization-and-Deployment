@@ -1,0 +1,153 @@
+{
+  "ort_version": "1.24.0",
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "question": "请用两句话解释什么是模型量化。",
+  "rendered_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n请用两句话解释什么是模型量化。<|im_end|>\n<|im_start|>assistant\n",
+  "prompt_token_ids": [
+    151644,
+    8948,
+    198,
+    2610,
+    525,
+    1207,
+    16948,
+    11,
+    3465,
+    553,
+    54364,
+    14817,
+    13,
+    1446,
+    525,
+    264,
+    10950,
+    17847,
+    13,
+    151645,
+    198,
+    151644,
+    872,
+    198,
+    14880,
+    11622,
+    77540,
+    100908,
+    104136,
+    106582,
+    104949,
+    108048,
+    1773,
+    151645,
+    198,
+    151644,
+    77091,
+    198
+  ],
+  "prompt_tokens": 38,
+  "generated_token_ids": [
+    14880,
+    11622,
+    77540,
+    100908,
+    104136,
+    106582,
+    104949,
+    108048,
+    1773,
+    151645
+  ],
+  "generated_tokens_including_eos": 10,
+  "answer": "请用两句话解释什么是模型量化。",
+  "finish_reason": "eos",
+  "max_new_tokens": 64,
+  "sampling": "greedy",
+  "load_seconds": 4.347036984996521,
+  "generation_loop_seconds": 3.0052594999870053,
+  "steps": [
+    {
+      "index": 1,
+      "phase": "prefill",
+      "token_id": 14880,
+      "step_ms": 879.5804719993612,
+      "elapsed_ms": 879.6131769922795,
+      "kv_length": 38
+    },
+    {
+      "index": 2,
+      "phase": "decode",
+      "token_id": 11622,
+      "step_ms": 610.4523710091598,
+      "elapsed_ms": 1490.2384159940993,
+      "kv_length": 39
+    },
+    {
+      "index": 3,
+      "phase": "decode",
+      "token_id": 77540,
+      "step_ms": 166.81502999563236,
+      "elapsed_ms": 1657.1403279958759,
+      "kv_length": 40
+    },
+    {
+      "index": 4,
+      "phase": "decode",
+      "token_id": 100908,
+      "step_ms": 180.420969001716,
+      "elapsed_ms": 1837.6449149945984,
+      "kv_length": 41
+    },
+    {
+      "index": 5,
+      "phase": "decode",
+      "token_id": 104136,
+      "step_ms": 181.66160699911416,
+      "elapsed_ms": 2019.3972129927715,
+      "kv_length": 42
+    },
+    {
+      "index": 6,
+      "phase": "decode",
+      "token_id": 106582,
+      "step_ms": 203.44989300065208,
+      "elapsed_ms": 2222.9372519941535,
+      "kv_length": 43
+    },
+    {
+      "index": 7,
+      "phase": "decode",
+      "token_id": 104949,
+      "step_ms": 200.60499099781737,
+      "elapsed_ms": 2423.754695992102,
+      "kv_length": 44
+    },
+    {
+      "index": 8,
+      "phase": "decode",
+      "token_id": 108048,
+      "step_ms": 194.98161900264677,
+      "elapsed_ms": 2618.8458219985478,
+      "kv_length": 45
+    },
+    {
+      "index": 9,
+      "phase": "decode",
+      "token_id": 1773,
+      "step_ms": 195.3057880018605,
+      "elapsed_ms": 2814.2579479899723,
+      "kv_length": 46
+    },
+    {
+      "index": 10,
+      "phase": "decode",
+      "token_id": 151645,
+      "step_ms": 190.8223159989575,
+      "elapsed_ms": 3005.174922000151,
+      "kv_length": 47
+    }
+  ],
+  "profiling_enabled": false,
+  "note": "单次功能验证；生成循环含日志与 logits 回传，不是服务 TTFT 或正式吞吐基准。"
+}

@@ -1,0 +1,31 @@
+{
+  "index": 85,
+  "warmup": false,
+  "ttft_ms": 121.684386,
+  "e2e_ms": 1999.165041,
+  "prompt_tokens": 38,
+  "completion_tokens": 30,
+  "cached_tokens": 0,
+  "server_tps": 15.443785154581636,
+  "finish_reason": "stop",
+  "text": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 38,
+    "total_tokens": 68,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 38,
+    "prompt_ms": 117.768,
+    "prompt_per_token_ms": 3.0991578947368423,
+    "prompt_per_second": 322.6682969906936,
+    "predicted_n": 30,
+    "predicted_ms": 1877.778,
+    "predicted_per_token_ms": 64.75096551724138,
+    "predicted_per_second": 15.443785154581636
+  }
+}

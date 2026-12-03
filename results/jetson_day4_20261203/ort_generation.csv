@@ -1,0 +1,5 @@
+stage,task,question,prompt_tokens,output_tokens_including_eos,answer,echoed_question,finish_reason,load_seconds,generation_loop_seconds,first_step_ms,source
+before_strict,quantization,请用两句话解释什么是模型量化。,38,10,请用两句话解释什么是模型量化。,True,eos,4.347036984996521,3.0052594999870053,879.5804719993612,results/day4_ort/generate_20261203_141600/generation.json
+before_strict,math,1+1等于几？只回答数字。,39,11,1+1等于几？只回答数字。,True,eos,4.291348760001711,3.3101222229888663,892.7076890104217,results/day4_ort/check_math_20261203_143534/generation.json
+strict_1,math,1+1等于几？只回答数字。,39,2,2,False,eos,4.142318133992376,1.567711429001065,776.9367470027646,results/day4_ort/strict_20261203_144500/math/generation.json
+strict_1,quantization,请用两句话解释什么是模型量化。,38,32,模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。,False,eos,4.265335445001256,6.6703354329947615,724.3562520015985,results/day4_ort/strict_20261203_144500/quantization/generation.json

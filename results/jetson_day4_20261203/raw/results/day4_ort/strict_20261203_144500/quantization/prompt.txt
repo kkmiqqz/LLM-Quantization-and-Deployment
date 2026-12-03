@@ -1,0 +1,5 @@
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+请用两句话解释什么是模型量化。<|im_end|>
+<|im_start|>assistant

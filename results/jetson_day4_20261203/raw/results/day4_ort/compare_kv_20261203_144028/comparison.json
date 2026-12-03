@@ -1,0 +1,110 @@
+{
+  "question": "1+1等于几？只回答数字。",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n1+1等于几？只回答数字。<|im_end|>\n<|im_start|>assistant\n",
+  "records": [
+    {
+      "step": 1,
+      "cached_token": 16,
+      "full_token": 16,
+      "same_top1": true,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0
+    },
+    {
+      "step": 2,
+      "cached_token": 10,
+      "full_token": 10,
+      "same_top1": true,
+      "max_abs_diff": 0.0234375,
+      "mean_abs_diff": 0.004310373216867447
+    },
+    {
+      "step": 3,
+      "cached_token": 16,
+      "full_token": 16,
+      "same_top1": true,
+      "max_abs_diff": 0.07421875,
+      "mean_abs_diff": 0.011929159052670002
+    },
+    {
+      "step": 4,
+      "cached_token": 107106,
+      "full_token": 107106,
+      "same_top1": true,
+      "max_abs_diff": 0.08203125,
+      "mean_abs_diff": 0.015564318746328354
+    },
+    {
+      "step": 5,
+      "cached_token": 99195,
+      "full_token": 99195,
+      "same_top1": true,
+      "max_abs_diff": 0.078125,
+      "mean_abs_diff": 0.012835932895541191
+    },
+    {
+      "step": 6,
+      "cached_token": 11319,
+      "full_token": 11319,
+      "same_top1": true,
+      "max_abs_diff": 0.080078125,
+      "mean_abs_diff": 0.012375296093523502
+    },
+    {
+      "step": 7,
+      "cached_token": 91680,
+      "full_token": 91680,
+      "same_top1": true,
+      "max_abs_diff": 0.109375,
+      "mean_abs_diff": 0.020306330174207687
+    },
+    {
+      "step": 8,
+      "cached_token": 102104,
+      "full_token": 102104,
+      "same_top1": true,
+      "max_abs_diff": 0.0703125,
+      "mean_abs_diff": 0.010430725291371346
+    },
+    {
+      "step": 9,
+      "cached_token": 82587,
+      "full_token": 82587,
+      "same_top1": true,
+      "max_abs_diff": 0.109375,
+      "mean_abs_diff": 0.011431282386183739
+    },
+    {
+      "step": 10,
+      "cached_token": 1773,
+      "full_token": 1773,
+      "same_top1": true,
+      "max_abs_diff": 0.0902099609375,
+      "mean_abs_diff": 0.018067773431539536
+    },
+    {
+      "step": 11,
+      "cached_token": 151645,
+      "full_token": 151645,
+      "same_top1": true,
+      "max_abs_diff": 0.0830078125,
+      "mean_abs_diff": 0.014247145503759384
+    }
+  ],
+  "matching_steps": 11,
+  "total_steps": 11,
+  "full_recompute_answer": "1+1等于几？只回答数字。",
+  "generated_token_ids": [
+    16,
+    10,
+    16,
+    107106,
+    99195,
+    11319,
+    91680,
+    102104,
+    82587,
+    1773,
+    151645
+  ]
+}

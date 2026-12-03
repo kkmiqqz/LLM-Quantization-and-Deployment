@@ -1,0 +1,16 @@
+op,provider,count
+Add,CUDAExecutionProvider,56
+Cast,CPUExecutionProvider,2
+Cast,CUDAExecutionProvider,2
+Gather,CPUExecutionProvider,2
+Gather,CUDAExecutionProvider,2
+GroupQueryAttention,CUDAExecutionProvider,56
+MatMul,CUDAExecutionProvider,282
+Mul,CUDAExecutionProvider,112
+ReduceSum,CUDAExecutionProvider,2
+Shape,CUDAExecutionProvider,2
+Sigmoid,CUDAExecutionProvider,56
+SimplifiedLayerNormalization,CUDAExecutionProvider,2
+SkipSimplifiedLayerNormalization,CUDAExecutionProvider,112
+Sub,CUDAExecutionProvider,2
+Transpose,CUDAExecutionProvider,2

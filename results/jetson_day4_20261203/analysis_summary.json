@@ -1,0 +1,549 @@
+{
+  "archive_sha256": "b16879518e82c95eed7c936f360117d5490eaf5007638a2159aa2470111355cc",
+  "service": {
+    "requests": 599,
+    "successes": 599,
+    "failures": 0,
+    "ttft_ms": {
+      "count": 599,
+      "mean": 122.27709304674457,
+      "stdev": 7.313681761719725,
+      "median": 119.779241,
+      "p95": 135.316988,
+      "p99": 140.05324262,
+      "min": 110.238379,
+      "max": 144.584101
+    },
+    "e2e_ms": {
+      "count": 599,
+      "mean": 2001.8724285659432,
+      "stdev": 20.64204317952369,
+      "median": 2001.150886,
+      "p95": 2036.7956283,
+      "p99": 2048.37828748,
+      "min": 1941.148793,
+      "max": 2102.489212
+    },
+    "server_tps": {
+      "count": 599,
+      "mean": 15.4319657233772,
+      "stdev": 0.16628989011196463,
+      "median": 15.43405348272078,
+      "p95": 15.688553874194623,
+      "p99": 15.808018163078472,
+      "min": 14.6095717884131,
+      "max": 15.987395317016267
+    },
+    "actual_duration_s": 1201.2914176139993,
+    "stop_reason": "duration_reached",
+    "prompt_token_counts": [
+      38
+    ],
+    "completion_token_counts": [
+      30
+    ],
+    "cached_token_counts": [
+      0
+    ],
+    "unique_answers": 1,
+    "output_tokens_total": 17970,
+    "requests_per_second": 0.4986300503084686,
+    "server_prompt_ms": {
+      "count": 599,
+      "mean": 118.1360918196995,
+      "stdev": 7.120167532125559,
+      "median": 115.706,
+      "p95": 130.7304,
+      "p99": 134.27205999999998,
+      "min": 106.245,
+      "max": 139.657
+    },
+    "server_predicted_ms": {
+      "count": 599,
+      "mean": 1879.4344373956594,
+      "stdev": 20.28978976978349,
+      "median": 1878.962,
+      "p95": 1912.9943,
+      "p99": 1924.94388,
+      "min": 1813.929,
+      "max": 1985.0
+    },
+    "segments_5min": [
+      {
+        "start_min": 0,
+        "end_min": 5,
+        "requests": 150,
+        "successes": 150,
+        "failures": 0,
+        "ttft_ms": {
+          "count": 150,
+          "mean": 122.90620215999999,
+          "stdev": 7.162731010865118,
+          "median": 120.83743050000001,
+          "p95": 135.22900245,
+          "p99": 137.44212323,
+          "min": 110.807933,
+          "max": 140.050437
+        },
+        "e2e_ms": {
+          "count": 150,
+          "mean": 2001.7444806533333,
+          "stdev": 19.37644075655972,
+          "median": 2001.6624385,
+          "p95": 2031.8586896,
+          "p99": 2047.85616749,
+          "min": 1941.148793,
+          "max": 2071.0036
+        },
+        "server_tps": {
+          "count": 150,
+          "mean": 15.437479023685043,
+          "stdev": 0.1535982991132206,
+          "median": 15.435096753837794,
+          "p95": 15.696322065413547,
+          "p99": 15.870680327163468,
+          "min": 14.974728854133748,
+          "max": 15.987395317016267
+        },
+        "monitor_samples": 592,
+        "monitor_mean": {
+          "ram_mb": 4518.3378378378375,
+          "swap_mb": 0.0,
+          "gpu_temperature_c": 65.13247972972974,
+          "cpu_temperature_c": 66.90977533783784,
+          "vdd_in_w": 11.492940878378379,
+          "gpu_utilization_pct": 95.46283783783784
+        }
+      },
+      {
+        "start_min": 5,
+        "end_min": 10,
+        "requests": 149,
+        "successes": 149,
+        "failures": 0,
+        "ttft_ms": {
+          "count": 149,
+          "mean": 123.0812967114094,
+          "stdev": 7.495522826288522,
+          "median": 121.013394,
+          "p95": 135.874752,
+          "p99": 142.83835624,
+          "min": 110.523618,
+          "max": 144.584101
+        },
+        "e2e_ms": {
+          "count": 149,
+          "mean": 2004.5436103020133,
+          "stdev": 20.698389684855858,
+          "median": 2005.101539,
+          "p95": 2038.2966604,
+          "p99": 2043.0591134000001,
+          "min": 1943.604587,
+          "max": 2048.318419
+        },
+        "server_tps": {
+          "count": 149,
+          "mean": 15.416768115525366,
+          "stdev": 0.16420155028108488,
+          "median": 15.407534603197544,
+          "p95": 15.67604071162691,
+          "p99": 15.764397249775378,
+          "min": 15.061203016187676,
+          "max": 15.917719660414663
+        },
+        "monitor_samples": 592,
+        "monitor_mean": {
+          "ram_mb": 4525.8175675675675,
+          "swap_mb": 0.0,
+          "gpu_temperature_c": 67.52771790540541,
+          "cpu_temperature_c": 69.33247804054054,
+          "vdd_in_w": 11.577962837837838,
+          "gpu_utilization_pct": 95.39358108108108
+        }
+      },
+      {
+        "start_min": 10,
+        "end_min": 15,
+        "requests": 150,
+        "successes": 150,
+        "failures": 0,
+        "ttft_ms": {
+          "count": 150,
+          "mean": 122.10941728,
+          "stdev": 7.345957847101386,
+          "median": 119.8430525,
+          "p95": 134.70206675,
+          "p99": 139.16888817,
+          "min": 110.667419,
+          "max": 141.339483
+        },
+        "e2e_ms": {
+          "count": 150,
+          "mean": 2005.46288258,
+          "stdev": 19.5705138957379,
+          "median": 2004.5807035,
+          "p95": 2037.9498629,
+          "p99": 2050.7415947199997,
+          "min": 1957.489429,
+          "max": 2053.872567
+        },
+        "server_tps": {
+          "count": 150,
+          "mean": 15.401577372958402,
+          "stdev": 0.16676143600071194,
+          "median": 15.402019282272768,
+          "p95": 15.694717260688616,
+          "p99": 15.777980710026554,
+          "min": 14.99773741030448,
+          "max": 15.869324322475613
+        },
+        "monitor_samples": 592,
+        "monitor_mean": {
+          "ram_mb": 4526.101351351352,
+          "swap_mb": 0.0,
+          "gpu_temperature_c": 67.93361148648648,
+          "cpu_temperature_c": 69.76443243243243,
+          "vdd_in_w": 11.613231418918918,
+          "gpu_utilization_pct": 96.07770270270271
+        }
+      },
+      {
+        "start_min": 15,
+        "end_min": 20,
+        "requests": 150,
+        "successes": 150,
+        "failures": 0,
+        "ttft_ms": {
+          "count": 150,
+          "mean": 121.01681739333334,
+          "stdev": 7.136645195219033,
+          "median": 118.3387,
+          "p95": 134.30406315,
+          "p99": 136.77971323999998,
+          "min": 110.238379,
+          "max": 137.769177
+        },
+        "e2e_ms": {
+          "count": 150,
+          "mean": 1995.7565486066667,
+          "stdev": 21.640496618024518,
+          "median": 1991.954069,
+          "p95": 2033.8395549,
+          "p99": 2049.45194546,
+          "min": 1954.156308,
+          "max": 2102.489212
+        },
+        "server_tps": {
+          "count": 150,
+          "mean": 15.47193706395431,
+          "stdev": 0.17319880213641212,
+          "median": 15.499637542976782,
+          "p95": 15.69714870419821,
+          "p99": 15.792009988132811,
+          "min": 14.6095717884131,
+          "max": 15.840502526287041
+        },
+        "monitor_samples": 592,
+        "monitor_mean": {
+          "ram_mb": 4524.944256756757,
+          "swap_mb": 0.0,
+          "gpu_temperature_c": 68.18009966216216,
+          "cpu_temperature_c": 70.02377533783783,
+          "vdd_in_w": 11.65854054054054,
+          "gpu_utilization_pct": 95.30912162162163
+        }
+      }
+    ],
+    "last_vs_first_pct": {
+      "ttft_ms": -1.5372574641978165,
+      "e2e_ms": -0.2991356841264947,
+      "server_tps": 0.22321028074856475
+    }
+  },
+  "monitoring": {
+    "samples": 2377,
+    "window": "all recorded samples including preparation request",
+    "ram_mb": {
+      "start": 4360.0,
+      "end": 4522.0,
+      "count": 2377,
+      "mean": 4523.624737063526,
+      "stdev": 6.589236755406371,
+      "median": 4524.0,
+      "p95": 4530.0,
+      "p99": 4532.0,
+      "min": 4360.0,
+      "max": 4534.0
+    },
+    "swap_mb": {
+      "start": 0.0,
+      "end": 0.0,
+      "count": 2377,
+      "mean": 0.0,
+      "stdev": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "gpu_temperature_c": {
+      "start": 57.562,
+      "end": 68.25,
+      "count": 2377,
+      "mean": 67.16953933529659,
+      "stdev": 1.601037127376326,
+      "median": 67.781,
+      "p95": 68.312,
+      "p99": 68.437,
+      "min": 57.562,
+      "max": 68.625
+    },
+    "cpu_temperature_c": {
+      "start": 60.781,
+      "end": 69.875,
+      "count": 2377,
+      "mean": 68.98545898190997,
+      "stdev": 1.6183493568070895,
+      "median": 69.593,
+      "p95": 70.218,
+      "p99": 70.343,
+      "min": 60.593,
+      "max": 70.625
+    },
+    "vdd_in_w": {
+      "start": 7.442,
+      "end": 11.767,
+      "count": 2377,
+      "mean": 11.580647875473286,
+      "stdev": 0.30406553893237165,
+      "median": 11.55,
+      "p95": 12.128,
+      "p99": 12.633,
+      "min": 7.363,
+      "max": 13.066
+    },
+    "gpu_utilization_pct": {
+      "start": 26.0,
+      "end": 91.0,
+      "count": 2377,
+      "mean": 95.49305847707194,
+      "stdev": 7.269873940780885,
+      "median": 99.0,
+      "p95": 99.0,
+      "p99": 99.0,
+      "min": 6.0,
+      "max": 100.0
+    },
+    "gpu_frequency_recorded": false,
+    "emc_frequency_recorded": false,
+    "server_rss_mib": {
+      "before": 1538.25,
+      "after": 1705.7734375,
+      "delta": 167.5234375
+    },
+    "system_counter_delta": {
+      "pswpin": 0,
+      "pswpout": 0,
+      "pgmajfault": 0,
+      "oom_kill": 0
+    }
+  },
+  "ort": {
+    "version": "1.24.0",
+    "cuda_matmul_smoke_passed": true,
+    "forward_profile_stage": "before_strict_fix",
+    "forward_runs": [
+      {
+        "phase": "Prefill",
+        "input_tokens": 4,
+        "past_length": 0,
+        "total_length": 4,
+        "logits_shape": [
+          1,
+          4,
+          151936
+        ],
+        "kv_shape": [
+          1,
+          2,
+          4,
+          128
+        ],
+        "next_token_id": 1001,
+        "elapsed_ms": 941.8517920130398
+      },
+      {
+        "phase": "Decode",
+        "input_tokens": 1,
+        "past_length": 4,
+        "total_length": 5,
+        "logits_shape": [
+          1,
+          1,
+          151936
+        ],
+        "kv_shape": [
+          1,
+          2,
+          5,
+          128
+        ],
+        "next_token_id": 1002,
+        "elapsed_ms": 1155.2519780088915
+      }
+    ],
+    "operator_execution": [
+      {
+        "op": "Add",
+        "provider": "CUDAExecutionProvider",
+        "count": 56
+      },
+      {
+        "op": "Cast",
+        "provider": "CPUExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "Cast",
+        "provider": "CUDAExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "Gather",
+        "provider": "CPUExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "Gather",
+        "provider": "CUDAExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "GroupQueryAttention",
+        "provider": "CUDAExecutionProvider",
+        "count": 56
+      },
+      {
+        "op": "MatMul",
+        "provider": "CUDAExecutionProvider",
+        "count": 282
+      },
+      {
+        "op": "Mul",
+        "provider": "CUDAExecutionProvider",
+        "count": 112
+      },
+      {
+        "op": "ReduceSum",
+        "provider": "CUDAExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "Shape",
+        "provider": "CUDAExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "Sigmoid",
+        "provider": "CUDAExecutionProvider",
+        "count": 56
+      },
+      {
+        "op": "SimplifiedLayerNormalization",
+        "provider": "CUDAExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "SkipSimplifiedLayerNormalization",
+        "provider": "CUDAExecutionProvider",
+        "count": 112
+      },
+      {
+        "op": "Sub",
+        "provider": "CUDAExecutionProvider",
+        "count": 2
+      },
+      {
+        "op": "Transpose",
+        "provider": "CUDAExecutionProvider",
+        "count": 2
+      }
+    ],
+    "generation_cases": [
+      {
+        "stage": "before_strict",
+        "task": "quantization",
+        "question": "请用两句话解释什么是模型量化。",
+        "prompt_tokens": 38,
+        "output_tokens_including_eos": 10,
+        "answer": "请用两句话解释什么是模型量化。",
+        "echoed_question": true,
+        "finish_reason": "eos",
+        "load_seconds": 4.347036984996521,
+        "generation_loop_seconds": 3.0052594999870053,
+        "first_step_ms": 879.5804719993612,
+        "source": "results/day4_ort/generate_20261203_141600/generation.json"
+      },
+      {
+        "stage": "before_strict",
+        "task": "math",
+        "question": "1+1等于几？只回答数字。",
+        "prompt_tokens": 39,
+        "output_tokens_including_eos": 11,
+        "answer": "1+1等于几？只回答数字。",
+        "echoed_question": true,
+        "finish_reason": "eos",
+        "load_seconds": 4.291348760001711,
+        "generation_loop_seconds": 3.3101222229888663,
+        "first_step_ms": 892.7076890104217,
+        "source": "results/day4_ort/check_math_20261203_143534/generation.json"
+      },
+      {
+        "stage": "strict_1",
+        "task": "math",
+        "question": "1+1等于几？只回答数字。",
+        "prompt_tokens": 39,
+        "output_tokens_including_eos": 2,
+        "answer": "2",
+        "echoed_question": false,
+        "finish_reason": "eos",
+        "load_seconds": 4.142318133992376,
+        "generation_loop_seconds": 1.567711429001065,
+        "first_step_ms": 776.9367470027646,
+        "source": "results/day4_ort/strict_20261203_144500/math/generation.json"
+      },
+      {
+        "stage": "strict_1",
+        "task": "quantization",
+        "question": "请用两句话解释什么是模型量化。",
+        "prompt_tokens": 38,
+        "output_tokens_including_eos": 32,
+        "answer": "模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。",
+        "echoed_question": false,
+        "finish_reason": "eos",
+        "load_seconds": 4.265335445001256,
+        "generation_loop_seconds": 6.6703354329947615,
+        "first_step_ms": 724.3562520015985,
+        "source": "results/day4_ort/strict_20261203_144500/quantization/generation.json"
+      }
+    ],
+    "kv_comparison_stage": "before_strict_fix",
+    "kv_top1_matches": 11,
+    "kv_comparison_steps": 11,
+    "kv_max_logit_abs_diff": 0.109375,
+    "latest_status": "ORT CUDA text generation smoke tests passed with strict_mode=1; GenAI wrapper not verified"
+  },
+  "checks": {
+    "formal_requests": 599,
+    "request_json_checked": 599,
+    "sse_checked": 599,
+    "warmup_excluded": true
+  },
+  "methods": {
+    "percentile": "linear interpolation at (n-1)*q; empirical sample quantile",
+    "monitor_alignment": "second-resolution Asia/Shanghai timestamps minus run_info.start_unix_s; approximate segment boundaries",
+    "power": "sample mean of left-hand VDD_IN instantaneous readings; entire monitoring window",
+    "rss": "process RSS KiB converted to MiB; before preparation request versus after formal requests"
+  }
+}

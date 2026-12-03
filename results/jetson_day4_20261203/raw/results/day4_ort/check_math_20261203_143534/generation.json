@@ -1,0 +1,163 @@
+{
+  "ort_version": "1.24.0",
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "question": "1+1等于几？只回答数字。",
+  "rendered_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n1+1等于几？只回答数字。<|im_end|>\n<|im_start|>assistant\n",
+  "prompt_token_ids": [
+    151644,
+    8948,
+    198,
+    2610,
+    525,
+    1207,
+    16948,
+    11,
+    3465,
+    553,
+    54364,
+    14817,
+    13,
+    1446,
+    525,
+    264,
+    10950,
+    17847,
+    13,
+    151645,
+    198,
+    151644,
+    872,
+    198,
+    16,
+    10,
+    16,
+    107106,
+    99195,
+    11319,
+    91680,
+    102104,
+    82587,
+    1773,
+    151645,
+    198,
+    151644,
+    77091,
+    198
+  ],
+  "prompt_tokens": 39,
+  "generated_token_ids": [
+    16,
+    10,
+    16,
+    107106,
+    99195,
+    11319,
+    91680,
+    102104,
+    82587,
+    1773,
+    151645
+  ],
+  "generated_tokens_including_eos": 11,
+  "answer": "1+1等于几？只回答数字。",
+  "finish_reason": "eos",
+  "max_new_tokens": 16,
+  "sampling": "greedy",
+  "load_seconds": 4.291348760001711,
+  "generation_loop_seconds": 3.3101222229888663,
+  "steps": [
+    {
+      "index": 1,
+      "phase": "prefill",
+      "token_id": 16,
+      "step_ms": 892.7076890104217,
+      "elapsed_ms": 892.7335789921926,
+      "kv_length": 39
+    },
+    {
+      "index": 2,
+      "phase": "decode",
+      "token_id": 10,
+      "step_ms": 743.7258559948532,
+      "elapsed_ms": 1636.5509249881143,
+      "kv_length": 40
+    },
+    {
+      "index": 3,
+      "phase": "decode",
+      "token_id": 16,
+      "step_ms": 190.35101799818221,
+      "elapsed_ms": 1826.998618998914,
+      "kv_length": 41
+    },
+    {
+      "index": 4,
+      "phase": "decode",
+      "token_id": 107106,
+      "step_ms": 174.64626900618896,
+      "elapsed_ms": 2001.7374339950038,
+      "kv_length": 42
+    },
+    {
+      "index": 5,
+      "phase": "decode",
+      "token_id": 99195,
+      "step_ms": 183.2634530001087,
+      "elapsed_ms": 2185.133914987091,
+      "kv_length": 43
+    },
+    {
+      "index": 6,
+      "phase": "decode",
+      "token_id": 11319,
+      "step_ms": 175.0998509960482,
+      "elapsed_ms": 2360.3462179889902,
+      "kv_length": 44
+    },
+    {
+      "index": 7,
+      "phase": "decode",
+      "token_id": 91680,
+      "step_ms": 191.6249469941249,
+      "elapsed_ms": 2552.536943985615,
+      "kv_length": 45
+    },
+    {
+      "index": 8,
+      "phase": "decode",
+      "token_id": 102104,
+      "step_ms": 203.43145399237983,
+      "elapsed_ms": 2756.082929990953,
+      "kv_length": 46
+    },
+    {
+      "index": 9,
+      "phase": "decode",
+      "token_id": 82587,
+      "step_ms": 190.59601600747555,
+      "elapsed_ms": 2946.776004988351,
+      "kv_length": 47
+    },
+    {
+      "index": 10,
+      "phase": "decode",
+      "token_id": 1773,
+      "step_ms": 189.10899000184145,
+      "elapsed_ms": 3135.9790459973738,
+      "kv_length": 48
+    },
+    {
+      "index": 11,
+      "phase": "decode",
+      "token_id": 151645,
+      "step_ms": 173.95856299845036,
+      "elapsed_ms": 3310.031403991161,
+      "kv_length": 49
+    }
+  ],
+  "profiling_enabled": false,
+  "note": "单次功能验证；生成循环含日志与 logits 回传，不是服务 TTFT 或正式吞吐基准。"
+}

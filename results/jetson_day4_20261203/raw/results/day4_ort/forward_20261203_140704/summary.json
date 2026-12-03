@@ -1,0 +1,128 @@
+{
+  "ort_version": "1.24.0",
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "load_seconds": 4.36605555099959,
+  "runs": [
+    {
+      "phase": "Prefill",
+      "input_tokens": 4,
+      "past_length": 0,
+      "total_length": 4,
+      "logits_shape": [
+        1,
+        4,
+        151936
+      ],
+      "kv_shape": [
+        1,
+        2,
+        4,
+        128
+      ],
+      "next_token_id": 1001,
+      "elapsed_ms": 941.8517920130398
+    },
+    {
+      "phase": "Decode",
+      "input_tokens": 1,
+      "past_length": 4,
+      "total_length": 5,
+      "logits_shape": [
+        1,
+        1,
+        151936
+      ],
+      "kv_shape": [
+        1,
+        2,
+        5,
+        128
+      ],
+      "next_token_id": 1002,
+      "elapsed_ms": 1155.2519780088915
+    }
+  ],
+  "operator_execution": [
+    {
+      "op": "Add",
+      "provider": "CUDAExecutionProvider",
+      "count": 56
+    },
+    {
+      "op": "Cast",
+      "provider": "CPUExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "Cast",
+      "provider": "CUDAExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "Gather",
+      "provider": "CPUExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "Gather",
+      "provider": "CUDAExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "GroupQueryAttention",
+      "provider": "CUDAExecutionProvider",
+      "count": 56
+    },
+    {
+      "op": "MatMul",
+      "provider": "CUDAExecutionProvider",
+      "count": 282
+    },
+    {
+      "op": "Mul",
+      "provider": "CUDAExecutionProvider",
+      "count": 112
+    },
+    {
+      "op": "ReduceSum",
+      "provider": "CUDAExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "Shape",
+      "provider": "CUDAExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "Sigmoid",
+      "provider": "CUDAExecutionProvider",
+      "count": 56
+    },
+    {
+      "op": "SimplifiedLayerNormalization",
+      "provider": "CUDAExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "SkipSimplifiedLayerNormalization",
+      "provider": "CUDAExecutionProvider",
+      "count": 112
+    },
+    {
+      "op": "Sub",
+      "provider": "CUDAExecutionProvider",
+      "count": 2
+    },
+    {
+      "op": "Transpose",
+      "provider": "CUDAExecutionProvider",
+      "count": 2
+    }
+  ],
+  "heavy_ops_outside_cuda": [],
+  "profile_path": "/home/nvidia/qwen-jetson/results/day4_ort/forward_20261203_140704/ort_profile_2026-12-03_14-07-04.json",
+  "passed": true
+}

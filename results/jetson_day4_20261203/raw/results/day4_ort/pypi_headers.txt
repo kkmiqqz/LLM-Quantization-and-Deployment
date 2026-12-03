@@ -1,0 +1,28 @@
+HTTP/2 200 
+x-pypi-last-serial: 43663207
+access-control-allow-methods: GET
+access-control-expose-headers: X-PyPI-Last-Serial
+content-security-policy: default-src 'none'; sandbox allow-top-navigation
+etag: "4YkvD73YATP0EXAi4Cn7KA"
+server: gunicorn
+cache-control: max-age=600, public
+access-control-allow-headers: Content-Type, If-Match, If-Modified-Since, If-None-Match, If-Unmodified-Since
+access-control-max-age: 86400
+access-control-allow-origin: *
+referrer-policy: origin-when-cross-origin
+accept-ranges: bytes
+date: Wed, 02 Dec 2026 06:32:08 GMT
+x-served-by: cache-iad-khef600020-IAD, cache-iad-khef600048-IAD, cache-sin-wsat1880054-SIN
+x-cache: MISS, MISS, HIT
+x-cache-hits: 0, 0, 0
+x-timer: S1796193128.062590,VS0,VE237
+content-type: text/html
+vary: Accept-Encoding, Accept
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: deny
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+permissions-policy: publickey-credentials-create=(self),publickey-credentials-get=(self),accelerometer=(),ambient-light-sensor=(),autoplay=(),battery=(),camera=(),display-capture=(),document-domain=(),encrypted-media=(),execution-while-not-rendered=(),execution-while-out-of-viewport=(),fullscreen=(),gamepad=(),geolocation=(),gyroscope=(),hid=(),identity-credentials-get=(),idle-detection=(),local-fonts=(),magnetometer=(),microphone=(),midi=(),otp-credentials=(),payment=(),picture-in-picture=(),screen-wake-lock=(),serial=(),speaker-selection=(),storage-access=(),usb=(),web-share=(),xr-spatial-tracking=()
+content-length: 194071
+

@@ -1,0 +1,106 @@
+{
+  "stop_reason": "duration_reached",
+  "actual_duration_s": 1201.2914176139993,
+  "overall": {
+    "requests": 599,
+    "successes": 599,
+    "failures": 0,
+    "ttft_ms": {
+      "mean": 122.27709304674457,
+      "stdev": 7.313681761719725
+    },
+    "e2e_ms": {
+      "mean": 2001.8724285659432,
+      "stdev": 20.64204317952369
+    },
+    "server_tps": {
+      "mean": 15.4319657233772,
+      "stdev": 0.16628989011196463
+    },
+    "output_token_counts": [
+      30
+    ]
+  },
+  "segments_5min": [
+    {
+      "requests": 150,
+      "successes": 150,
+      "failures": 0,
+      "ttft_ms": {
+        "mean": 122.90620215999999,
+        "stdev": 7.162731010865118
+      },
+      "e2e_ms": {
+        "mean": 2001.7444806533333,
+        "stdev": 19.37644075655972
+      },
+      "server_tps": {
+        "mean": 15.437479023685043,
+        "stdev": 0.1535982991132206
+      },
+      "output_token_counts": [
+        30
+      ]
+    },
+    {
+      "requests": 149,
+      "successes": 149,
+      "failures": 0,
+      "ttft_ms": {
+        "mean": 123.0812967114094,
+        "stdev": 7.495522826288522
+      },
+      "e2e_ms": {
+        "mean": 2004.5436103020133,
+        "stdev": 20.698389684855858
+      },
+      "server_tps": {
+        "mean": 15.416768115525366,
+        "stdev": 0.16420155028108488
+      },
+      "output_token_counts": [
+        30
+      ]
+    },
+    {
+      "requests": 150,
+      "successes": 150,
+      "failures": 0,
+      "ttft_ms": {
+        "mean": 122.10941728,
+        "stdev": 7.345957847101386
+      },
+      "e2e_ms": {
+        "mean": 2005.46288258,
+        "stdev": 19.5705138957379
+      },
+      "server_tps": {
+        "mean": 15.401577372958402,
+        "stdev": 0.16676143600071197
+      },
+      "output_token_counts": [
+        30
+      ]
+    },
+    {
+      "requests": 150,
+      "successes": 150,
+      "failures": 0,
+      "ttft_ms": {
+        "mean": 121.01681739333334,
+        "stdev": 7.136645195219033
+      },
+      "e2e_ms": {
+        "mean": 1995.7565486066667,
+        "stdev": 21.640496618024518
+      },
+      "server_tps": {
+        "mean": 15.47193706395431,
+        "stdev": 0.17319880213641212
+      },
+      "output_token_counts": [
+        30
+      ]
+    }
+  ]
+}
