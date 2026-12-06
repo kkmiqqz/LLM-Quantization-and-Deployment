@@ -1,0 +1,14 @@
+{
+  "model": "qwen-q4-closure",
+  "messages": [
+    {
+      "role": "user",
+      "content": "文本：设备编号为 JETSON-07，功耗模式为20W。只输出设备编号。"
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 128,
+  "stream": false,
+  "cache_prompt": false
+}

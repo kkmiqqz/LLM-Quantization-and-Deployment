@@ -1,0 +1,36 @@
+{
+  "api_success": true,
+  "answer": "```json\n{\n    \"device\": \"Jetson\",\n    \"power_w\": 20\n}\n```",
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 62,
+    "total_tokens": 86,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 62,
+    "prompt_ms": 129.506,
+    "prompt_per_token_ms": 2.088806451612903,
+    "prompt_per_second": 478.7422976541627,
+    "predicted_n": 24,
+    "predicted_ms": 1419.964,
+    "predicted_per_token_ms": 61.7375652173913,
+    "predicted_per_second": 16.197593741813172
+  },
+  "cached_tokens": 0,
+  "cache_disabled_confirmed": true,
+  "finish_reason": "stop",
+  "client_total_ms": 1561.4739529846702,
+  "start_unix_s": 1796361829.2379124,
+  "end_unix_s": 1796361830.799923,
+  "task_check": false,
+  "id": "json_format",
+  "question": "只输出一个合法 JSON 对象，不要解释或代码块。包含 device 和 power_w 两个字段，值分别为字符串 Jetson 和数字20。",
+  "expected": {
+    "device": "Jetson",
+    "power_w": 20
+  }
+}

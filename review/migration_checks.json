@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "chapters": 21,
+  "original_measurement_files_unchanged": 2912,
+  "old_note_files_backed_up": 22,
+  "model_sentinel_unchanged": true,
+  "duplicate_note_names_removed": true,
+  "renamed_script_sources_backed_up": true,
+  "existing_backup_rejected": true,
+  "audit_status": "passed_with_external_dependencies",
+  "scope": "Temporary repository migration; no GPU execution."
+}

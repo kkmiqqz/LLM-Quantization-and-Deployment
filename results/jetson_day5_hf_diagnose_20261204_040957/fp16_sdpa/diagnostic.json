@@ -1,0 +1,247 @@
+{
+  "variant": "fp16_sdpa",
+  "torch": "2.4.0+cu121",
+  "transformers": "4.51.3",
+  "python": "/opt/conda/bin/python3",
+  "question": "1+1等于几？只回答数字。",
+  "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n1+1等于几？只回答数字。<|im_end|>\n<|im_start|>assistant\n",
+  "prompt_token_ids": [
+    151644,
+    8948,
+    198,
+    2610,
+    525,
+    1207,
+    16948,
+    11,
+    3465,
+    553,
+    54364,
+    14817,
+    13,
+    1446,
+    525,
+    264,
+    10950,
+    17847,
+    13,
+    151645,
+    198,
+    151644,
+    872,
+    198,
+    16,
+    10,
+    16,
+    107106,
+    99195,
+    11319,
+    91680,
+    102104,
+    82587,
+    1773,
+    151645,
+    198,
+    151644,
+    77091,
+    198
+  ],
+  "token_zero_text": "!",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "float16",
+  "attention": "sdpa",
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "config": {
+    "vocab_size": 151936,
+    "max_position_embeddings": 32768,
+    "hidden_size": 1536,
+    "intermediate_size": 8960,
+    "num_hidden_layers": 28,
+    "num_attention_heads": 12,
+    "use_sliding_window": false,
+    "sliding_window": 32768,
+    "max_window_layers": 21,
+    "num_key_value_heads": 2,
+    "hidden_act": "silu",
+    "initializer_range": 0.02,
+    "rms_norm_eps": 1e-06,
+    "use_cache": true,
+    "rope_theta": 1000000.0,
+    "rope_scaling": null,
+    "attention_dropout": 0.0,
+    "return_dict": true,
+    "output_hidden_states": false,
+    "output_attentions": false,
+    "torchscript": false,
+    "torch_dtype": "float16",
+    "use_bfloat16": false,
+    "tf_legacy_loss": false,
+    "pruned_heads": {},
+    "tie_word_embeddings": true,
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "is_decoder": false,
+    "cross_attention_hidden_size": null,
+    "add_cross_attention": false,
+    "tie_encoder_decoder": false,
+    "max_length": 20,
+    "min_length": 0,
+    "do_sample": false,
+    "early_stopping": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "diversity_penalty": 0.0,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "typical_p": 1.0,
+    "repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "encoder_no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "num_return_sequences": 1,
+    "output_scores": false,
+    "return_dict_in_generate": false,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "architectures": [
+      "Qwen2ForCausalLM"
+    ],
+    "finetuning_task": null,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "tokenizer_class": null,
+    "prefix": null,
+    "bos_token_id": 151643,
+    "pad_token_id": null,
+    "eos_token_id": 151645,
+    "sep_token_id": null,
+    "decoder_start_token_id": null,
+    "task_specific_params": null,
+    "problem_type": null,
+    "_name_or_path": "/root/rivermind-data/models/models/Qwen--Qwen2.5-1.5B-Instruct/snapshots/master",
+    "_attn_implementation_autoset": true,
+    "transformers_version": "4.51.3",
+    "model_type": "qwen2"
+  },
+  "actual_attention": "sdpa",
+  "nonfinite_parameters": [],
+  "direct_last_logits": {
+    "count": 151936,
+    "nan": 0,
+    "inf": 0,
+    "all_finite": true,
+    "top5": [
+      {
+        "id": 17,
+        "text": "2",
+        "score": 28.28125
+      },
+      {
+        "id": 77540,
+        "text": "两",
+        "score": 18.375
+      },
+      {
+        "id": 102349,
+        "text": "答案",
+        "score": 17.390625
+      },
+      {
+        "id": 16,
+        "text": "1",
+        "score": 16.78125
+      },
+      {
+        "id": 100369,
+        "text": "两个",
+        "score": 16.15625
+      }
+    ]
+  },
+  "generate_raw_logits": {
+    "count": 151936,
+    "nan": 0,
+    "inf": 0,
+    "all_finite": true,
+    "top5": [
+      {
+        "id": 17,
+        "text": "2",
+        "score": 28.28125
+      },
+      {
+        "id": 77540,
+        "text": "两",
+        "score": 18.375
+      },
+      {
+        "id": 102349,
+        "text": "答案",
+        "score": 17.390625
+      },
+      {
+        "id": 16,
+        "text": "1",
+        "score": 16.78125
+      },
+      {
+        "id": 100369,
+        "text": "两个",
+        "score": 16.15625
+      }
+    ]
+  },
+  "generate_processed_scores": {
+    "count": 151936,
+    "nan": 0,
+    "inf": 0,
+    "all_finite": true,
+    "top5": [
+      {
+        "id": 17,
+        "text": "2",
+        "score": 28.28125
+      },
+      {
+        "id": 77540,
+        "text": "两",
+        "score": 18.375
+      },
+      {
+        "id": 102349,
+        "text": "答案",
+        "score": 17.390625
+      },
+      {
+        "id": 16,
+        "text": "1",
+        "score": 16.78125
+      },
+      {
+        "id": 100369,
+        "text": "两个",
+        "score": 16.15625
+      }
+    ]
+  },
+  "generate_first_token_id": 17,
+  "generate_first_token_text": "2",
+  "status": "diagnostic_completed"
+}

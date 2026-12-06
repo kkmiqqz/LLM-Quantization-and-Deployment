@@ -1,0 +1,16 @@
+{
+  "question": "你现在是一个设备日志解析器。请从以下日志中提取设备ID、告警级别和故障原因，并严格以JSON格式输出，不要包含任何其他废话。日志：'设备ID: 8848, 级别: CRITICAL, 故障原因: 温度过高引发自动关机'",
+  "expected": {
+    "设备ID": "8848",
+    "告警级别": "CRITICAL",
+    "故障原因": "温度过高引发自动关机"
+  },
+  "strict_rule": "Parse the complete answer directly as a JSON object; do not remove Markdown, explanations or duplicate keys",
+  "json_grammar_or_response_format": null,
+  "sampling": "greedy",
+  "seed": 42,
+  "requests_per_model": 1,
+  "scope": "One fixed extraction example, not a general quality benchmark",
+  "script_sha256": "8b4b460964db770536188ad13bdd04934ef3963ff454ceba1d7413192c33fe45",
+  "server_sha256": "6de73e42ee519db63f842ea78e3dabddfa0274ca8500c6275b5a0cb846752c24"
+}

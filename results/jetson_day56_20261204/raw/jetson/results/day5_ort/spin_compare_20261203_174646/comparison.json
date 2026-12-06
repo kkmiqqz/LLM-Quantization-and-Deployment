@@ -1,0 +1,181 @@
+{
+  "order": [
+    "spin_on_1",
+    "spin_off_1",
+    "spin_off_2",
+    "spin_on_2"
+  ],
+  "reference_dir": "/home/nvidia/qwen-jetson/results/day5_ort/graph_compare_20261203_163827/all",
+  "cases": [
+    {
+      "case": "spin_on_1",
+      "intra_op_allow_spinning": "1",
+      "formal_requests": 5,
+      "formal_start_unix_s": 1796291224.1802661,
+      "formal_end_unix_s": 1796291247.3362617,
+      "first_token_ms": {
+        "n": 5,
+        "mean": 112.1823272,
+        "stdev": 8.499144875265607,
+        "median": 109.662743,
+        "min": 105.517746,
+        "max": 126.925288
+      },
+      "generation_ms": {
+        "n": 5,
+        "mean": 4629.6342681999995,
+        "stdev": 43.18952305889332,
+        "median": 4656.906093,
+        "min": 4580.91494,
+        "max": 4664.459205
+      },
+      "decode_tps": {
+        "n": 5,
+        "mean": 6.862749833101551,
+        "stdev": 0.06384646954715373,
+        "median": 6.843296105313188,
+        "min": 6.799824099254792,
+        "max": 6.9306184955420225
+      },
+      "matches_reference_tokens": true,
+      "telemetry_samples": 49,
+      "online_cpu_mean_utilization_pct": 69.17687074829932,
+      "module_power_mean_w": 14.392469387755103,
+      "cpu_temperature_peak_c": 79.125,
+      "gpu_temperature_peak_c": 75.718,
+      "observed_gpu_frequencies_mhz": [
+        408.0
+      ],
+      "observed_nonzero_cooling_states_except_surface_alert": []
+    },
+    {
+      "case": "spin_off_1",
+      "intra_op_allow_spinning": "0",
+      "formal_requests": 5,
+      "formal_start_unix_s": 1796291264.1424348,
+      "formal_end_unix_s": 1796291287.3403194,
+      "first_token_ms": {
+        "n": 5,
+        "mean": 116.0735286,
+        "stdev": 9.47078817213305,
+        "median": 112.561927,
+        "min": 105.088395,
+        "max": 126.864207
+      },
+      "generation_ms": {
+        "n": 5,
+        "mean": 4637.95942,
+        "stdev": 34.49346458694546,
+        "median": 4630.340975,
+        "min": 4602.130401,
+        "max": 4679.530587
+      },
+      "decode_tps": {
+        "n": 5,
+        "mean": 6.855911608445645,
+        "stdev": 0.05583964976668018,
+        "median": 6.861778690510231,
+        "min": 6.77678254503123,
+        "max": 6.912289981192691
+      },
+      "matches_reference_tokens": true,
+      "telemetry_samples": 50,
+      "online_cpu_mean_utilization_pct": 68.79333333333334,
+      "module_power_mean_w": 14.2908,
+      "cpu_temperature_peak_c": 78.468,
+      "gpu_temperature_peak_c": 75.187,
+      "observed_gpu_frequencies_mhz": [
+        408.0
+      ],
+      "observed_nonzero_cooling_states_except_surface_alert": []
+    },
+    {
+      "case": "spin_off_2",
+      "intra_op_allow_spinning": "0",
+      "formal_requests": 5,
+      "formal_start_unix_s": 1796291302.9155607,
+      "formal_end_unix_s": 1796291325.9666529,
+      "first_token_ms": {
+        "n": 5,
+        "mean": 116.9943506,
+        "stdev": 8.531503704843674,
+        "median": 118.126423,
+        "min": 108.466948,
+        "max": 129.734203
+      },
+      "generation_ms": {
+        "n": 5,
+        "mean": 4608.3471324,
+        "stdev": 47.68543369033938,
+        "median": 4609.988863,
+        "min": 4546.160912,
+        "max": 4676.379312
+      },
+      "decode_tps": {
+        "n": 5,
+        "mean": 6.902665703182224,
+        "stdev": 0.06643686855615824,
+        "median": 6.902443267350904,
+        "min": 6.800851281158481,
+        "max": 6.985610150560621
+      },
+      "matches_reference_tokens": true,
+      "telemetry_samples": 49,
+      "online_cpu_mean_utilization_pct": 69.48639455782313,
+      "module_power_mean_w": 14.460163265306123,
+      "cpu_temperature_peak_c": 78.187,
+      "gpu_temperature_peak_c": 74.781,
+      "observed_gpu_frequencies_mhz": [
+        408.0
+      ],
+      "observed_nonzero_cooling_states_except_surface_alert": []
+    },
+    {
+      "case": "spin_on_2",
+      "intra_op_allow_spinning": "1",
+      "formal_requests": 5,
+      "formal_start_unix_s": 1796291342.7031991,
+      "formal_end_unix_s": 1796291365.6430416,
+      "first_token_ms": {
+        "n": 5,
+        "mean": 120.2077556,
+        "stdev": 8.597808577080782,
+        "median": 120.275765,
+        "min": 111.419923,
+        "max": 131.129253
+      },
+      "generation_ms": {
+        "n": 5,
+        "mean": 4582.3937786,
+        "stdev": 18.74470637355607,
+        "median": 4578.500267,
+        "min": 4568.326932,
+        "max": 4614.102991
+      },
+      "decode_tps": {
+        "n": 5,
+        "mean": 6.947419737167608,
+        "stdev": 0.0362528537162561,
+        "median": 6.956638139199905,
+        "min": 6.884783923681656,
+        "max": 6.977803443829524
+      },
+      "matches_reference_tokens": true,
+      "telemetry_samples": 49,
+      "online_cpu_mean_utilization_pct": 69.00340136054422,
+      "module_power_mean_w": 14.369204081632653,
+      "cpu_temperature_peak_c": 77.718,
+      "gpu_temperature_peak_c": 74.531,
+      "observed_gpu_frequencies_mhz": [
+        408.0
+      ],
+      "observed_nonzero_cooling_states_except_surface_alert": []
+    }
+  ],
+  "notes": {
+    "cpu": "Mean utilization across online cores, then across monitor samples; system-wide, not process-only",
+    "power": "Sample mean of left-hand VDD_IN readings in the approximate formal window; module input, not GPU-only",
+    "alignment": "Tegrastats uses enclosing one-second bins; auxiliary sysfs samples use acquisition wall time",
+    "cooling": "Only sampled cooling states are observed; missing frequency values are not replaced by zero"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "ort_version": "1.24.0",
+  "ort_build": "ORT Build Info: git-branch=rel-1.24.0, git-commit-id=526e527c85, build type=Release",
+  "graph_optimization": "off",
+  "intra_op_threads": 4,
+  "intra_op_spinning": 0,
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "actual_cuda_options": {
+    "sdpa_kernel": "0",
+    "use_tf32": "1",
+    "fuse_conv_bias": "0",
+    "prefer_nhwc": "0",
+    "tunable_op_max_tuning_duration_ms": "0",
+    "enable_skip_layer_norm_strict_mode": "1",
+    "tunable_op_tuning_enable": "0",
+    "tunable_op_enable": "0",
+    "use_ep_level_unified_stream": "0",
+    "device_id": "0",
+    "has_user_compute_stream": "0",
+    "gpu_external_empty_cache": "0",
+    "cudnn_conv_algo_search": "EXHAUSTIVE",
+    "cudnn_conv1d_pad_to_nc1d": "0",
+    "gpu_mem_limit": "18446744073709551615",
+    "gpu_external_alloc": "0",
+    "gpu_external_free": "0",
+    "arena_extend_strategy": "kSameAsRequested",
+    "do_copy_in_default_stream": "1",
+    "enable_cuda_graph": "0",
+    "user_compute_stream": "0",
+    "cudnn_conv_use_max_workspace": "1"
+  },
+  "fresh_kv_each_case": true,
+  "sampling": "greedy",
+  "max_new_tokens": 64,
+  "model_dir": "/home/nvidia/qwen-jetson/models/qwen-ort-cuda",
+  "cases": [
+    {
+      "id": "math_cn_add",
+      "question": "1+1等于几？只回答数字。",
+      "expected": "2"
+    },
+    {
+      "id": "math_cn_multiply",
+      "question": "7乘8等于几？只回答数字。",
+      "expected": "56"
+    },
+    {
+      "id": "math_en_subtract",
+      "question": "Answer with only the numeral: 12 minus 5.",
+      "expected": "7"
+    },
+    {
+      "id": "extract_device",
+      "question": "文本：设备编号为 JETSON-07，功耗模式为20W。只输出设备编号。",
+      "expected": "JETSON-07"
+    },
+    {
+      "id": "json_format",
+      "question": "只输出一个合法 JSON 对象，不要解释或代码块。包含 device 和 power_w 两个字段，值分别为字符串 Jetson 和数字20。",
+      "expected": {
+        "device": "Jetson",
+        "power_w": 20
+      }
+    },
+    {
+      "id": "kv_choice",
+      "question": "KV Cache主要保存什么？A. 模型权重 B. 注意力机制中的键和值 C. 最终输出文本。只输出选项字母。",
+      "expected": "B"
+    },
+    {
+      "id": "explain_quantization",
+      "question": "请用一句话解释什么是模型量化。",
+      "expected": null
+    },
+    {
+      "id": "explain_kv",
+      "question": "请用一句话解释KV Cache为什么能加速自回归生成。",
+      "expected": null
+    }
+  ],
+  "script_sha256": "a1e96cd4d996b58e459b9dd1c87d1610e74a0eaae95fc916141348491af0ab33"
+}

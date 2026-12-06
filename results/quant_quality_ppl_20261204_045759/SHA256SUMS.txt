@@ -1,0 +1,5 @@
+2f584094dc14fec7f962d8b6cc5097eabb18a04f329252070f0189a6e2fa2232  /root/rivermind-fs/results/quant_quality_ppl_20261204_045759/eval_text.txt
+8067c359c93dd3b5a7bef6de7c79e00116e5bfeb58e9e1b912d52313649547cf  ./llama.cpp/build/bin/llama-perplexity
+c3e1822ebaf95b33708e7a0bafdfbee1d07df33ef0bfbd01731100c6b86869fb  /root/rivermind-data/models/qwen-f16.gguf
+49155a9075c1eaaa583a55879064c182425418ed3b4b5b2ca1a31e52f7e0b15b  /root/rivermind-data/models/qwen-q8.gguf
+49723b3ba89ae989ddb8af91a6f5547f69767a3f0d6401138e3a9af2b508f33a  /root/rivermind-data/models/qwen-q4.gguf

@@ -1,0 +1,38 @@
+{
+  "formal_count": 5,
+  "metrics": {
+    "first_token_ms": {
+      "n": 5,
+      "mean": 263.7067522,
+      "stdev": 34.31772438081706,
+      "median": 249.570395,
+      "min": 228.119922,
+      "max": 311.464692
+    },
+    "generation_ms": {
+      "n": 5,
+      "mean": 5049.595459,
+      "stdev": 45.535919366055786,
+      "median": 5028.389569,
+      "min": 5016.333988,
+      "max": 5128.425726
+    },
+    "decode_tps": {
+      "n": 5,
+      "mean": 6.895626859148683,
+      "stdev": 0.0553269014660261,
+      "median": 6.90547158167069,
+      "min": 6.815637557579848,
+      "max": 6.967015725146899
+    }
+  },
+  "output_token_counts_including_eos": [
+    34
+  ],
+  "all_formal_tokens_equal": true,
+  "all_formal_match_warmup": true,
+  "finish_reasons": [
+    "eos"
+  ],
+  "last_answer": "模型量化是一种优化技术，通过减少模型参数的精度来降低模型的计算复杂度和内存占用，从而提高模型的执行效率和加速性能。"
+}

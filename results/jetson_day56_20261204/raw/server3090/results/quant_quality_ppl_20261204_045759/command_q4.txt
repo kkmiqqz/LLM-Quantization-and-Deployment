@@ -1,0 +1,1 @@
+./llama.cpp/build/bin/llama-perplexity -m /root/rivermind-data/models/qwen-q4.gguf -f /root/rivermind-fs/results/quant_quality_ppl_20261204_045759/eval_text.txt -ngl 99 -t 4 -c 512 -b 512 -ub 128 -ctk f16 -ctv f16 -fa off --chunks -1 

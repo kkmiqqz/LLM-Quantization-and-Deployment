@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 258, in main
+    worker(args) if args.config else orchestrate(args)
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 162, in worker
+    warmup = generate(prompt_ids, batch_size)
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 144, in generate
+    raise RuntimeError("Output did not stop naturally; inspect output before benchmarking")
+RuntimeError: Output did not stop naturally; inspect output before benchmarking

@@ -1,0 +1,14 @@
+﻿id,same_prompt_ids,ort_off_all_same_ids,hf_ort_same_ids,automatic_check,answer,output_tokens_including_eos
+math_cn_add,True,True,True,True,2,2
+math_cn_multiply,True,True,True,True,56,3
+math_en_subtract,True,True,True,True,7,2
+extract_device,True,True,True,False,设备编号：JETSON-07,10
+json_format,True,True,True,False,"```json
+{
+  ""device"": ""Jetson"",
+  ""power_w"": 20
+}
+```",24
+kv_choice,True,True,True,False,A,2
+explain_quantization,True,True,True,,模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。,32
+explain_kv,True,True,True,,KV Cache通过高效存储和快速访问关键数据，加速了自回归生成模型的训练和推理过程。,24

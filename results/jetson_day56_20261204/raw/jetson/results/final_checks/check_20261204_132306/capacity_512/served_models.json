@@ -1,0 +1,61 @@
+{
+  "models": [
+    {
+      "name": "qwen-q4-closure",
+      "model": "qwen-q4-closure",
+      "modified_at": "",
+      "size": "",
+      "digest": "",
+      "type": "model",
+      "description": "",
+      "tags": [
+        ""
+      ],
+      "capabilities": [
+        "completion"
+      ],
+      "parameters": "",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "",
+        "families": [
+          ""
+        ],
+        "parameter_size": "",
+        "quantization_level": ""
+      }
+    }
+  ],
+  "object": "list",
+  "data": [
+    {
+      "id": "qwen-q4-closure",
+      "aliases": [
+        "qwen-q4-closure"
+      ],
+      "tags": [],
+      "object": "model",
+      "architecture": {
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      },
+      "created": 1796361793,
+      "owned_by": "llamacpp",
+      "meta": {
+        "vocab_type": 2,
+        "n_vocab": 151936,
+        "n_ctx": 512,
+        "n_ctx_train": 32768,
+        "n_embd": 1536,
+        "n_params": 1543714304,
+        "size": 980097536,
+        "ftype": "Q4_K - Medium"
+      }
+    }
+  ]
+}

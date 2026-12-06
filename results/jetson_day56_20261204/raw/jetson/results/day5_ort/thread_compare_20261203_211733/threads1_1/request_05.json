@@ -1,0 +1,277 @@
+{
+  "index": 5,
+  "warmup": false,
+  "start_unix_s": 1796303924.3289928,
+  "prompt_tokens": 38,
+  "output_tokens_including_eos": 32,
+  "decode_steps": 31,
+  "first_token_ms": 111.674351,
+  "generation_ms": 4551.887276,
+  "decode_window_ms": 4440.212925,
+  "process_cpu_seconds": 0.555334848,
+  "process_cpu_core_equivalents": 0.12200101064189886,
+  "decode_tps": 6.98164716954424,
+  "finish_reason": "eos",
+  "generated_token_ids": [
+    104949,
+    108048,
+    101158,
+    44063,
+    102217,
+    100134,
+    104949,
+    9370,
+    32665,
+    45181,
+    100825,
+    27442,
+    8863,
+    105359,
+    17714,
+    101358,
+    27442,
+    8863,
+    105080,
+    3837,
+    23031,
+    101940,
+    104949,
+    9370,
+    100768,
+    102181,
+    26381,
+    33108,
+    111390,
+    100354,
+    1773,
+    151645
+  ],
+  "answer": "模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。",
+  "steps": [
+    {
+      "index": 1,
+      "token_id": 104949,
+      "kv_length": 38,
+      "step_ms": 111.668943,
+      "token_selected_elapsed_ms": 111.674351
+    },
+    {
+      "index": 2,
+      "token_id": 108048,
+      "kv_length": 39,
+      "step_ms": 146.167659,
+      "token_selected_elapsed_ms": 257.859418
+    },
+    {
+      "index": 3,
+      "token_id": 101158,
+      "kv_length": 40,
+      "step_ms": 156.131381,
+      "token_selected_elapsed_ms": 414.004559
+    },
+    {
+      "index": 4,
+      "token_id": 44063,
+      "kv_length": 41,
+      "step_ms": 135.374761,
+      "token_selected_elapsed_ms": 549.395129
+    },
+    {
+      "index": 5,
+      "token_id": 102217,
+      "kv_length": 42,
+      "step_ms": 135.079777,
+      "token_selected_elapsed_ms": 684.489659
+    },
+    {
+      "index": 6,
+      "token_id": 100134,
+      "kv_length": 43,
+      "step_ms": 134.359662,
+      "token_selected_elapsed_ms": 818.865834
+    },
+    {
+      "index": 7,
+      "token_id": 104949,
+      "kv_length": 44,
+      "step_ms": 134.085447,
+      "token_selected_elapsed_ms": 952.966001
+    },
+    {
+      "index": 8,
+      "token_id": 9370,
+      "kv_length": 45,
+      "step_ms": 134.479985,
+      "token_selected_elapsed_ms": 1087.461923
+    },
+    {
+      "index": 9,
+      "token_id": 32665,
+      "kv_length": 46,
+      "step_ms": 139.824609,
+      "token_selected_elapsed_ms": 1227.30458
+    },
+    {
+      "index": 10,
+      "token_id": 45181,
+      "kv_length": 47,
+      "step_ms": 135.431979,
+      "token_selected_elapsed_ms": 1362.761552
+    },
+    {
+      "index": 11,
+      "token_id": 100825,
+      "kv_length": 48,
+      "step_ms": 142.660781,
+      "token_selected_elapsed_ms": 1505.441245
+    },
+    {
+      "index": 12,
+      "token_id": 27442,
+      "kv_length": 49,
+      "step_ms": 141.561583,
+      "token_selected_elapsed_ms": 1647.022028
+    },
+    {
+      "index": 13,
+      "token_id": 8863,
+      "kv_length": 50,
+      "step_ms": 139.28277,
+      "token_selected_elapsed_ms": 1786.319679
+    },
+    {
+      "index": 14,
+      "token_id": 105359,
+      "kv_length": 51,
+      "step_ms": 139.218257,
+      "token_selected_elapsed_ms": 1925.563792
+    },
+    {
+      "index": 15,
+      "token_id": 17714,
+      "kv_length": 52,
+      "step_ms": 144.119892,
+      "token_selected_elapsed_ms": 2069.69978
+    },
+    {
+      "index": 16,
+      "token_id": 101358,
+      "kv_length": 53,
+      "step_ms": 141.284424,
+      "token_selected_elapsed_ms": 2211.00206
+    },
+    {
+      "index": 17,
+      "token_id": 27442,
+      "kv_length": 54,
+      "step_ms": 145.049453,
+      "token_selected_elapsed_ms": 2356.072665
+    },
+    {
+      "index": 18,
+      "token_id": 8863,
+      "kv_length": 55,
+      "step_ms": 151.07979,
+      "token_selected_elapsed_ms": 2507.173127
+    },
+    {
+      "index": 19,
+      "token_id": 105080,
+      "kv_length": 56,
+      "step_ms": 142.6475,
+      "token_selected_elapsed_ms": 2651.650948
+    },
+    {
+      "index": 20,
+      "token_id": 3837,
+      "kv_length": 57,
+      "step_ms": 146.190059,
+      "token_selected_elapsed_ms": 2797.902577
+    },
+    {
+      "index": 21,
+      "token_id": 23031,
+      "kv_length": 58,
+      "step_ms": 137.695335,
+      "token_selected_elapsed_ms": 2935.619385
+    },
+    {
+      "index": 22,
+      "token_id": 101940,
+      "kv_length": 59,
+      "step_ms": 143.045238,
+      "token_selected_elapsed_ms": 3078.68488
+    },
+    {
+      "index": 23,
+      "token_id": 104949,
+      "kv_length": 60,
+      "step_ms": 139.475031,
+      "token_selected_elapsed_ms": 3218.176968
+    },
+    {
+      "index": 24,
+      "token_id": 9370,
+      "kv_length": 61,
+      "step_ms": 144.658658,
+      "token_selected_elapsed_ms": 3362.85249
+    },
+    {
+      "index": 25,
+      "token_id": 100768,
+      "kv_length": 62,
+      "step_ms": 146.421201,
+      "token_selected_elapsed_ms": 3509.29238
+    },
+    {
+      "index": 26,
+      "token_id": 102181,
+      "kv_length": 63,
+      "step_ms": 158.362385,
+      "token_selected_elapsed_ms": 3667.700014
+    },
+    {
+      "index": 27,
+      "token_id": 26381,
+      "kv_length": 64,
+      "step_ms": 148.803184,
+      "token_selected_elapsed_ms": 3816.525375
+    },
+    {
+      "index": 28,
+      "token_id": 33108,
+      "kv_length": 65,
+      "step_ms": 141.77106,
+      "token_selected_elapsed_ms": 3958.319476
+    },
+    {
+      "index": 29,
+      "token_id": 111390,
+      "kv_length": 66,
+      "step_ms": 145.277234,
+      "token_selected_elapsed_ms": 4103.616359
+    },
+    {
+      "index": 30,
+      "token_id": 100354,
+      "kv_length": 67,
+      "step_ms": 147.481549,
+      "token_selected_elapsed_ms": 4251.117365
+    },
+    {
+      "index": 31,
+      "token_id": 1773,
+      "kv_length": 68,
+      "step_ms": 157.374038,
+      "token_selected_elapsed_ms": 4408.515212
+    },
+    {
+      "index": 32,
+      "token_id": 151645,
+      "kv_length": 69,
+      "step_ms": 143.347039,
+      "token_selected_elapsed_ms": 4551.887276
+    }
+  ],
+  "same_tokens_as_first_warmup": true
+}

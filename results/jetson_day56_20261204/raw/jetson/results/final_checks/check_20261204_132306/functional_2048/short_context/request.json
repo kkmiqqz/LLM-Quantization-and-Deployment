@@ -1,0 +1,14 @@
+{
+  "model": "qwen-q4-closure",
+  "messages": [
+    {
+      "role": "user",
+      "content": "记录：设备A工作在10W模式，设备B工作在20W模式。设备B的功耗模式是什么？只输出模式名称。"
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 128,
+  "stream": false,
+  "cache_prompt": false
+}

@@ -1,0 +1,33 @@
+{
+  "api_success": true,
+  "answer": "文本内容已经非常简洁明了，主要信息是：\n\n- 设备编号：JETSON-07\n- 功耗模式：20W\n\n如果需要进一步处理或转换，请告知具体需求。",
+  "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 54,
+    "total_tokens": 100,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 54,
+    "prompt_ms": 145.016,
+    "prompt_per_token_ms": 2.685481481481481,
+    "prompt_per_second": 372.37270370166055,
+    "predicted_n": 46,
+    "predicted_ms": 2767.945,
+    "predicted_per_token_ms": 61.509888888888895,
+    "predicted_per_second": 16.25754847007437
+  },
+  "cached_tokens": 0,
+  "cache_disabled_confirmed": true,
+  "finish_reason": "stop",
+  "client_total_ms": 2916.6623240162153,
+  "start_unix_s": 1796361826.3182073,
+  "end_unix_s": 1796361829.2355347,
+  "task_check": false,
+  "id": "extract_device",
+  "question": "文本：设备编号为 JETSON-07，功耗模式为20W。只输出设备编号。",
+  "expected": "JETSON-07"
+}

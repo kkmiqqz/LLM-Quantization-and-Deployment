@@ -1,0 +1,33 @@
+{
+  "api_success": true,
+  "answer": "B",
+  "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 62,
+    "total_tokens": 64,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 62,
+    "prompt_ms": 131.02,
+    "prompt_per_token_ms": 2.113225806451613,
+    "prompt_per_second": 473.2101969165013,
+    "predicted_n": 2,
+    "predicted_ms": 70.308,
+    "predicted_per_token_ms": 70.308,
+    "predicted_per_second": 14.223132502702393
+  },
+  "cached_tokens": 0,
+  "cache_disabled_confirmed": true,
+  "finish_reason": "stop",
+  "client_total_ms": 209.98577799764462,
+  "start_unix_s": 1796361830.8016737,
+  "end_unix_s": 1796361831.0124521,
+  "task_check": true,
+  "id": "kv_choice",
+  "question": "KV Cache主要保存什么？A. 模型权重 B. 注意力机制中的键和值 C. 最终输出文本。只输出选项字母。",
+  "expected": "B"
+}

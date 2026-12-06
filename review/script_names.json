@@ -1,0 +1,11 @@
+{
+  "jetson_final_checks.py": "jetson_day6_capacity_quality.py",
+  "check_awq_default_kernel.py": "day10_awq_function.py",
+  "inspect_awq_weights.py": "day10_awq_weights.py",
+  "check_vllm_first_logits.py": "day10_awq_logits.py",
+  "repair_awq_tied_weight.py": "day10_awq_shared_weights.py",
+  "bench_awq_verified.py": "day11_vllm_bench.py",
+  "check_awq_generation.py": "day12_awq_kernel_check.py",
+  "probe_awq_repeatability.py": "day12_awq_repeatability.py",
+  "plot_reviewed_memory.py": "day03_plot_memory.py"
+}

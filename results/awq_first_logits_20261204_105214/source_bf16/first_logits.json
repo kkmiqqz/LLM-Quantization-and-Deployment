@@ -1,0 +1,39 @@
+{
+  "generated_prefix_ids": [],
+  "score_count": 151936,
+  "nan": 0,
+  "positive_inf": 0,
+  "negative_inf": 0,
+  "finite": 151936,
+  "all_finite": true,
+  "note": "Observed at the custom logits-processor boundary; negative infinity may be intentional masking. Scores are returned unchanged.",
+  "finite_min": -20.125,
+  "finite_max": 28.375,
+  "top_finite": [
+    {
+      "id": 17,
+      "score": 28.375,
+      "text": "2"
+    },
+    {
+      "id": 77540,
+      "score": 18.375,
+      "text": "两"
+    },
+    {
+      "id": 102349,
+      "score": 17.375,
+      "text": "答案"
+    },
+    {
+      "id": 16,
+      "score": 17.125,
+      "text": "1"
+    },
+    {
+      "id": 100369,
+      "score": 16.25,
+      "text": "两个"
+    }
+  ]
+}

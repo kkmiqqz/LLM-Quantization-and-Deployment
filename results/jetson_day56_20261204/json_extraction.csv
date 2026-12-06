@@ -1,0 +1,22 @@
+﻿model,api_success,answer,finish_reason,strict_json_object,exact_fields_match,parse_error
+f16,True,"```json
+{
+  ""设备ID"": ""8848"",
+  ""告警级别"": ""CRITICAL"",
+  ""故障原因"": ""温度过高引发自动关机""
+}
+```",stop,False,,Expecting value: line 1 column 1 (char 0)
+q8,True,"```json
+{
+  ""设备ID"": ""8848"",
+  ""告警级别"": ""CRITICAL"",
+  ""故障原因"": ""温度过高引发自动关机""
+}
+```",stop,False,,Expecting value: line 1 column 1 (char 0)
+q4,True,"```json
+{
+    ""device_id"": ""8848"",
+    ""alarm_level"": ""CRITICAL"",
+    ""fault_reason"": ""温度过高引发自动关机""
+}
+```",stop,False,,Expecting value: line 1 column 1 (char 0)

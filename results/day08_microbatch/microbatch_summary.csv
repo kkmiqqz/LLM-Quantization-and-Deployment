@@ -1,0 +1,13 @@
+﻿run,model,n_ubatch,mean_tps,stdev_tps,cv_pct,reported_repetitions,source
+pp512_f16_first.json,qwen2 1.5B F16,128,12393.75,533.94,4.31,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_f16_first.json,qwen2 1.5B F16,256,17802.9,621.59,3.49,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_f16_first.json,qwen2 1.5B F16,512,17309.62,457.16,2.64,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_f16_first.json,qwen2 1.5B Q8_0,128,10517.42,400.05,3.8,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_f16_first.json,qwen2 1.5B Q8_0,256,14705.45,514.96,3.5,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_f16_first.json,qwen2 1.5B Q8_0,512,19267.54,306.41,1.59,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_q8_first.json,qwen2 1.5B Q8_0,128,10760.04,277.92,2.58,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_q8_first.json,qwen2 1.5B Q8_0,256,14873.21,475.02,3.19,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_q8_first.json,qwen2 1.5B Q8_0,512,19306.99,430.51,2.23,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_q8_first.json,qwen2 1.5B F16,128,12570.55,339.42,2.7,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_q8_first.json,qwen2 1.5B F16,256,17753.54,667.58,3.76,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"
+pp512_q8_first.json,qwen2 1.5B F16,512,17305.51,526.31,3.04,20,"results/day08_review.txt; terminal summary, no per-repeat JSON supplied"

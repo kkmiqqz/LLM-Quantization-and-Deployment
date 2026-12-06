@@ -1,0 +1,14 @@
+{
+  "model": "qwen-q4-closure",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只输出一个合法 JSON 对象，不要解释或代码块。包含 device 和 power_w 两个字段，值分别为字符串 Jetson 和数字20。"
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 128,
+  "stream": false,
+  "cache_prompt": false
+}

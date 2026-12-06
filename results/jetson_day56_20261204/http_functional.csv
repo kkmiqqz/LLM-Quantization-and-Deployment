@@ -1,0 +1,53 @@
+﻿id,question,expected,api_success,task_check,answer,cached_tokens,finish_reason,usage
+math_cn_add,1+1等于几？只回答数字。,2,True,True,2,0,stop,"{""completion_tokens"": 2, ""prompt_tokens"": 39, ""total_tokens"": 41, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+math_cn_multiply,7乘8等于几？只回答数字。,56,True,True,56,0,stop,"{""completion_tokens"": 3, ""prompt_tokens"": 39, ""total_tokens"": 42, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+math_en_subtract,Answer with only the numeral: 12 minus 5.,7,True,True,7,0,stop,"{""completion_tokens"": 2, ""prompt_tokens"": 42, ""total_tokens"": 44, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+extract_device,文本：设备编号为 JETSON-07，功耗模式为20W。只输出设备编号。,JETSON-07,True,False,"文本内容已经非常简洁明了，主要信息是：
+
+- 设备编号：JETSON-07
+- 功耗模式：20W
+
+如果需要进一步处理或转换，请告知具体需求。",0,stop,"{""completion_tokens"": 46, ""prompt_tokens"": 54, ""total_tokens"": 100, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+json_format,只输出一个合法 JSON 对象，不要解释或代码块。包含 device 和 power_w 两个字段，值分别为字符串 Jetson 和数字20。,"{""device"": ""Jetson"", ""power_w"": 20}",True,False,"```json
+{
+    ""device"": ""Jetson"",
+    ""power_w"": 20
+}
+```",0,stop,"{""completion_tokens"": 24, ""prompt_tokens"": 62, ""total_tokens"": 86, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+kv_choice,KV Cache主要保存什么？A. 模型权重 B. 注意力机制中的键和值 C. 最终输出文本。只输出选项字母。,B,True,True,B,0,stop,"{""completion_tokens"": 2, ""prompt_tokens"": 62, ""total_tokens"": 64, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+explain_quantization,请用一句话解释什么是模型量化。,,True,,模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。,0,stop,"{""completion_tokens"": 30, ""prompt_tokens"": 37, ""total_tokens"": 67, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+explain_kv,请用一句话解释KV Cache为什么能加速自回归生成。,,True,,KV Cache通过快速存储和检索模型参数，加速了自回归生成过程中的计算效率。,0,stop,"{""completion_tokens"": 21, ""prompt_tokens"": 42, ""total_tokens"": 63, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+short_context,记录：设备A工作在10W模式，设备B工作在20W模式。设备B的功耗模式是什么？只输出模式名称。,20W,True,False,设备B的工作模式是20W模式。,0,stop,"{""completion_tokens"": 11, ""prompt_tokens"": 62, ""total_tokens"": 73, ""prompt_tokens_details"": {""cached_tokens"": 0}}"
+long_context,"请阅读以下背景与记录。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+背景记录：设备按计划运行，系统持续记录状态。
+
+记录：设备A编号AX-01；设备B编号BX-02。请只输出记录中设备B的编号，不要解释。",BX-02,True,True,BX-02,0,stop,"{""completion_tokens"": 5, ""prompt_tokens"": 457, ""total_tokens"": 462, ""prompt_tokens_details"": {""cached_tokens"": 0}}"

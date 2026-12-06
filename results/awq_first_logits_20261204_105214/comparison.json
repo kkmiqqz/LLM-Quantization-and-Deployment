@@ -1,0 +1,161 @@
+[
+  {
+    "case": "source_bf16",
+    "exit_code": 0,
+    "summary": {
+      "case": "source_bf16",
+      "generated_token_ids": [
+        17
+      ],
+      "answer": "2",
+      "finish_reason": "length",
+      "first_logits": {
+        "generated_prefix_ids": [],
+        "score_count": 151936,
+        "nan": 0,
+        "positive_inf": 0,
+        "negative_inf": 0,
+        "finite": 151936,
+        "all_finite": true,
+        "note": "Observed at the custom logits-processor boundary; negative infinity may be intentional masking. Scores are returned unchanged.",
+        "finite_min": -20.125,
+        "finite_max": 28.375,
+        "top_finite": [
+          {
+            "id": 17,
+            "score": 28.375,
+            "text": "2"
+          },
+          {
+            "id": 77540,
+            "score": 18.375,
+            "text": "两"
+          },
+          {
+            "id": 102349,
+            "score": 17.375,
+            "text": "答案"
+          },
+          {
+            "id": 16,
+            "score": 17.125,
+            "text": "1"
+          },
+          {
+            "id": 100369,
+            "score": 16.25,
+            "text": "两个"
+          }
+        ]
+      },
+      "expected_first_id": 17,
+      "expected_first_text": "2"
+    }
+  },
+  {
+    "case": "source_fp16",
+    "exit_code": 0,
+    "summary": {
+      "case": "source_fp16",
+      "generated_token_ids": [
+        17
+      ],
+      "answer": "2",
+      "finish_reason": "length",
+      "first_logits": {
+        "generated_prefix_ids": [],
+        "score_count": 151936,
+        "nan": 0,
+        "positive_inf": 0,
+        "negative_inf": 0,
+        "finite": 151936,
+        "all_finite": true,
+        "note": "Observed at the custom logits-processor boundary; negative infinity may be intentional masking. Scores are returned unchanged.",
+        "finite_min": -20.078125,
+        "finite_max": 28.234375,
+        "top_finite": [
+          {
+            "id": 17,
+            "score": 28.234375,
+            "text": "2"
+          },
+          {
+            "id": 77540,
+            "score": 18.359375,
+            "text": "两"
+          },
+          {
+            "id": 102349,
+            "score": 17.359375,
+            "text": "答案"
+          },
+          {
+            "id": 16,
+            "score": 16.78125,
+            "text": "1"
+          },
+          {
+            "id": 100369,
+            "score": 16.15625,
+            "text": "两个"
+          }
+        ]
+      },
+      "expected_first_id": 17,
+      "expected_first_text": "2"
+    }
+  },
+  {
+    "case": "awq_fp16",
+    "exit_code": 0,
+    "summary": {
+      "case": "awq_fp16",
+      "generated_token_ids": [
+        0
+      ],
+      "answer": "!",
+      "finish_reason": "length",
+      "first_logits": {
+        "generated_prefix_ids": [],
+        "score_count": 151936,
+        "nan": 0,
+        "positive_inf": 0,
+        "negative_inf": 0,
+        "finite": 151936,
+        "all_finite": true,
+        "note": "Observed at the custom logits-processor boundary; negative infinity may be intentional masking. Scores are returned unchanged.",
+        "finite_min": 0.0,
+        "finite_max": 0.0,
+        "top_finite": [
+          {
+            "id": 3,
+            "score": 0.0,
+            "text": "$"
+          },
+          {
+            "id": 4,
+            "score": 0.0,
+            "text": "%"
+          },
+          {
+            "id": 1,
+            "score": 0.0,
+            "text": "\""
+          },
+          {
+            "id": 0,
+            "score": 0.0,
+            "text": "!"
+          },
+          {
+            "id": 2,
+            "score": 0.0,
+            "text": "#"
+          }
+        ]
+      },
+      "expected_first_id": 17,
+      "expected_first_text": "2"
+    }
+  }
+]

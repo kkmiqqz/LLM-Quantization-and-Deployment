@@ -1,0 +1,38 @@
+{
+  "formal_count": 5,
+  "metrics": {
+    "first_token_ms": {
+      "n": 5,
+      "mean": 116.9943506,
+      "stdev": 8.531503704843674,
+      "median": 118.126423,
+      "min": 108.466948,
+      "max": 129.734203
+    },
+    "generation_ms": {
+      "n": 5,
+      "mean": 4608.3471324,
+      "stdev": 47.68543369033938,
+      "median": 4609.988863,
+      "min": 4546.160912,
+      "max": 4676.379312
+    },
+    "decode_tps": {
+      "n": 5,
+      "mean": 6.902665703182224,
+      "stdev": 0.06643686855615824,
+      "median": 6.902443267350904,
+      "min": 6.800851281158481,
+      "max": 6.985610150560621
+    }
+  },
+  "output_token_counts_including_eos": [
+    32
+  ],
+  "all_formal_tokens_equal": true,
+  "all_formal_match_warmup": true,
+  "finish_reasons": [
+    "eos"
+  ],
+  "last_answer": "模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。"
+}

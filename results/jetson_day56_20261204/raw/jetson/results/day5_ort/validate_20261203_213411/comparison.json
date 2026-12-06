@@ -1,0 +1,92 @@
+{
+  "scope": "Eight fixed functional examples; not a general accuracy benchmark or performance test",
+  "automatic_checks_per_mode": 6,
+  "manual_checks_per_mode": 2,
+  "automatic_passes": {
+    "off": 3,
+    "all": 3
+  },
+  "same_output_cases": 8,
+  "cases": [
+    {
+      "id": "math_cn_add",
+      "off_check": true,
+      "all_check": true,
+      "same_generated_token_ids": true,
+      "off_answer": "2",
+      "all_answer": "2",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    },
+    {
+      "id": "math_cn_multiply",
+      "off_check": true,
+      "all_check": true,
+      "same_generated_token_ids": true,
+      "off_answer": "56",
+      "all_answer": "56",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    },
+    {
+      "id": "math_en_subtract",
+      "off_check": true,
+      "all_check": true,
+      "same_generated_token_ids": true,
+      "off_answer": "7",
+      "all_answer": "7",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    },
+    {
+      "id": "extract_device",
+      "off_check": false,
+      "all_check": false,
+      "same_generated_token_ids": true,
+      "off_answer": "设备编号：JETSON-07",
+      "all_answer": "设备编号：JETSON-07",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    },
+    {
+      "id": "json_format",
+      "off_check": false,
+      "all_check": false,
+      "same_generated_token_ids": true,
+      "off_answer": "```json\n{\n  \"device\": \"Jetson\",\n  \"power_w\": 20\n}\n```",
+      "all_answer": "```json\n{\n  \"device\": \"Jetson\",\n  \"power_w\": 20\n}\n```",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    },
+    {
+      "id": "kv_choice",
+      "off_check": false,
+      "all_check": false,
+      "same_generated_token_ids": true,
+      "off_answer": "A",
+      "all_answer": "A",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    },
+    {
+      "id": "explain_quantization",
+      "off_check": null,
+      "all_check": null,
+      "same_generated_token_ids": true,
+      "off_answer": "模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。",
+      "all_answer": "模型量化是一种将深度学习模型的参数从浮点数转换为固定点数的过程，以减少模型的计算复杂度和内存需求。",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    },
+    {
+      "id": "explain_kv",
+      "off_check": null,
+      "all_check": null,
+      "same_generated_token_ids": true,
+      "off_answer": "KV Cache通过高效存储和快速访问关键数据，加速了自回归生成模型的训练和推理过程。",
+      "all_answer": "KV Cache通过高效存储和快速访问关键数据，加速了自回归生成模型的训练和推理过程。",
+      "off_finish": "eos",
+      "all_finish": "eos"
+    }
+  ]
+}

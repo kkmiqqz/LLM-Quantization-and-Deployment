@@ -1,0 +1,45 @@
+[
+  {
+    "id": "math_cn_add",
+    "question": "1+1等于几？只回答数字。",
+    "expected": "2"
+  },
+  {
+    "id": "math_cn_multiply",
+    "question": "7乘8等于几？只回答数字。",
+    "expected": "56"
+  },
+  {
+    "id": "math_en_subtract",
+    "question": "Answer with only the numeral: 12 minus 5.",
+    "expected": "7"
+  },
+  {
+    "id": "extract_device",
+    "question": "文本：设备编号为 JETSON-07，功耗模式为20W。只输出设备编号。",
+    "expected": "JETSON-07"
+  },
+  {
+    "id": "json_format",
+    "question": "只输出一个合法 JSON 对象，不要解释或代码块。包含 device 和 power_w 两个字段，值分别为字符串 Jetson 和数字20。",
+    "expected": {
+      "device": "Jetson",
+      "power_w": 20
+    }
+  },
+  {
+    "id": "kv_choice",
+    "question": "KV Cache主要保存什么？A. 模型权重 B. 注意力机制中的键和值 C. 最终输出文本。只输出选项字母。",
+    "expected": "B"
+  },
+  {
+    "id": "explain_quantization",
+    "question": "请用一句话解释什么是模型量化。",
+    "expected": null
+  },
+  {
+    "id": "explain_kv",
+    "question": "请用一句话解释KV Cache为什么能加速自回归生成。",
+    "expected": null
+  }
+]

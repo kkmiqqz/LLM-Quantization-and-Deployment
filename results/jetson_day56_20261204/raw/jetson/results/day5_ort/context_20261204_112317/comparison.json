@@ -1,0 +1,214 @@
+{
+  "cases": [
+    {
+      "input_tokens": 128,
+      "metrics": {
+        "first_token_ms": {
+          "n": 5,
+          "mean": 263.7067522,
+          "stdev": 34.31772438081706,
+          "median": 249.570395,
+          "min": 228.119922,
+          "max": 311.464692
+        },
+        "generation_ms": {
+          "n": 5,
+          "mean": 5049.595459,
+          "stdev": 45.535919366055786,
+          "median": 5028.389569,
+          "min": 5016.333988,
+          "max": 5128.425726
+        },
+        "decode_tps": {
+          "n": 5,
+          "mean": 6.895626859148683,
+          "stdev": 0.0553269014660261,
+          "median": 6.90547158167069,
+          "min": 6.815637557579848,
+          "max": 6.967015725146899
+        }
+      },
+      "output_token_counts_including_eos": [
+        34
+      ],
+      "same_tokens_across_formal_requests": true,
+      "same_tokens_as_warmup": true,
+      "finish_reasons": [
+        "eos"
+      ],
+      "last_answer": "模型量化是一种优化技术，通过减少模型参数的精度来降低模型的计算复杂度和内存占用，从而提高模型的执行效率和加速性能。",
+      "logical_kv_prefill_mib": 3.5,
+      "logical_kv_final_mib": [
+        4.40234375,
+        4.40234375,
+        4.40234375,
+        4.40234375,
+        4.40234375
+      ],
+      "final_kv_lengths": [
+        161
+      ],
+      "formal_vmstat_delta_sum": {
+        "oom_kill": 0,
+        "pgmajfault": 7789,
+        "pswpin": 7733,
+        "pswpout": 63
+      },
+      "resource_sample_count": 51,
+      "formal_start_unix_s": 1796354615.4085865,
+      "formal_end_unix_s": 1796354640.6726375,
+      "minimum_mem_available_mib": 795.03515625,
+      "peak_swap_used_mib": 2087.671875,
+      "observed_gpu_mhz": [
+        408.0
+      ],
+      "observed_nonzero_throttle_states": [],
+      "module_power_mean_w": 13.416722222222223,
+      "cpu_peak_c": 69.187,
+      "gpu_peak_c": 66.562
+    },
+    {
+      "input_tokens": 512,
+      "metrics": {
+        "first_token_ms": {
+          "n": 5,
+          "mean": 685.850431,
+          "stdev": 73.54410818311304,
+          "median": 653.323625,
+          "min": 648.720911,
+          "max": 817.088542
+        },
+        "generation_ms": {
+          "n": 5,
+          "mean": 5606.7245666,
+          "stdev": 108.45575193305727,
+          "median": 5565.271356,
+          "min": 5526.45645,
+          "max": 5794.330108
+        },
+        "decode_tps": {
+          "n": 5,
+          "mean": 6.706468623299824,
+          "stdev": 0.05355336367013151,
+          "median": 6.71211004770955,
+          "min": 6.630178495941622,
+          "max": 6.765434439023611
+        }
+      },
+      "output_token_counts_including_eos": [
+        34
+      ],
+      "same_tokens_across_formal_requests": true,
+      "same_tokens_as_warmup": true,
+      "finish_reasons": [
+        "eos"
+      ],
+      "last_answer": "模型量化是一种优化技术，通过减少模型参数的精度来降低模型的计算复杂度和内存占用，从而提高模型的执行效率和加速性能。",
+      "logical_kv_prefill_mib": 14.0,
+      "logical_kv_final_mib": [
+        14.90234375,
+        14.90234375,
+        14.90234375,
+        14.90234375,
+        14.90234375
+      ],
+      "final_kv_lengths": [
+        545
+      ],
+      "formal_vmstat_delta_sum": {
+        "oom_kill": 0,
+        "pgmajfault": 2077,
+        "pswpin": 1946,
+        "pswpout": 0
+      },
+      "resource_sample_count": 56,
+      "formal_start_unix_s": 1796354657.512228,
+      "formal_end_unix_s": 1796354685.564468,
+      "minimum_mem_available_mib": 624.94140625,
+      "peak_swap_used_mib": 2159.8359375,
+      "observed_gpu_mhz": [
+        408.0
+      ],
+      "observed_nonzero_throttle_states": [],
+      "module_power_mean_w": 13.679661016949153,
+      "cpu_peak_c": 70.843,
+      "gpu_peak_c": 68.5
+    },
+    {
+      "input_tokens": 1024,
+      "metrics": {
+        "first_token_ms": {
+          "n": 5,
+          "mean": 1569.613055,
+          "stdev": 91.84815479845204,
+          "median": 1542.269576,
+          "min": 1491.322819,
+          "max": 1710.079844
+        },
+        "generation_ms": {
+          "n": 5,
+          "mean": 6602.9632346,
+          "stdev": 105.31891537220366,
+          "median": 6585.993516,
+          "min": 6475.869666,
+          "max": 6763.652059
+        },
+        "decode_tps": {
+          "n": 5,
+          "mean": 6.556497486394192,
+          "stdev": 0.043299699259491405,
+          "median": 6.542784734566579,
+          "min": 6.511160997907905,
+          "max": 6.620461400590785
+        }
+      },
+      "output_token_counts_including_eos": [
+        34
+      ],
+      "same_tokens_across_formal_requests": true,
+      "same_tokens_as_warmup": true,
+      "finish_reasons": [
+        "eos"
+      ],
+      "last_answer": "模型量化是一种优化技术，通过减少模型参数的精度来降低模型的计算复杂度和内存占用，从而提高模型的执行效率和加速性能。",
+      "logical_kv_prefill_mib": 28.0,
+      "logical_kv_final_mib": [
+        28.90234375,
+        28.90234375,
+        28.90234375,
+        28.90234375,
+        28.90234375
+      ],
+      "final_kv_lengths": [
+        1057
+      ],
+      "formal_vmstat_delta_sum": {
+        "oom_kill": 0,
+        "pgmajfault": 1528,
+        "pswpin": 1399,
+        "pswpout": 786
+      },
+      "resource_sample_count": 65,
+      "formal_start_unix_s": 1796354703.5419466,
+      "formal_end_unix_s": 1796354736.5783026,
+      "minimum_mem_available_mib": 504.04296875,
+      "peak_swap_used_mib": 2242.57421875,
+      "observed_gpu_mhz": [
+        408.0
+      ],
+      "observed_nonzero_throttle_states": [],
+      "module_power_mean_w": 13.755942028985507,
+      "cpu_peak_c": 71.812,
+      "gpu_peak_c": 70.312
+    }
+  ],
+  "notes": {
+    "timing": "In-process pre-tokenized request through selected token, including binding/synchronization/full logits CPU copy/greedy selection; excludes model loading, tokenization and text decoding",
+    "output_length": "Natural EOS, at most 64 tokens; generation durations are not matched-output-length comparisons",
+    "kv": "Logical bytes of the current FP16 KV tensors; not allocator reservation or total process/device memory. Final predicted token is not fed back, so final KV length = prompt + generated count - 1",
+    "resource_window": "Sysfs and memory samples lie in the formal start/end envelope, including brief gaps between requests. Tegrastats power uses enclosing second bins",
+    "vmstat": "System-wide counter deltas around individual formal requests; other system activity may contribute. Swap pages are not bytes; existing swap occupancy alone does not imply active paging",
+    "sessions": "Separate process/session per input length to avoid cross-length allocator carryover; each has 1 warmup and 5 formal requests",
+    "quality": "Repeated-background synthetic prompts with a shared question; manually review answers. No model-quality or source-equivalence claim"
+  }
+}

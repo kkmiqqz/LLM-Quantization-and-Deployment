@@ -1,0 +1,4 @@
+﻿input_tokens,prefill_logical_kv_mib,full_logits_mib,final_kv_length,pswpin,pswpout,pgmajfault,oom_kill,counter_scope,minimum_mem_available_mib,peak_swap_used_mib,observed_gpu_mhz,observed_nonzero_throttle_states,module_power_mean_w,cpu_peak_c,gpu_peak_c
+128,3.5,37.09375,161,7733,63,7789,0,"system-wide, summed formal request windows",795.03515625,2087.671875,[408.0],[],13.416722222222223,69.187,66.562
+512,14.0,148.375,545,1946,0,2077,0,"system-wide, summed formal request windows",624.94140625,2159.8359375,[408.0],[],13.679661016949153,70.843,68.5
+1024,28.0,296.75,1057,1399,786,1528,0,"system-wide, summed formal request windows",504.04296875,2242.57421875,[408.0],[],13.755942028985507,71.812,70.312

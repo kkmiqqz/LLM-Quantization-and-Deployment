@@ -1,0 +1,5 @@
+﻿input_tokens,theoretical_kv_mib,allocated_delta_after_deleting_outputs_mib,forward_peak_delta_mib,extra_delta_above_theory_mib
+128,3.5,11.66,124.22,8.16
+512,14.0,22.16,469.03,8.16
+1024,28.0,36.16,930.91,8.159999999999997
+2048,56.0,64.16,1852.16,8.159999999999997

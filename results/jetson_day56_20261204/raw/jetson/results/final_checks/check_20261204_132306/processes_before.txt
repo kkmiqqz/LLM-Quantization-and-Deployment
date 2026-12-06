@@ -1,0 +1,364 @@
+    PID COMMAND           RSS
+      1 systemd          8684
+      2 kthreadd            0
+      3 rcu_gp              0
+      4 rcu_par_gp          0
+      5 slub_flushwq        0
+      6 netns               0
+      8 kworker/0:0H-kb     0
+     10 mm_percpu_wq        0
+     11 rcu_tasks_kthre     0
+     12 rcu_tasks_rude_     0
+     13 rcu_tasks_trace     0
+     14 ksoftirqd/0         0
+     15 rcu_preempt         0
+     16 migration/0         0
+     17 cpuhp/0             0
+     18 cpuhp/1             0
+     19 migration/1         0
+     20 ksoftirqd/1         0
+     22 kworker/1:0H-ev     0
+     23 cpuhp/2             0
+     24 migration/2         0
+     25 ksoftirqd/2         0
+     27 kworker/2:0H-kb     0
+     28 cpuhp/3             0
+     29 migration/3         0
+     30 ksoftirqd/3         0
+     32 kworker/3:0H-ev     0
+     33 cpuhp/4             0
+     34 migration/4         0
+     35 ksoftirqd/4         0
+     37 kworker/4:0H-ev     0
+     38 cpuhp/5             0
+     39 migration/5         0
+     40 ksoftirqd/5         0
+     42 kworker/5:0H-ev     0
+     43 kdevtmpfs           0
+     44 inet_frag_wq        0
+     51 kauditd             0
+     52 oom_reaper          0
+     53 writeback           0
+     54 kcompactd0          0
+     55 ksmd                0
+     56 khugepaged          0
+     67 cryptd              0
+     86 kintegrityd         0
+     87 kblockd             0
+     88 blkcg_punt_bio      0
+     89 tpm_dev_wq          0
+     90 ata_sff             0
+     91 edac-poller         0
+     92 devfreq_wq          0
+     93 watchdogd           0
+     96 kworker/3:1H-kb     0
+     97 rpciod              0
+     98 kworker/u13:0       0
+     99 xprtiod             0
+    127 kswapd0             0
+    128 nfsiod              0
+    132 vfio-irqfd-clea     0
+    133 bch_btree_io        0
+    134 bcache              0
+    135 bch_journal         0
+    136 dm_bufio_cache      0
+    138 krfcommd            0
+    139 pr/tty0             0
+    140 pr/ttyTCU0          0
+    143 irq/113-3160000     0
+    145 irq/114-3180000     0
+    148 irq/115-31b0000     0
+    149 irq/165-c240000     0
+    150 irq/166-c250000     0
+    151 irq/225-3520000     0
+    152 irq/123-3610000     0
+    153 irq/120-3610000     0
+    173 kworker/4:1H-kb     0
+    178 irq/189-tegra-p     0
+    179 nvme-wq             0
+    180 nvme-reset-wq       0
+    181 nvme-delete-wq      0
+    190 irq/189-aerdrv      0
+    191 irq/191-tegra-p     0
+    193 irq/235-nvme0q0     0
+    194 irq/236-nvme0q1     0
+    195 irq/237-nvme0q2     0
+    196 irq/238-nvme0q3     0
+    197 irq/239-nvme0q4     0
+    198 irq/240-nvme0q5     0
+    199 irq/241-nvme0q6     0
+    203 jbd2/nvme0n1p1-     0
+    204 ext4-rsv-conver     0
+    205 kworker/2:1H-kb     0
+    214 mld                 0
+    215 ipv6_addrconf       0
+    246 systemd-journal 15924
+    255 kworker/1:1H-kb     0
+    273 nvmap-bz            0
+    274 irq/186-host1x_     0
+    275 irq/201-gk20a_s     0
+    276 irq/202-gk20a_s     0
+    277 irq/203-gk20a_s     0
+    278 irq/204-gk20a_n     0
+    279 irq/117-3210000     0
+    280 spi0                0
+    281 irq/118-3230000     0
+    282 spi1                0
+    292 nv-tee-supplica  1168
+    295 tee-supplicant    936
+    297 optee_bus_scan      0
+    307 systemd-udevd    2192
+    308 kworker/0:1H-ev     0
+    309 systemd-udevd    1396
+    310 systemd-udevd    1396
+    311 systemd-udevd    1424
+    312 systemd-udevd    1396
+    313 systemd-udevd    2904
+    314 systemd-udevd    1396
+    315 systemd-udevd    1164
+    316 systemd-udevd    1424
+    318 systemd-udevd    1332
+    319 systemd-udevd    1396
+    322 systemd-udevd    1396
+    323 systemd-udevd    1396
+    324 15820000.crypto     0
+    325 15840000.crypto     0
+    331 systemd-udevd    1396
+    332 systemd-udevd    1396
+    333 systemd-udevd    1392
+    334 systemd-udevd    1424
+    335 systemd-udevd    1396
+    339 systemd-udevd    1392
+    341 kworker/5:1H-kb     0
+    342 systemd-udevd    1396
+    344 systemd-udevd    1148
+    345 systemd-udevd    1368
+    346 systemd-udevd    1304
+    347 systemd-udevd    1396
+    348 systemd-udevd    1396
+    349 systemd-udevd     492
+    350 systemd-udevd    1332
+    351 systemd-udevd    1396
+    352 systemd-udevd    1396
+    364 pva_task_status     0
+    365 irq/244-pva-isr     0
+    366 irq/245-pva-isr     0
+    367 irq/246-pva-isr     0
+    368 irq/247-pva-isr     0
+    369 irq/248-pva-isr     0
+    370 irq/249-pva-isr     0
+    371 irq/250-pva-isr     0
+    372 irq/251-pva-isr     0
+    373 irq/252-pva-isr     0
+    375 irq/223-bc00000     0
+    376 capture-control     0
+    377 capture             0
+    467 irq/187-tegra-p     0
+    476 irq/254-nvvrs-p     0
+    481 irq/218-tegra_d     0
+    488 irq/219-tegra_d     0
+    489 dce-async-ipc-w     0
+    490 nv_queue            0
+    491 nv_queue            0
+    492 irq/187-aerdrv      0
+    678 haveged          1204
+    679 rpcbind           720
+    680 systemd-resolve  3288
+    683 systemd-timesyn  2572
+    689 avahi-daemon     2404
+    690 dbus-daemon      4744
+    691 NetworkManager   7596
+    694 jtop             1780
+    699 networkd-dispat  3224
+    704 python3          1356
+    711 polkitd          7480
+    713 power-profiles-  3760
+    715 lpd                20
+    716 rsyslogd         2076
+    717 awesun_daemon    1788
+    718 seatd             460
+    729 snapd           26808
+    735 accounts-daemon  4188
+    746 switcheroo-cont  3248
+    754 systemd-logind   2908
+    767 udisksd          6160
+    771 awesun           6968
+    775 wpa_supplicant   1396
+    776 sugov:0             0
+    777 sugov:4             0
+    786 avahi-daemon       68
+    814 ModemManager     3412
+    819 tailscaled      31996
+    896 nvfancontrol     1328
+    925 sw-quiesce          0
+    936 nvgpu_channel_p     0
+    950 nvgpu_pg_init_g     0
+    974 nvgpu_clk_arb_p     0
+    995 file-storage        0
+   1080 nvargus-daemon   2576
+   1082 nvmemwarning.sh  1908
+   1098 nvs-service       992
+   1107 jtop             1576
+   1109 run-cups-browse   316
+   1116 run-cupsd         312
+   1137 ToDesk_Service  25448
+   1149 python3          4708
+   1166 pr/ramoops-1        0
+   1175 sshd             1900
+   1177 jtop             1716
+   1193 cron             1416
+   1241 kerneloops        112
+   1337 kerneloops        108
+   1338 gdm3             4328
+   1342 nxserver.bin    60420
+   1366 agetty              0
+   1368 gdm-session-wor  3648
+   1374 agetty              0
+   1451 nvphsd            640
+   1455 nvphsd           1072
+   1487 systemd          5264
+   1498 (sd-pam)          368
+   1657 pipewire         1996
+   1658 pipewire-media-  1772
+   1659 pulseaudio       7964
+   1779 rtkit-daemon      736
+   1798 gnome-keyring-d  2732
+   1800 dbus-daemon      3712
+   1804 gdm-x-session    3024
+   1806 Xorg            320908
+   1809 nvidia-modeset/     0
+   1810 nvidia-modeset/     0
+   1812 nvidia              0
+   1813 nv_queue            0
+   1838 nvidia-drm-nv-t     0
+   1839 card1-crtc0         0
+   1840 card1-crtc1         0
+   1888 nxd              2760
+   1940 gnome-session-b  5328
+   2142 at-spi-bus-laun  4080
+   2158 dbus-daemon      2628
+   2187 gnome-session-c   404
+   2197 gvfsd            3420
+   2204 gvfsd-fuse       2456
+   2206 gnome-session-b  6040
+   2265 gnome-shell     282224
+   2323 xdg-permission-  2528
+   2325 gnome-shell-cal  3948
+   2334 evolution-sourc  5164
+   2343 goa-daemon       6272
+   2344 upowerd          3392
+   2348 evolution-calen  6548
+   2362 goa-identity-se  3984
+   2363 dconf-service    3716
+   2376 evolution-addre  5184
+   2379 gvfs-udisks2-vo  5608
+   2403 gvfs-goa-volume  3080
+   2415 gvfs-afc-volume  3156
+   2420 gvfs-gphoto2-vo  3424
+   2424 gvfs-mtp-volume  3324
+   2446 packagekitd     47976
+   2457 gvfsd-trash      4024
+   2467 gjs             13144
+   2469 at-spi2-registr  4148
+   2481 xdg-desktop-por  6436
+   2486 sh                504
+   2489 gsd-a11y-settin  3128
+   2491 gsd-color        8960
+   2495 gsd-datetime     5180
+   2496 gsd-housekeepin  3512
+   2497 gsd-keyboard     6312
+   2499 gsd-media-keys   8272
+   2502 ibus-daemon      5220
+   2503 gsd-power        8428
+   2505 gsd-print-notif  3884
+   2506 gsd-rfkill       3516
+   2508 gsd-screensaver  2200
+   2520 gsd-sharing      4484
+   2521 gsd-smartcard    2956
+   2537 gsd-sound        3436
+   2538 gsd-disk-utilit  3792
+   2548 awesun          125968
+   2555 gnome-software  29284
+   2556 gsd-wacom        6424
+   2563 gsd-xsettings    8160
+   2571 ToDesk          187416
+   2575 xdg-document-po  3444
+   2577 ibus-dconf       3148
+   2580 evolution-alarm 10120
+   2583 ibus-extension- 10664
+   2585 python3         19504
+   2594 ibus-x11         6400
+   2600 ibus-portal      3112
+   2606 fusermount3       432
+   2645 gsd-printer      4244
+   2652 colord           4600
+   2663 cupsd            1436
+   2691 xdg-desktop-por 24844
+   2725 cups-browsed     1704
+   2876 gjs              9256
+   2920 python3          2732
+   2921 python3          2684
+   2922 python3          2684
+   2923 python3          2744
+   2925 python3          2748
+   2927 python3          2712
+   2928 python3          2708
+   2929 python3          2836
+   2932 python3          6836
+   2934 python3          6660
+   2935 python3          6432
+   2936 python3          6780
+   2937 python3          6712
+   2938 python3          6576
+   2941 python3          6692
+   2943 python3          6560
+   2944 python3          6364
+   2945 python3          3028
+   2946 python3          5888
+   2947 ibus-engine-sim  3664
+   2969 tracker-miner-f 14768
+   2995 xdg-desktop-por  7124
+   3213 gvfsd-metadata   3300
+   3853 dbus-launch         0
+   3854 dbus-daemon      1600
+   4857 nxexec           2152
+   4858 nxnode.bin      444748
+   4933 nxrunner.bin     8064
+   7869 update-notifier 12220
+2100371 nautilus        24680
+2231144 kworker/2:0-eve     0
+2370464 uuidd             240
+2381121 bash             1984
+2440086 kworker/5:1-eve     0
+2832763 kworker/3:2-cgr     0
+2834870 ToDesk_Session  362696
+2835235 kworker/1:2-eve     0
+2839270 gnome-terminal- 34916
+2839328 bash             3584
+2939009 kworker/4:1-eve     0
+2968487 kworker/1:0         0
+2975562 kworker/0:1-eve     0
+3136571 kworker/u12:4-d     0
+3226105 kworker/0:0-eve     0
+3357047 kworker/u12:1-e     0
+3423994 kworker/2:2-eve     0
+3441041 kworker/u12:0-e     0
+3449045 kworker/2:1-eve     0
+3449902 sleep             760
+3450677 kworker/3:1-eve     0
+3465540 kworker/u12:2-d     0
+3467137 kworker/u12:3       0
+3467793 bash             2648
+3469308 sleep             760
+3470044 python3         18220
+3470197 sh                792
+3470215 ps               1524
+3470216 ps               1520
+3481569 kworker/5:2-eve     0
+3512446 kworker/3:0-eve     0
+3565303 nxserver.bin     7832
+3565758 nxexec           2584
+3565762 nxnode.bin      23500
+3565904 nxcodec.bin     123356
+3982511 gjs             29888
+4066672 kworker/4:2-eve     0

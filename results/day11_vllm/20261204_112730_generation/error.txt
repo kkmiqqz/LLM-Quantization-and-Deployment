@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 258, in main
+    worker(args) if args.config else orchestrate(args)
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 213, in orchestrate
+    raise RuntimeError(f"{name} failed; preserve this result directory")
+RuntimeError: 03_marlin_eager failed; preserve this result directory

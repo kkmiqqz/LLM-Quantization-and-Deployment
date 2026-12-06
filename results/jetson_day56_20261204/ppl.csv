@@ -1,0 +1,4 @@
+﻿model,ppl,tool_reported_uncertainty,chunks,context,relative_to_f16_pct
+f16,13.4817,1.56765,2,512,0.0
+q8,13.5357,1.57742,2,512,0.40054295823226393
+q4,14.7094,1.74695,2,512,9.106418330032561

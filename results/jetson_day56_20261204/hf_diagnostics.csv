@@ -1,0 +1,4 @@
+﻿variant,actual_attention,nonfinite_parameters,direct_last_logits,generate_first_token_id,generate_first_token_text
+fp16_eager,eager,[],"{""count"": 151936, ""nan"": 151936, ""inf"": 0, ""all_finite"": false}",0,!
+fp16_sdpa,sdpa,[],"{""count"": 151936, ""nan"": 0, ""inf"": 0, ""all_finite"": true, ""top5"": [{""id"": 17, ""text"": ""2"", ""score"": 28.28125}, {""id"": 77540, ""text"": ""两"", ""score"": 18.375}, {""id"": 102349, ""text"": ""答案"", ""score"": 17.390625}, {""id"": 16, ""text"": ""1"", ""score"": 16.78125}, {""id"": 100369, ""text"": ""两个"", ""score"": 16.15625}]}",17,2
+bf16_eager,eager,[],"{""count"": 151936, ""nan"": 0, ""inf"": 0, ""all_finite"": true, ""top5"": [{""id"": 17, ""text"": ""2"", ""score"": 28.0}, {""id"": 77540, ""text"": ""两"", ""score"": 18.0}, {""id"": 102349, ""text"": ""答案"", ""score"": 17.25}, {""id"": 16, ""text"": ""1"", ""score"": 16.5}, {""id"": 100369, ""text"": ""两个"", ""score"": 16.0}]}",17,2

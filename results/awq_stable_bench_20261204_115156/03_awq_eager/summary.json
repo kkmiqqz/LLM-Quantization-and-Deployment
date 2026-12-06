@@ -1,0 +1,32 @@
+{
+  "1": {
+    "measurements": 5,
+    "batch_size": 1,
+    "wall_ms_mean": 450.06217397749424,
+    "wall_ms_sample_std": 1.8368089401643646,
+    "wall_ms_median": 450.4193253815174,
+    "output_tokens_per_second": 73.32320267743762,
+    "output_lengths_per_request": [
+      33
+    ],
+    "finish_reasons": [
+      "stop"
+    ],
+    "all_match_first_warmup": true
+  },
+  "4": {
+    "measurements": 5,
+    "batch_size": 4,
+    "wall_ms_mean": 482.30927661061287,
+    "wall_ms_sample_std": 14.59080870872046,
+    "wall_ms_median": 474.5872598141432,
+    "output_tokens_per_second": 273.6833115208123,
+    "output_lengths_per_request": [
+      33
+    ],
+    "finish_reasons": [
+      "stop"
+    ],
+    "all_match_first_warmup": true
+  }
+}

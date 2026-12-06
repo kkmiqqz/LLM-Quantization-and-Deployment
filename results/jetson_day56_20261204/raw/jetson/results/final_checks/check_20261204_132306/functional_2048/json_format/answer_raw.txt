@@ -1,0 +1,6 @@
+```json
+{
+    "device": "Jetson",
+    "power_w": 20
+}
+```

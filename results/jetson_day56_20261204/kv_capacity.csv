@@ -1,0 +1,4 @@
+﻿context_capacity,reported_kv_mib,theoretical_kv_mib,server_rss_median_mib,mem_available_median_mib,prompt_tokens,completion_tokens,cached_tokens
+512,14.0,14.0,1662.24609375,3146.4375,38,30,0
+2048,56.0,56.0,1704.31640625,3095.109375,38,30,0
+4096,112.0,112.0,1772.08203125,3023.4609375,38,30,0

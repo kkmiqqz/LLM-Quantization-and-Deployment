@@ -1,0 +1,25 @@
+{
+  "input_archive_sha256": {
+    "3090_quality_closure_20261204_051007.tar.gz": "d8c2f80e7ba83923c53435b8cd049c8ec1b0c4c4ee4bed32b6ef4a0969d9aa18",
+    "jetson_day5_final_20261204_132716.tar.gz": "30856a9869ffb4fb86bd02b1e0a99524c89c7a04f6420b6d0a78b743a5dec6b0"
+  },
+  "performance_groups": 14,
+  "performance_requests_including_warmup": 84,
+  "formal_performance_requests": 70,
+  "ort_graph_equivalent_cases": 8,
+  "hf_ort_equivalent_cases": 8,
+  "http_api_successes": 10,
+  "http_automatic_passes": 5,
+  "http_automatic_cases": 8,
+  "excluded": [
+    "spin_compare_20261203_171230: MAXN, aborted before performance measurement",
+    "HF eager runs 040108/041711/041826: invalid reference; diagnosis found NaN logits"
+  ],
+  "notes": [
+    "Sample standard deviations are not confidence intervals.",
+    "Resource comparison fields use the original drivers' window definitions; system-wide counters.",
+    "Missing telemetry is left absent; no missing frequency is converted to zero.",
+    "CPU average is system-wide; process_cpu_core_equivalents is a different metric.",
+    "PPL +/- is the tool's estimate, not repeat-to-repeat sample standard deviation."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "source_fp16": {
+    "1": {
+      "measurements": 10,
+      "batch_size": 1,
+      "wall_ms_mean": 388.4487194940448,
+      "wall_ms_sample_std": 12.302027800800815,
+      "wall_ms_median": 390.287003479898,
+      "output_tokens_per_second": 82.37895607348136,
+      "output_lengths_per_request": [
+        32
+      ],
+      "finish_reasons": [
+        "stop"
+      ],
+      "all_match_first_warmup": true
+    },
+    "4": {
+      "measurements": 10,
+      "batch_size": 4,
+      "wall_ms_mean": 413.58442083001137,
+      "wall_ms_sample_std": 13.06302370093648,
+      "wall_ms_median": 417.34436713159084,
+      "output_tokens_per_second": 309.489413897942,
+      "output_lengths_per_request": [
+        32
+      ],
+      "finish_reasons": [
+        "stop"
+      ],
+      "all_match_first_warmup": true
+    }
+  },
+  "awq_eager": {
+    "1": {
+      "measurements": 10,
+      "batch_size": 1,
+      "wall_ms_mean": 447.9091990739107,
+      "wall_ms_sample_std": 4.086119598574579,
+      "wall_ms_median": 448.9856902509928,
+      "output_tokens_per_second": 73.67564691287927,
+      "output_lengths_per_request": [
+        33
+      ],
+      "finish_reasons": [
+        "stop"
+      ],
+      "all_match_first_warmup": true
+    },
+    "4": {
+      "measurements": 10,
+      "batch_size": 4,
+      "wall_ms_mean": 471.9351075589657,
+      "wall_ms_sample_std": 14.641017518618185,
+      "wall_ms_median": 465.98063595592976,
+      "output_tokens_per_second": 279.69947114711596,
+      "output_lengths_per_request": [
+        33
+      ],
+      "finish_reasons": [
+        "stop"
+      ],
+      "all_match_first_warmup": true
+    }
+  }
+}

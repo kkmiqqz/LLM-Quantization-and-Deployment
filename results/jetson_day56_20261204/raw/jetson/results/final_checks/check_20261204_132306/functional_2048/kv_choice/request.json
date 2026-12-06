@@ -1,0 +1,14 @@
+{
+  "model": "qwen-q4-closure",
+  "messages": [
+    {
+      "role": "user",
+      "content": "KV Cache主要保存什么？A. 模型权重 B. 注意力机制中的键和值 C. 最终输出文本。只输出选项字母。"
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 128,
+  "stream": false,
+  "cache_prompt": false
+}

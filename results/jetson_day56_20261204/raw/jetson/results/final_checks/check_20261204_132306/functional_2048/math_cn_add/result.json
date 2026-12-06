@@ -1,0 +1,33 @@
+{
+  "api_success": true,
+  "answer": "2",
+  "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 39,
+    "total_tokens": 41,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 39,
+    "prompt_ms": 106.227,
+    "prompt_per_token_ms": 2.7237692307692307,
+    "prompt_per_second": 367.1382981727809,
+    "predicted_n": 2,
+    "predicted_ms": 65.415,
+    "predicted_per_token_ms": 65.415,
+    "predicted_per_second": 15.287013681877244
+  },
+  "cached_tokens": 0,
+  "cache_disabled_confirmed": true,
+  "finish_reason": "stop",
+  "client_total_ms": 184.53472599503584,
+  "start_unix_s": 1796361825.6626985,
+  "end_unix_s": 1796361825.8478613,
+  "task_check": true,
+  "id": "math_cn_add",
+  "question": "1+1等于几？只回答数字。",
+  "expected": "2"
+}

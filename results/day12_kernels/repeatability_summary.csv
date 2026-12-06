@@ -1,0 +1,3 @@
+﻿kernel,natural_requests,unique_token_sequences,natural_stop_count,length_stop_count,step1_max_abs_difference_to_reference,step17_matching_prefix_observations,step17_max_abs_difference_to_reference
+awq,5,1,5,0,0.0,5,0.0
+awq_marlin,5,3,3,2,5.85546875,4,3.21484375

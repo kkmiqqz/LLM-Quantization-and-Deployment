@@ -1,0 +1,37 @@
+{
+  "model": "/home/nvidia/qwen-jetson/models/qwen-q4.gguf",
+  "model_bytes": 986048672,
+  "model_sha256": "49723b3ba89ae989ddb8af91a6f5547f69767a3f0d6401138e3a9af2b508f33a",
+  "server_sha256": "569786cbfed0d413f38118a0ae26ab7f5eefa3bb8490b661c785960d3020db1a",
+  "script_sha256": "f7c5257e4b2525abef0cdc9a0004594bf923a40964ec23c0115d5d08ed94ab94",
+  "contexts": [
+    512,
+    2048,
+    4096
+  ],
+  "np": 1,
+  "threads": 4,
+  "batch": 512,
+  "ubatch": 128,
+  "kv_types": [
+    "f16",
+    "f16"
+  ],
+  "flash_attention": "off",
+  "power_mode": "20W",
+  "sampling": "greedy",
+  "seed": 42,
+  "kv_theory": {
+    "layers": 28,
+    "kv_heads": 2,
+    "head_dim": 128,
+    "bytes_per_element": 2
+  },
+  "notes": {
+    "memory": "Five observations at 500 ms intervals after readiness/request; not a proof of global memory steady state. MemTotal-MemAvailable is a system-use estimate, not model VRAM. RSS does not cover all shared GPU allocations.",
+    "kv": "Core comparison is engine-reported KV allocation, not small differences in total system RAM. All allocation evidence is retained; last allocation per device is summarised.",
+    "functional": "Ten fixed requests, one each, after a separate warmup. Eight exact/JSON checks and two manual reviews; no general accuracy or P99 claim.",
+    "timing": "Non-streaming client total time and raw server timings are saved for inspection, not TTFT or repeated performance statistics.",
+    "format": "No JSON grammar/schema constraints and no Markdown removal."
+  }
+}

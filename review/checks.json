@@ -1,0 +1,138 @@
+{
+  "status": "passed_with_external_dependencies",
+  "chapter_count": 21,
+  "readme_count": 2,
+  "relative_links_checked": 316,
+  "bash_blocks_syntax_checked": 64,
+  "broken_links": [],
+  "shell_errors": [],
+  "fence_errors": [],
+  "external_files_not_in_package": [
+    "llama.cpp/bench-results/pp512_f16_first.json",
+    "llama.cpp/bench-results/pp512_q8_first.json"
+  ],
+  "metrics": {
+    "3090_bench.json": {
+      "rows_verified": 9
+    },
+    "3090_bench_deep.json": {
+      "rows_verified": 30
+    },
+    "huffman": {
+      "tensor_count": 197,
+      "integer_count": 1543569408,
+      "saving_bytes": 55152274,
+      "estimated_saving_pct": 3.362856397594227
+    },
+    "service": {
+      "request_count": 599,
+      "first_content_ms_mean": 122.27709304674457,
+      "full_response_ms_mean": 2001.8724285659432
+    },
+    "vllm_fp16_awq": {
+      "input_token_count": 38,
+      "configurations": {
+        "source_fp16": {
+          "1": {
+            "measurements": 10,
+            "batch_size": 1,
+            "wall_ms_mean": 388.4487194940448,
+            "wall_ms_sample_std": 12.302027800800815,
+            "wall_ms_median": 390.287003479898,
+            "output_tokens_per_second": 82.37895607348136,
+            "output_lengths_per_request": [
+              32
+            ],
+            "finish_reasons": [
+              "stop"
+            ],
+            "all_match_first_warmup": true
+          },
+          "4": {
+            "measurements": 10,
+            "batch_size": 4,
+            "wall_ms_mean": 413.58442083001137,
+            "wall_ms_sample_std": 13.06302370093648,
+            "wall_ms_median": 417.34436713159084,
+            "output_tokens_per_second": 309.489413897942,
+            "output_lengths_per_request": [
+              32
+            ],
+            "finish_reasons": [
+              "stop"
+            ],
+            "all_match_first_warmup": true
+          }
+        },
+        "awq_eager": {
+          "1": {
+            "measurements": 10,
+            "batch_size": 1,
+            "wall_ms_mean": 447.9091990739107,
+            "wall_ms_sample_std": 4.086119598574579,
+            "wall_ms_median": 448.9856902509928,
+            "output_tokens_per_second": 73.67564691287927,
+            "output_lengths_per_request": [
+              33
+            ],
+            "finish_reasons": [
+              "stop"
+            ],
+            "all_match_first_warmup": true
+          },
+          "4": {
+            "measurements": 10,
+            "batch_size": 4,
+            "wall_ms_mean": 471.9351075589657,
+            "wall_ms_sample_std": 14.641017518618185,
+            "wall_ms_median": 465.98063595592976,
+            "output_tokens_per_second": 279.69947114711596,
+            "output_lengths_per_request": [
+              33
+            ],
+            "finish_reasons": [
+              "stop"
+            ],
+            "all_match_first_warmup": true
+          }
+        }
+      },
+      "independent_loads": {
+        "source_fp16": 2,
+        "awq_eager": 2
+      },
+      "formal_batches": 40,
+      "formal_requests": 100,
+      "unique_formal_token_sequences": {
+        "source_fp16": 1,
+        "awq_eager": 1
+      },
+      "scope": "Local synchronous generate wall time; excludes load and input tokenization; includes prefill and decode."
+    },
+    "kernel_repeatability": {
+      "awq": {
+        "natural_output_lengths": [
+          33,
+          33,
+          33,
+          33,
+          33
+        ],
+        "unique_token_sequences": 1,
+        "natural_stop_count": 5
+      },
+      "awq_marlin": {
+        "natural_output_lengths": [
+          64,
+          33,
+          64,
+          33,
+          33
+        ],
+        "unique_token_sequences": 3,
+        "natural_stop_count": 3
+      }
+    }
+  },
+  "scope": "Local links, shell syntax, archived statistics; no model installation, GPU execution or live endpoint checks."
+}

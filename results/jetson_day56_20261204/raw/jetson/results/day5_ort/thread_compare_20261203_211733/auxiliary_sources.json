@@ -1,0 +1,20 @@
+{
+  "gpu_cur_freq_files": [
+    "/sys/class/devfreq/17000000.gpu/cur_freq"
+  ],
+  "cooling_files": {
+    "cooling_device1:cpufreq-cpu4": "/sys/class/thermal/cooling_device1/cur_state",
+    "cooling_device11:hot-surface-alert": "/sys/class/thermal/cooling_device11/cur_state",
+    "cooling_device8:soc0-throttle-alert": "/sys/class/thermal/cooling_device8/cur_state",
+    "cooling_device6:cv1-throttle-alert": "/sys/class/thermal/cooling_device6/cur_state",
+    "cooling_device4:gpu-throttle-alert": "/sys/class/thermal/cooling_device4/cur_state",
+    "cooling_device12:devfreq-17000000.gpu": "/sys/class/thermal/cooling_device12/cur_state",
+    "cooling_device0:cpufreq-cpu0": "/sys/class/thermal/cooling_device0/cur_state",
+    "cooling_device10:soc2-throttle-alert": "/sys/class/thermal/cooling_device10/cur_state",
+    "cooling_device9:soc1-throttle-alert": "/sys/class/thermal/cooling_device9/cur_state",
+    "cooling_device7:cv2-throttle-alert": "/sys/class/thermal/cooling_device7/cur_state",
+    "cooling_device5:cv0-throttle-alert": "/sys/class/thermal/cooling_device5/cur_state",
+    "cooling_device3:cpu-throttle-alert": "/sys/class/thermal/cooling_device3/cur_state"
+  },
+  "interval_s": 0.5
+}

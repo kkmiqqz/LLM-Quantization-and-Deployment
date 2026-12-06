@@ -1,0 +1,17 @@
+{
+  "source": "/root/rivermind-data/models/qwen-awq",
+  "destination": "/root/rivermind-data/models/qwen-awq-tiedfix",
+  "change": {
+    "old_key": "lm_head.weight",
+    "new_key": "model.embed_tokens.weight"
+  },
+  "tensor_count": 730,
+  "tensor_payload_bytes": 1147724800,
+  "tensor_payload_sha256": "a6e78066a56a25b9d7726461fa84f8889ba36889933e40026dcbb89f64502da4",
+  "tensor_payload_identical": true,
+  "source_file_sha256": "24a6a2300b93e570fc38687302105b18ab1c99ee7936cf73f024effcee89b3ea",
+  "destination_file_sha256": "3caa0546e7207b9c6b85ad70c4d2759f7b1743a91d49483d86a1e923829b81a4",
+  "source_config_sha256": "0e49ae93bf97e8ac2c55e3c49ffff3c222f9f0c4f857593e07ee302aaa54b973",
+  "destination_config_sha256": "0e49ae93bf97e8ac2c55e3c49ffff3c222f9f0c4f857593e07ee302aaa54b973",
+  "scope": "Checkpoint-key compatibility repair; generation still needs verification"
+}

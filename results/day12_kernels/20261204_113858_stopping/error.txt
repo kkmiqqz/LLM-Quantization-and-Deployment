@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 293, in main
+    worker(args) if args.config else orchestrate(args)
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 205, in worker
+    row = generate(prompt_ids, batch_size)
+  File "/root/rivermind-fs/scripts/bench_awq_verified.py", line 183, in generate
+    raise RuntimeError("; ".join(errors))
+RuntimeError: Non-natural stop: reason='length', output_tokens=64

@@ -1,0 +1,72 @@
+[
+  {
+    "unix_s": 1796361800.5354645,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3837020,
+    "mem_free_kib": 2287624,
+    "cached_kib": 1809420,
+    "swap_used_kib": 1829964,
+    "vmstat": {
+      "pswpin": 580347,
+      "pswpout": 1609351,
+      "pgmajfault": 648872,
+      "oom_kill": 0
+    }
+  },
+  {
+    "unix_s": 1796361801.036645,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3836264,
+    "mem_free_kib": 2286868,
+    "cached_kib": 1809420,
+    "swap_used_kib": 1829964,
+    "vmstat": {
+      "pswpin": 580347,
+      "pswpout": 1609351,
+      "pgmajfault": 648873,
+      "oom_kill": 0
+    }
+  },
+  {
+    "unix_s": 1796361801.5382948,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3836404,
+    "mem_free_kib": 2286868,
+    "cached_kib": 1809568,
+    "swap_used_kib": 1829964,
+    "vmstat": {
+      "pswpin": 580347,
+      "pswpout": 1609351,
+      "pgmajfault": 648873,
+      "oom_kill": 0
+    }
+  },
+  {
+    "unix_s": 1796361802.0395043,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3836404,
+    "mem_free_kib": 2286868,
+    "cached_kib": 1809560,
+    "swap_used_kib": 1829964,
+    "vmstat": {
+      "pswpin": 580347,
+      "pswpout": 1609351,
+      "pgmajfault": 648873,
+      "oom_kill": 0
+    }
+  },
+  {
+    "unix_s": 1796361802.5408354,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3836164,
+    "mem_free_kib": 2286616,
+    "cached_kib": 1809572,
+    "swap_used_kib": 1829964,
+    "vmstat": {
+      "pswpin": 580347,
+      "pswpout": 1609351,
+      "pgmajfault": 648873,
+      "oom_kill": 0
+    }
+  }
+]

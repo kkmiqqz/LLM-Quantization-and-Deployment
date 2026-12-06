@@ -1,0 +1,20 @@
+[
+  {
+    "question": "1+1等于几？只回答数字。",
+    "expected": "2",
+    "actual": "2",
+    "passed": true
+  },
+  {
+    "question": "7乘8等于几？只回答数字。",
+    "expected": "56",
+    "actual": "56",
+    "passed": true
+  },
+  {
+    "question": "Answer with only the numeral: 12 minus 5.",
+    "expected": "7",
+    "actual": "7",
+    "passed": true
+  }
+]

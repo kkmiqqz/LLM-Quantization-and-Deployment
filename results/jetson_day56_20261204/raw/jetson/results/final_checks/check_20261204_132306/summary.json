@@ -1,0 +1,546 @@
+{
+  "capacity": [
+    {
+      "requested_context": 512,
+      "theoretical_fp16_kv_mib": 14.0,
+      "last_kv_buffer_mib_per_device": {
+        "CUDA0": 14.0
+      },
+      "reported_total_kv_buffer_mib": 14.0,
+      "kv_allocation_evidence": [
+        "0.00.546.754 I llama_kv_cache:      CUDA0 KV buffer size =     0.00 MiB",
+        "0.01.567.550 I llama_kv_cache:      CUDA0 KV buffer size =    14.00 MiB"
+      ],
+      "context_and_offload_evidence": [
+        "0.00.539.617 I load_tensors: offloaded 29/29 layers to GPU",
+        "0.00.542.444 I llama_context: n_ctx                 = 512",
+        "0.00.546.754 I llama_kv_cache:      CUDA0 KV buffer size =     0.00 MiB",
+        "0.01.132.002 I load_tensors: offloaded 29/29 layers to GPU",
+        "0.01.560.764 I llama_context: n_ctx                 = 512",
+        "0.01.567.550 I llama_kv_cache:      CUDA0 KV buffer size =    14.00 MiB",
+        "0.01.858.890 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 512, kv_unified = 'false'",
+        "0.01.858.947 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 512",
+        "0.04.076.741 D slot launch_slot_: id  0 | task -1 | launching slot : {\"id\":0,\"n_ctx\":512,\"speculative\":false,\"is_processing\":false}",
+        "0.04.076.998 I slot   operator(): id  0 | task 1 | new prompt, n_ctx_slot = 512, n_keep = 0, task.n_tokens = 38",
+        "0.04.387.568 D slot handle_last_: id  0 | task 1 | slot decode token, id=104949, n_ctx = 512, n_tokens = 38, truncated = 0",
+        "0.04.500.444 D slot handle_last_: id  0 | task 1 | slot decode token, id=108048, n_ctx = 512, n_tokens = 39, truncated = 0",
+        "0.04.579.550 D slot handle_last_: id  0 | task 1 | slot decode token, id=101158, n_ctx = 512, n_tokens = 40, truncated = 0",
+        "0.04.652.780 D slot handle_last_: id  0 | task 1 | slot decode token, id=44063, n_ctx = 512, n_tokens = 41, truncated = 0",
+        "0.04.711.617 D slot handle_last_: id  0 | task 1 | slot decode token, id=102217, n_ctx = 512, n_tokens = 42, truncated = 0",
+        "0.04.770.489 D slot handle_last_: id  0 | task 1 | slot decode token, id=100134, n_ctx = 512, n_tokens = 43, truncated = 0",
+        "0.04.834.615 D slot handle_last_: id  0 | task 1 | slot decode token, id=104949, n_ctx = 512, n_tokens = 44, truncated = 0",
+        "0.04.897.628 D slot handle_last_: id  0 | task 1 | slot decode token, id=9370, n_ctx = 512, n_tokens = 45, truncated = 0",
+        "0.04.954.063 D slot handle_last_: id  0 | task 1 | slot decode token, id=32665, n_ctx = 512, n_tokens = 46, truncated = 0",
+        "0.05.016.473 D slot handle_last_: id  0 | task 1 | slot decode token, id=45181, n_ctx = 512, n_tokens = 47, truncated = 0",
+        "0.05.076.291 D slot handle_last_: id  0 | task 1 | slot decode token, id=100825, n_ctx = 512, n_tokens = 48, truncated = 0",
+        "0.05.136.170 D slot handle_last_: id  0 | task 1 | slot decode token, id=27442, n_ctx = 512, n_tokens = 49, truncated = 0",
+        "0.05.196.230 D slot handle_last_: id  0 | task 1 | slot decode token, id=8863, n_ctx = 512, n_tokens = 50, truncated = 0",
+        "0.05.260.256 D slot handle_last_: id  0 | task 1 | slot decode token, id=105359, n_ctx = 512, n_tokens = 51, truncated = 0",
+        "0.05.332.256 D slot handle_last_: id  0 | task 1 | slot decode token, id=17714, n_ctx = 512, n_tokens = 52, truncated = 0",
+        "0.05.391.963 D slot handle_last_: id  0 | task 1 | slot decode token, id=63431, n_ctx = 512, n_tokens = 53, truncated = 0",
+        "0.05.452.765 D slot handle_last_: id  0 | task 1 | slot decode token, id=8863, n_ctx = 512, n_tokens = 54, truncated = 0",
+        "0.05.513.843 D slot handle_last_: id  0 | task 1 | slot decode token, id=105080, n_ctx = 512, n_tokens = 55, truncated = 0",
+        "0.05.572.919 D slot handle_last_: id  0 | task 1 | slot decode token, id=3837, n_ctx = 512, n_tokens = 56, truncated = 0",
+        "0.05.632.905 D slot handle_last_: id  0 | task 1 | slot decode token, id=23031, n_ctx = 512, n_tokens = 57, truncated = 0",
+        "0.05.689.453 D slot handle_last_: id  0 | task 1 | slot decode token, id=101940, n_ctx = 512, n_tokens = 58, truncated = 0",
+        "0.05.749.287 D slot handle_last_: id  0 | task 1 | slot decode token, id=100768, n_ctx = 512, n_tokens = 59, truncated = 0",
+        "0.05.806.357 D slot handle_last_: id  0 | task 1 | slot decode token, id=85329, n_ctx = 512, n_tokens = 60, truncated = 0",
+        "0.05.866.339 D slot handle_last_: id  0 | task 1 | slot decode token, id=104378, n_ctx = 512, n_tokens = 61, truncated = 0",
+        "0.05.925.617 D slot handle_last_: id  0 | task 1 | slot decode token, id=33108, n_ctx = 512, n_tokens = 62, truncated = 0",
+        "0.05.988.011 D slot handle_last_: id  0 | task 1 | slot decode token, id=104293, n_ctx = 512, n_tokens = 63, truncated = 0",
+        "0.06.048.083 D slot handle_last_: id  0 | task 1 | slot decode token, id=113272, n_ctx = 512, n_tokens = 64, truncated = 0",
+        "0.06.108.312 D slot handle_last_: id  0 | task 1 | slot decode token, id=101149, n_ctx = 512, n_tokens = 65, truncated = 0",
+        "0.06.169.144 D slot handle_last_: id  0 | task 1 | slot decode token, id=1773, n_ctx = 512, n_tokens = 66, truncated = 0"
+      ],
+      "reported_kv_matches_theory_within_rounding": true,
+      "server_rss_median_mib": 1662.24609375,
+      "available_memory_median_mib": 3146.4375,
+      "available_memory_range_mib": [
+        3144.71484375,
+        3147.87890625
+      ],
+      "system_used_estimate_delta_mib": 613.6640625,
+      "swap_used_median_mib": 1787.07421875,
+      "prompt_tokens": 38,
+      "completion_tokens": 30,
+      "cached_tokens": 0,
+      "answer": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。"
+    },
+    {
+      "requested_context": 2048,
+      "theoretical_fp16_kv_mib": 56.0,
+      "last_kv_buffer_mib_per_device": {
+        "CUDA0": 56.0
+      },
+      "reported_total_kv_buffer_mib": 56.0,
+      "kv_allocation_evidence": [
+        "0.00.552.240 I llama_kv_cache:      CUDA0 KV buffer size =     0.00 MiB",
+        "0.01.464.970 I llama_kv_cache:      CUDA0 KV buffer size =    56.00 MiB"
+      ],
+      "context_and_offload_evidence": [
+        "0.00.548.316 I load_tensors: offloaded 29/29 layers to GPU",
+        "0.00.551.185 I llama_context: n_ctx                 = 2048",
+        "0.00.552.240 I llama_kv_cache:      CUDA0 KV buffer size =     0.00 MiB",
+        "0.01.124.318 I load_tensors: offloaded 29/29 layers to GPU",
+        "0.01.446.485 I llama_context: n_ctx                 = 2048",
+        "0.01.464.970 I llama_kv_cache:      CUDA0 KV buffer size =    56.00 MiB",
+        "0.01.697.319 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'",
+        "0.01.697.367 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 2048",
+        "0.03.732.676 D slot launch_slot_: id  0 | task -1 | launching slot : {\"id\":0,\"n_ctx\":2048,\"speculative\":false,\"is_processing\":false}",
+        "0.03.732.922 I slot   operator(): id  0 | task 1 | new prompt, n_ctx_slot = 2048, n_keep = 0, task.n_tokens = 38",
+        "0.04.014.942 D slot handle_last_: id  0 | task 1 | slot decode token, id=104949, n_ctx = 2048, n_tokens = 38, truncated = 0",
+        "0.04.095.706 D slot handle_last_: id  0 | task 1 | slot decode token, id=108048, n_ctx = 2048, n_tokens = 39, truncated = 0",
+        "0.04.158.518 D slot handle_last_: id  0 | task 1 | slot decode token, id=101158, n_ctx = 2048, n_tokens = 40, truncated = 0",
+        "0.04.219.934 D slot handle_last_: id  0 | task 1 | slot decode token, id=44063, n_ctx = 2048, n_tokens = 41, truncated = 0",
+        "0.04.282.080 D slot handle_last_: id  0 | task 1 | slot decode token, id=102217, n_ctx = 2048, n_tokens = 42, truncated = 0",
+        "0.04.348.290 D slot handle_last_: id  0 | task 1 | slot decode token, id=100134, n_ctx = 2048, n_tokens = 43, truncated = 0",
+        "0.04.407.804 D slot handle_last_: id  0 | task 1 | slot decode token, id=104949, n_ctx = 2048, n_tokens = 44, truncated = 0",
+        "0.04.474.467 D slot handle_last_: id  0 | task 1 | slot decode token, id=9370, n_ctx = 2048, n_tokens = 45, truncated = 0",
+        "0.04.544.494 D slot handle_last_: id  0 | task 1 | slot decode token, id=32665, n_ctx = 2048, n_tokens = 46, truncated = 0",
+        "0.04.607.958 D slot handle_last_: id  0 | task 1 | slot decode token, id=45181, n_ctx = 2048, n_tokens = 47, truncated = 0",
+        "0.04.667.740 D slot handle_last_: id  0 | task 1 | slot decode token, id=100825, n_ctx = 2048, n_tokens = 48, truncated = 0",
+        "0.04.727.452 D slot handle_last_: id  0 | task 1 | slot decode token, id=27442, n_ctx = 2048, n_tokens = 49, truncated = 0",
+        "0.04.789.693 D slot handle_last_: id  0 | task 1 | slot decode token, id=8863, n_ctx = 2048, n_tokens = 50, truncated = 0",
+        "0.04.853.748 D slot handle_last_: id  0 | task 1 | slot decode token, id=105359, n_ctx = 2048, n_tokens = 51, truncated = 0",
+        "0.04.912.914 D slot handle_last_: id  0 | task 1 | slot decode token, id=17714, n_ctx = 2048, n_tokens = 52, truncated = 0",
+        "0.04.972.677 D slot handle_last_: id  0 | task 1 | slot decode token, id=63431, n_ctx = 2048, n_tokens = 53, truncated = 0",
+        "0.05.033.869 D slot handle_last_: id  0 | task 1 | slot decode token, id=8863, n_ctx = 2048, n_tokens = 54, truncated = 0",
+        "0.05.090.671 D slot handle_last_: id  0 | task 1 | slot decode token, id=105080, n_ctx = 2048, n_tokens = 55, truncated = 0",
+        "0.05.151.623 D slot handle_last_: id  0 | task 1 | slot decode token, id=3837, n_ctx = 2048, n_tokens = 56, truncated = 0",
+        "0.05.213.938 D slot handle_last_: id  0 | task 1 | slot decode token, id=23031, n_ctx = 2048, n_tokens = 57, truncated = 0",
+        "0.05.272.280 D slot handle_last_: id  0 | task 1 | slot decode token, id=101940, n_ctx = 2048, n_tokens = 58, truncated = 0",
+        "0.05.332.021 D slot handle_last_: id  0 | task 1 | slot decode token, id=100768, n_ctx = 2048, n_tokens = 59, truncated = 0",
+        "0.05.388.314 D slot handle_last_: id  0 | task 1 | slot decode token, id=85329, n_ctx = 2048, n_tokens = 60, truncated = 0",
+        "0.05.449.386 D slot handle_last_: id  0 | task 1 | slot decode token, id=104378, n_ctx = 2048, n_tokens = 61, truncated = 0",
+        "0.05.510.238 D slot handle_last_: id  0 | task 1 | slot decode token, id=33108, n_ctx = 2048, n_tokens = 62, truncated = 0",
+        "0.05.574.061 D slot handle_last_: id  0 | task 1 | slot decode token, id=104293, n_ctx = 2048, n_tokens = 63, truncated = 0",
+        "0.05.642.988 D slot handle_last_: id  0 | task 1 | slot decode token, id=113272, n_ctx = 2048, n_tokens = 64, truncated = 0",
+        "0.05.703.072 D slot handle_last_: id  0 | task 1 | slot decode token, id=101149, n_ctx = 2048, n_tokens = 65, truncated = 0",
+        "0.05.764.078 D slot handle_last_: id  0 | task 1 | slot decode token, id=1773, n_ctx = 2048, n_tokens = 66, truncated = 0"
+      ],
+      "reported_kv_matches_theory_within_rounding": true,
+      "server_rss_median_mib": 1704.31640625,
+      "available_memory_median_mib": 3095.109375,
+      "available_memory_range_mib": [
+        3094.86328125,
+        3095.5625
+      ],
+      "system_used_estimate_delta_mib": 651.37890625,
+      "swap_used_median_mib": 1787.07421875,
+      "prompt_tokens": 38,
+      "completion_tokens": 30,
+      "cached_tokens": 0,
+      "answer": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。"
+    },
+    {
+      "requested_context": 4096,
+      "theoretical_fp16_kv_mib": 112.0,
+      "last_kv_buffer_mib_per_device": {
+        "CUDA0": 112.0
+      },
+      "reported_total_kv_buffer_mib": 112.0,
+      "kv_allocation_evidence": [
+        "0.00.526.357 I llama_kv_cache:      CUDA0 KV buffer size =     0.00 MiB",
+        "0.01.502.205 I llama_kv_cache:      CUDA0 KV buffer size =   112.00 MiB"
+      ],
+      "context_and_offload_evidence": [
+        "0.00.522.538 I load_tensors: offloaded 29/29 layers to GPU",
+        "0.00.525.334 I llama_context: n_ctx                 = 4096",
+        "0.00.526.357 I llama_kv_cache:      CUDA0 KV buffer size =     0.00 MiB",
+        "0.01.126.547 I load_tensors: offloaded 29/29 layers to GPU",
+        "0.01.463.560 I llama_context: n_ctx                 = 4096",
+        "0.01.502.205 I llama_kv_cache:      CUDA0 KV buffer size =   112.00 MiB",
+        "0.01.765.872 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 4096, kv_unified = 'false'",
+        "0.01.765.923 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096",
+        "0.03.983.849 D slot launch_slot_: id  0 | task -1 | launching slot : {\"id\":0,\"n_ctx\":4096,\"speculative\":false,\"is_processing\":false}",
+        "0.03.984.023 I slot   operator(): id  0 | task 1 | new prompt, n_ctx_slot = 4096, n_keep = 0, task.n_tokens = 38",
+        "0.04.275.937 D slot handle_last_: id  0 | task 1 | slot decode token, id=104949, n_ctx = 4096, n_tokens = 38, truncated = 0",
+        "0.04.352.875 D slot handle_last_: id  0 | task 1 | slot decode token, id=108048, n_ctx = 4096, n_tokens = 39, truncated = 0",
+        "0.04.428.770 D slot handle_last_: id  0 | task 1 | slot decode token, id=101158, n_ctx = 4096, n_tokens = 40, truncated = 0",
+        "0.04.491.206 D slot handle_last_: id  0 | task 1 | slot decode token, id=44063, n_ctx = 4096, n_tokens = 41, truncated = 0",
+        "0.04.547.286 D slot handle_last_: id  0 | task 1 | slot decode token, id=102217, n_ctx = 4096, n_tokens = 42, truncated = 0",
+        "0.04.611.260 D slot handle_last_: id  0 | task 1 | slot decode token, id=100134, n_ctx = 4096, n_tokens = 43, truncated = 0",
+        "0.04.675.982 D slot handle_last_: id  0 | task 1 | slot decode token, id=104949, n_ctx = 4096, n_tokens = 44, truncated = 0",
+        "0.04.734.362 D slot handle_last_: id  0 | task 1 | slot decode token, id=9370, n_ctx = 4096, n_tokens = 45, truncated = 0",
+        "0.04.796.415 D slot handle_last_: id  0 | task 1 | slot decode token, id=32665, n_ctx = 4096, n_tokens = 46, truncated = 0",
+        "0.04.862.146 D slot handle_last_: id  0 | task 1 | slot decode token, id=45181, n_ctx = 4096, n_tokens = 47, truncated = 0",
+        "0.04.922.466 D slot handle_last_: id  0 | task 1 | slot decode token, id=100825, n_ctx = 4096, n_tokens = 48, truncated = 0",
+        "0.04.983.641 D slot handle_last_: id  0 | task 1 | slot decode token, id=27442, n_ctx = 4096, n_tokens = 49, truncated = 0",
+        "0.05.044.296 D slot handle_last_: id  0 | task 1 | slot decode token, id=8863, n_ctx = 4096, n_tokens = 50, truncated = 0",
+        "0.05.103.714 D slot handle_last_: id  0 | task 1 | slot decode token, id=105359, n_ctx = 4096, n_tokens = 51, truncated = 0",
+        "0.05.167.324 D slot handle_last_: id  0 | task 1 | slot decode token, id=17714, n_ctx = 4096, n_tokens = 52, truncated = 0",
+        "0.05.228.584 D slot handle_last_: id  0 | task 1 | slot decode token, id=63431, n_ctx = 4096, n_tokens = 53, truncated = 0",
+        "0.05.288.312 D slot handle_last_: id  0 | task 1 | slot decode token, id=8863, n_ctx = 4096, n_tokens = 54, truncated = 0",
+        "0.05.348.317 D slot handle_last_: id  0 | task 1 | slot decode token, id=105080, n_ctx = 4096, n_tokens = 55, truncated = 0",
+        "0.05.409.012 D slot handle_last_: id  0 | task 1 | slot decode token, id=3837, n_ctx = 4096, n_tokens = 56, truncated = 0",
+        "0.05.467.956 D slot handle_last_: id  0 | task 1 | slot decode token, id=23031, n_ctx = 4096, n_tokens = 57, truncated = 0",
+        "0.05.531.943 D slot handle_last_: id  0 | task 1 | slot decode token, id=101940, n_ctx = 4096, n_tokens = 58, truncated = 0",
+        "0.05.592.072 D slot handle_last_: id  0 | task 1 | slot decode token, id=100768, n_ctx = 4096, n_tokens = 59, truncated = 0",
+        "0.05.653.633 D slot handle_last_: id  0 | task 1 | slot decode token, id=85329, n_ctx = 4096, n_tokens = 60, truncated = 0",
+        "0.05.713.946 D slot handle_last_: id  0 | task 1 | slot decode token, id=104378, n_ctx = 4096, n_tokens = 61, truncated = 0",
+        "0.05.776.602 D slot handle_last_: id  0 | task 1 | slot decode token, id=33108, n_ctx = 4096, n_tokens = 62, truncated = 0",
+        "0.05.837.450 D slot handle_last_: id  0 | task 1 | slot decode token, id=104293, n_ctx = 4096, n_tokens = 63, truncated = 0",
+        "0.05.896.686 D slot handle_last_: id  0 | task 1 | slot decode token, id=113272, n_ctx = 4096, n_tokens = 64, truncated = 0",
+        "0.05.958.028 D slot handle_last_: id  0 | task 1 | slot decode token, id=101149, n_ctx = 4096, n_tokens = 65, truncated = 0",
+        "0.06.017.290 D slot handle_last_: id  0 | task 1 | slot decode token, id=1773, n_ctx = 4096, n_tokens = 66, truncated = 0"
+      ],
+      "reported_kv_matches_theory_within_rounding": true,
+      "server_rss_median_mib": 1772.08203125,
+      "available_memory_median_mib": 3023.4609375,
+      "available_memory_range_mib": [
+        3022.5078125,
+        3023.4921875
+      ],
+      "system_used_estimate_delta_mib": 723.16796875,
+      "swap_used_median_mib": 1787.07421875,
+      "prompt_tokens": 38,
+      "completion_tokens": 30,
+      "cached_tokens": 0,
+      "answer": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。"
+    }
+  ],
+  "functional": {
+    "cases": [
+      {
+        "api_success": true,
+        "answer": "2",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 39,
+          "total_tokens": 41,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 39,
+          "prompt_ms": 106.227,
+          "prompt_per_token_ms": 2.7237692307692307,
+          "prompt_per_second": 367.1382981727809,
+          "predicted_n": 2,
+          "predicted_ms": 65.415,
+          "predicted_per_token_ms": 65.415,
+          "predicted_per_second": 15.287013681877244
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 184.53472599503584,
+        "start_unix_s": 1796361825.6626985,
+        "end_unix_s": 1796361825.8478613,
+        "task_check": true,
+        "id": "math_cn_add",
+        "question": "1+1等于几？只回答数字。",
+        "expected": "2"
+      },
+      {
+        "api_success": true,
+        "answer": "56",
+        "usage": {
+          "completion_tokens": 3,
+          "prompt_tokens": 39,
+          "total_tokens": 42,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 39,
+          "prompt_ms": 104.483,
+          "prompt_per_token_ms": 2.679051282051282,
+          "prompt_per_second": 373.2664644009073,
+          "predicted_n": 3,
+          "predicted_ms": 143.172,
+          "predicted_per_token_ms": 71.586,
+          "predicted_per_second": 13.969211857067025
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 251.78466402576305,
+        "start_unix_s": 1796361825.849377,
+        "end_unix_s": 1796361826.1020184,
+        "task_check": true,
+        "id": "math_cn_multiply",
+        "question": "7乘8等于几？只回答数字。",
+        "expected": "56"
+      },
+      {
+        "api_success": true,
+        "answer": "7",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 42,
+          "total_tokens": 44,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 42,
+          "prompt_ms": 132.206,
+          "prompt_per_token_ms": 3.1477619047619045,
+          "prompt_per_second": 317.6860354295569,
+          "predicted_n": 2,
+          "predicted_ms": 71.072,
+          "predicted_per_token_ms": 71.072,
+          "predicted_per_second": 14.070238631247186
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 208.00671700271778,
+        "start_unix_s": 1796361826.1078897,
+        "end_unix_s": 1796361826.3165004,
+        "task_check": true,
+        "id": "math_en_subtract",
+        "question": "Answer with only the numeral: 12 minus 5.",
+        "expected": "7"
+      },
+      {
+        "api_success": true,
+        "answer": "文本内容已经非常简洁明了，主要信息是：\n\n- 设备编号：JETSON-07\n- 功耗模式：20W\n\n如果需要进一步处理或转换，请告知具体需求。",
+        "usage": {
+          "completion_tokens": 46,
+          "prompt_tokens": 54,
+          "total_tokens": 100,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 54,
+          "prompt_ms": 145.016,
+          "prompt_per_token_ms": 2.685481481481481,
+          "prompt_per_second": 372.37270370166055,
+          "predicted_n": 46,
+          "predicted_ms": 2767.945,
+          "predicted_per_token_ms": 61.509888888888895,
+          "predicted_per_second": 16.25754847007437
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 2916.6623240162153,
+        "start_unix_s": 1796361826.3182073,
+        "end_unix_s": 1796361829.2355347,
+        "task_check": false,
+        "id": "extract_device",
+        "question": "文本：设备编号为 JETSON-07，功耗模式为20W。只输出设备编号。",
+        "expected": "JETSON-07"
+      },
+      {
+        "api_success": true,
+        "answer": "```json\n{\n    \"device\": \"Jetson\",\n    \"power_w\": 20\n}\n```",
+        "usage": {
+          "completion_tokens": 24,
+          "prompt_tokens": 62,
+          "total_tokens": 86,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 62,
+          "prompt_ms": 129.506,
+          "prompt_per_token_ms": 2.088806451612903,
+          "prompt_per_second": 478.7422976541627,
+          "predicted_n": 24,
+          "predicted_ms": 1419.964,
+          "predicted_per_token_ms": 61.7375652173913,
+          "predicted_per_second": 16.197593741813172
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 1561.4739529846702,
+        "start_unix_s": 1796361829.2379124,
+        "end_unix_s": 1796361830.799923,
+        "task_check": false,
+        "id": "json_format",
+        "question": "只输出一个合法 JSON 对象，不要解释或代码块。包含 device 和 power_w 两个字段，值分别为字符串 Jetson 和数字20。",
+        "expected": {
+          "device": "Jetson",
+          "power_w": 20
+        }
+      },
+      {
+        "api_success": true,
+        "answer": "B",
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 62,
+          "total_tokens": 64,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 62,
+          "prompt_ms": 131.02,
+          "prompt_per_token_ms": 2.113225806451613,
+          "prompt_per_second": 473.2101969165013,
+          "predicted_n": 2,
+          "predicted_ms": 70.308,
+          "predicted_per_token_ms": 70.308,
+          "predicted_per_second": 14.223132502702393
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 209.98577799764462,
+        "start_unix_s": 1796361830.8016737,
+        "end_unix_s": 1796361831.0124521,
+        "task_check": true,
+        "id": "kv_choice",
+        "question": "KV Cache主要保存什么？A. 模型权重 B. 注意力机制中的键和值 C. 最终输出文本。只输出选项字母。",
+        "expected": "B"
+      },
+      {
+        "api_success": true,
+        "answer": "模型量化是一种将深度学习模型的参数从浮点数转换为整数的过程，以减少计算资源的需求和加速推理速度。",
+        "usage": {
+          "completion_tokens": 30,
+          "prompt_tokens": 37,
+          "total_tokens": 67,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 37,
+          "prompt_ms": 114.085,
+          "prompt_per_token_ms": 3.083378378378378,
+          "prompt_per_second": 324.3195862733927,
+          "predicted_n": 30,
+          "predicted_ms": 1803.532,
+          "predicted_per_token_ms": 62.19075862068965,
+          "predicted_per_second": 16.079559442249987
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 1950.9005270083435,
+        "start_unix_s": 1796361831.0143838,
+        "end_unix_s": 1796361832.9658523,
+        "task_check": null,
+        "id": "explain_quantization",
+        "question": "请用一句话解释什么是模型量化。",
+        "expected": null
+      },
+      {
+        "api_success": true,
+        "answer": "KV Cache通过快速存储和检索模型参数，加速了自回归生成过程中的计算效率。",
+        "usage": {
+          "completion_tokens": 21,
+          "prompt_tokens": 42,
+          "total_tokens": 63,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 42,
+          "prompt_ms": 114.381,
+          "prompt_per_token_ms": 2.723357142857143,
+          "prompt_per_second": 367.19385212579016,
+          "predicted_n": 21,
+          "predicted_ms": 1258.748,
+          "predicted_per_token_ms": 62.937400000000004,
+          "predicted_per_second": 15.88880379551745
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 1382.671572995605,
+        "start_unix_s": 1796361832.9676497,
+        "end_unix_s": 1796361834.3508606,
+        "task_check": null,
+        "id": "explain_kv",
+        "question": "请用一句话解释KV Cache为什么能加速自回归生成。",
+        "expected": null
+      },
+      {
+        "api_success": true,
+        "answer": "设备B的工作模式是20W模式。",
+        "usage": {
+          "completion_tokens": 11,
+          "prompt_tokens": 62,
+          "total_tokens": 73,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 62,
+          "prompt_ms": 135.4,
+          "prompt_per_token_ms": 2.1838709677419357,
+          "prompt_per_second": 457.9025110782865,
+          "predicted_n": 11,
+          "predicted_ms": 646.37,
+          "predicted_per_token_ms": 64.637,
+          "predicted_per_second": 15.471015053297648
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 791.1616089986637,
+        "start_unix_s": 1796361834.3540149,
+        "end_unix_s": 1796361835.1459217,
+        "task_check": false,
+        "id": "short_context",
+        "question": "记录：设备A工作在10W模式，设备B工作在20W模式。设备B的功耗模式是什么？只输出模式名称。",
+        "expected": "20W"
+      },
+      {
+        "api_success": true,
+        "answer": "BX-02",
+        "usage": {
+          "completion_tokens": 5,
+          "prompt_tokens": 457,
+          "total_tokens": 462,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 457,
+          "prompt_ms": 752.796,
+          "prompt_per_token_ms": 1.6472560175054705,
+          "prompt_per_second": 607.0701757182557,
+          "predicted_n": 5,
+          "predicted_ms": 269.474,
+          "predicted_per_token_ms": 67.3685,
+          "predicted_per_second": 14.843732605000854
+        },
+        "cached_tokens": 0,
+        "cache_disabled_confirmed": true,
+        "finish_reason": "stop",
+        "client_total_ms": 1089.7864759899676,
+        "start_unix_s": 1796361835.1480448,
+        "end_unix_s": 1796361836.2387652,
+        "task_check": true,
+        "id": "long_context",
+        "question": "请阅读以下背景与记录。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n背景记录：设备按计划运行，系统持续记录状态。\n\n记录：设备A编号AX-01；设备B编号BX-02。请只输出记录中设备B的编号，不要解释。",
+        "expected": "BX-02"
+      }
+    ],
+    "api_successes": 10,
+    "case_count": 10,
+    "automatic_case_count": 8,
+    "automatic_passes": 5,
+    "manual_case_count": 2,
+    "cache_zero_confirmed_requests": 10,
+    "cache_unknown_requests": 0
+  }
+}

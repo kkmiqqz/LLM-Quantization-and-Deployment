@@ -1,0 +1,14 @@
+{
+  "unix_s": 1796361838.9579136,
+  "mem_total_kib": 7790700,
+  "mem_available_kib": 3837200,
+  "mem_free_kib": 2286940,
+  "cached_kib": 1808948,
+  "swap_used_kib": 1829196,
+  "vmstat": {
+    "pswpin": 580533,
+    "pswpout": 1609351,
+    "pgmajfault": 649106,
+    "oom_kill": 0
+  }
+}

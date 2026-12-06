@@ -1,0 +1,25 @@
+﻿原文件名,文件名
+Day01_大模型基础与Token化.md,Day01_模型与张量基础.md
+Day02_Transformer与注意力机制.md,Day02_Transformer与因果注意力.md
+Day03_KV_Cache与显存分析.md,Day03_KV缓存与显存测量.md
+Day04_基线生成与固定输入.md,Day04_固定输入与生成基线.md
+Day05_量化基础与对称非对称量化.md,Day05_对称与非对称量化.md
+Day06_llama.cpp编译与GGUF转换.md,Day06_llama_cpp编译与GGUF转换.md
+Day07_GGUF模型量化与质量评估.md,Day07_GGUF量化与生成检查.md
+Day08_可重复的性能基准.md,Day08_Prefill_Decode与微批次基准.md
+Day09_量化模型输出质量评估.md,Day09_PPL与结构化输出评估.md
+Day10_AWQ量化与vLLM云端部署.md,Day10_AWQ量化与共享权重加载.md
+Day11_vLLM极限调优与TTFT实测.md,Day11_vLLM批量生成与性能评估.md
+Day12_vLLM底层加速调优与FP16-AWQ对比.md,Day12_vLLM内核与生成稳定性.md
+Day13_ONNX_导出.md,Day13_ONNX导出与模型接口.md
+Day14_ONNX跨平台推理与性能对比.md,Day14_ORT_GenAI生成与计时.md
+Day15_INT8_无损编码.md,Day15_Q8权重无损编码分析.md
+Jetson_Day01_部署验收与共同基线.md,Jetson_Day01_ARM部署与共同基准.md
+Jetson_Day2_CPUGPU对比与功耗模式.md,Jetson_Day02_设备对照与功耗模式.md
+Jetson_Day3_TTFT与提示词KV复用.md,Jetson_Day03_流式时延与前缀KV复用.md
+Jetson_Day4_服务稳定性与 ONNX Runtime CUDA 部署.md,Jetson_Day04_持续服务与ORT部署.md
+Jetson_Day5.md,Jetson_Day05_ORT调优与长输入资源.md
+Jetson_Day6.md,Jetson_Day06_KV容量与质量验收.md
+Day10_AWQ量化与vLLM加载.md,Day10_AWQ量化与共享权重加载.md
+Day11_首token计时与批量指标.md,Day11_vLLM批量生成与性能评估.md
+Day12_vLLM内核与显存池观察.md,Day12_vLLM内核与生成稳定性.md

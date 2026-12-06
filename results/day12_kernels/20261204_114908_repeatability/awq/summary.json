@@ -1,0 +1,737 @@
+{
+  "kernel": "awq",
+  "target_step": 17,
+  "natural_output_lengths": [
+    33,
+    33,
+    33,
+    33,
+    33
+  ],
+  "natural_finish_reasons": [
+    "stop",
+    "stop",
+    "stop",
+    "stop",
+    "stop"
+  ],
+  "natural_unique_token_sequences": 1,
+  "observations": [
+    {
+      "step": 1,
+      "generated_prefix_ids": [],
+      "matches_observed_divergence_prefix": false,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 104949,
+          "score": 26.0625,
+          "text": "模型"
+        },
+        {
+          "id": 18493,
+          "score": 18.859375,
+          "text": "在"
+        },
+        {
+          "id": 1712,
+          "score": 18.765625,
+          "text": "Model"
+        },
+        {
+          "id": 1,
+          "score": 18.6875,
+          "text": "\""
+        },
+        {
+          "id": 16,
+          "score": 18.015625,
+          "text": "1"
+        },
+        {
+          "id": 108048,
+          "score": 17.59375,
+          "text": "量化"
+        },
+        {
+          "id": 2073,
+          "score": 17.40625,
+          "text": "“"
+        },
+        {
+          "id": 44063,
+          "score": 16.8125,
+          "text": "将"
+        },
+        {
+          "id": 101322,
+          "score": 16.34375,
+          "text": "所谓"
+        },
+        {
+          "id": 100405,
+          "score": 16.0625,
+          "text": "简单"
+        }
+      ],
+      "top_two_gap": 7.203125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 17,
+      "generated_prefix_ids": [
+        104949,
+        108048,
+        101158,
+        44063,
+        102217,
+        100134,
+        104949,
+        9370,
+        32665,
+        45181,
+        100825,
+        27442,
+        8863,
+        105359,
+        17714,
+        101358
+      ],
+      "matches_observed_divergence_prefix": true,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 27442,
+          "score": 21.8125,
+          "text": "点"
+        },
+        {
+          "id": 111387,
+          "score": 21.78125,
+          "text": "精度"
+        },
+        {
+          "id": 8863,
+          "score": 20.109375,
+          "text": "数"
+        },
+        {
+          "id": 81800,
+          "score": 19.90625,
+          "text": "数量"
+        },
+        {
+          "id": 92032,
+          "score": 18.859375,
+          "text": "大小"
+        },
+        {
+          "id": 30709,
+          "score": 18.703125,
+          "text": "小"
+        },
+        {
+          "id": 101121,
+          "score": 18.59375,
+          "text": "范围"
+        },
+        {
+          "id": 111944,
+          "score": 18.515625,
+          "text": "数值"
+        },
+        {
+          "id": 24156,
+          "score": 18.4375,
+          "text": "位"
+        },
+        {
+          "id": 112810,
+          "score": 18.21875,
+          "text": "宽度"
+        }
+      ],
+      "top_two_gap": 0.03125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 1,
+      "generated_prefix_ids": [],
+      "matches_observed_divergence_prefix": false,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 104949,
+          "score": 26.0625,
+          "text": "模型"
+        },
+        {
+          "id": 18493,
+          "score": 18.859375,
+          "text": "在"
+        },
+        {
+          "id": 1712,
+          "score": 18.765625,
+          "text": "Model"
+        },
+        {
+          "id": 1,
+          "score": 18.6875,
+          "text": "\""
+        },
+        {
+          "id": 16,
+          "score": 18.015625,
+          "text": "1"
+        },
+        {
+          "id": 108048,
+          "score": 17.59375,
+          "text": "量化"
+        },
+        {
+          "id": 2073,
+          "score": 17.40625,
+          "text": "“"
+        },
+        {
+          "id": 44063,
+          "score": 16.8125,
+          "text": "将"
+        },
+        {
+          "id": 101322,
+          "score": 16.34375,
+          "text": "所谓"
+        },
+        {
+          "id": 100405,
+          "score": 16.0625,
+          "text": "简单"
+        }
+      ],
+      "top_two_gap": 7.203125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 17,
+      "generated_prefix_ids": [
+        104949,
+        108048,
+        101158,
+        44063,
+        102217,
+        100134,
+        104949,
+        9370,
+        32665,
+        45181,
+        100825,
+        27442,
+        8863,
+        105359,
+        17714,
+        101358
+      ],
+      "matches_observed_divergence_prefix": true,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 27442,
+          "score": 21.8125,
+          "text": "点"
+        },
+        {
+          "id": 111387,
+          "score": 21.78125,
+          "text": "精度"
+        },
+        {
+          "id": 8863,
+          "score": 20.109375,
+          "text": "数"
+        },
+        {
+          "id": 81800,
+          "score": 19.90625,
+          "text": "数量"
+        },
+        {
+          "id": 92032,
+          "score": 18.859375,
+          "text": "大小"
+        },
+        {
+          "id": 30709,
+          "score": 18.703125,
+          "text": "小"
+        },
+        {
+          "id": 101121,
+          "score": 18.59375,
+          "text": "范围"
+        },
+        {
+          "id": 111944,
+          "score": 18.515625,
+          "text": "数值"
+        },
+        {
+          "id": 24156,
+          "score": 18.4375,
+          "text": "位"
+        },
+        {
+          "id": 112810,
+          "score": 18.21875,
+          "text": "宽度"
+        }
+      ],
+      "top_two_gap": 0.03125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 1,
+      "generated_prefix_ids": [],
+      "matches_observed_divergence_prefix": false,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 104949,
+          "score": 26.0625,
+          "text": "模型"
+        },
+        {
+          "id": 18493,
+          "score": 18.859375,
+          "text": "在"
+        },
+        {
+          "id": 1712,
+          "score": 18.765625,
+          "text": "Model"
+        },
+        {
+          "id": 1,
+          "score": 18.6875,
+          "text": "\""
+        },
+        {
+          "id": 16,
+          "score": 18.015625,
+          "text": "1"
+        },
+        {
+          "id": 108048,
+          "score": 17.59375,
+          "text": "量化"
+        },
+        {
+          "id": 2073,
+          "score": 17.40625,
+          "text": "“"
+        },
+        {
+          "id": 44063,
+          "score": 16.8125,
+          "text": "将"
+        },
+        {
+          "id": 101322,
+          "score": 16.34375,
+          "text": "所谓"
+        },
+        {
+          "id": 100405,
+          "score": 16.0625,
+          "text": "简单"
+        }
+      ],
+      "top_two_gap": 7.203125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 17,
+      "generated_prefix_ids": [
+        104949,
+        108048,
+        101158,
+        44063,
+        102217,
+        100134,
+        104949,
+        9370,
+        32665,
+        45181,
+        100825,
+        27442,
+        8863,
+        105359,
+        17714,
+        101358
+      ],
+      "matches_observed_divergence_prefix": true,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 27442,
+          "score": 21.8125,
+          "text": "点"
+        },
+        {
+          "id": 111387,
+          "score": 21.78125,
+          "text": "精度"
+        },
+        {
+          "id": 8863,
+          "score": 20.109375,
+          "text": "数"
+        },
+        {
+          "id": 81800,
+          "score": 19.90625,
+          "text": "数量"
+        },
+        {
+          "id": 92032,
+          "score": 18.859375,
+          "text": "大小"
+        },
+        {
+          "id": 30709,
+          "score": 18.703125,
+          "text": "小"
+        },
+        {
+          "id": 101121,
+          "score": 18.59375,
+          "text": "范围"
+        },
+        {
+          "id": 111944,
+          "score": 18.515625,
+          "text": "数值"
+        },
+        {
+          "id": 24156,
+          "score": 18.4375,
+          "text": "位"
+        },
+        {
+          "id": 112810,
+          "score": 18.21875,
+          "text": "宽度"
+        }
+      ],
+      "top_two_gap": 0.03125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 1,
+      "generated_prefix_ids": [],
+      "matches_observed_divergence_prefix": false,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 104949,
+          "score": 26.0625,
+          "text": "模型"
+        },
+        {
+          "id": 18493,
+          "score": 18.859375,
+          "text": "在"
+        },
+        {
+          "id": 1712,
+          "score": 18.765625,
+          "text": "Model"
+        },
+        {
+          "id": 1,
+          "score": 18.6875,
+          "text": "\""
+        },
+        {
+          "id": 16,
+          "score": 18.015625,
+          "text": "1"
+        },
+        {
+          "id": 108048,
+          "score": 17.59375,
+          "text": "量化"
+        },
+        {
+          "id": 2073,
+          "score": 17.40625,
+          "text": "“"
+        },
+        {
+          "id": 44063,
+          "score": 16.8125,
+          "text": "将"
+        },
+        {
+          "id": 101322,
+          "score": 16.34375,
+          "text": "所谓"
+        },
+        {
+          "id": 100405,
+          "score": 16.0625,
+          "text": "简单"
+        }
+      ],
+      "top_two_gap": 7.203125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 17,
+      "generated_prefix_ids": [
+        104949,
+        108048,
+        101158,
+        44063,
+        102217,
+        100134,
+        104949,
+        9370,
+        32665,
+        45181,
+        100825,
+        27442,
+        8863,
+        105359,
+        17714,
+        101358
+      ],
+      "matches_observed_divergence_prefix": true,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 27442,
+          "score": 21.8125,
+          "text": "点"
+        },
+        {
+          "id": 111387,
+          "score": 21.78125,
+          "text": "精度"
+        },
+        {
+          "id": 8863,
+          "score": 20.109375,
+          "text": "数"
+        },
+        {
+          "id": 81800,
+          "score": 19.90625,
+          "text": "数量"
+        },
+        {
+          "id": 92032,
+          "score": 18.859375,
+          "text": "大小"
+        },
+        {
+          "id": 30709,
+          "score": 18.703125,
+          "text": "小"
+        },
+        {
+          "id": 101121,
+          "score": 18.59375,
+          "text": "范围"
+        },
+        {
+          "id": 111944,
+          "score": 18.515625,
+          "text": "数值"
+        },
+        {
+          "id": 24156,
+          "score": 18.4375,
+          "text": "位"
+        },
+        {
+          "id": 112810,
+          "score": 18.21875,
+          "text": "宽度"
+        }
+      ],
+      "top_two_gap": 0.03125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 1,
+      "generated_prefix_ids": [],
+      "matches_observed_divergence_prefix": false,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 104949,
+          "score": 26.0625,
+          "text": "模型"
+        },
+        {
+          "id": 18493,
+          "score": 18.859375,
+          "text": "在"
+        },
+        {
+          "id": 1712,
+          "score": 18.765625,
+          "text": "Model"
+        },
+        {
+          "id": 1,
+          "score": 18.6875,
+          "text": "\""
+        },
+        {
+          "id": 16,
+          "score": 18.015625,
+          "text": "1"
+        },
+        {
+          "id": 108048,
+          "score": 17.59375,
+          "text": "量化"
+        },
+        {
+          "id": 2073,
+          "score": 17.40625,
+          "text": "“"
+        },
+        {
+          "id": 44063,
+          "score": 16.8125,
+          "text": "将"
+        },
+        {
+          "id": 101322,
+          "score": 16.34375,
+          "text": "所谓"
+        },
+        {
+          "id": 100405,
+          "score": 16.0625,
+          "text": "简单"
+        }
+      ],
+      "top_two_gap": 7.203125,
+      "max_abs_difference_same_prefix": 0.0
+    },
+    {
+      "step": 17,
+      "generated_prefix_ids": [
+        104949,
+        108048,
+        101158,
+        44063,
+        102217,
+        100134,
+        104949,
+        9370,
+        32665,
+        45181,
+        100825,
+        27442,
+        8863,
+        105359,
+        17714,
+        101358
+      ],
+      "matches_observed_divergence_prefix": true,
+      "nan": 0,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "all_finite": true,
+      "top_finite": [
+        {
+          "id": 27442,
+          "score": 21.8125,
+          "text": "点"
+        },
+        {
+          "id": 111387,
+          "score": 21.78125,
+          "text": "精度"
+        },
+        {
+          "id": 8863,
+          "score": 20.109375,
+          "text": "数"
+        },
+        {
+          "id": 81800,
+          "score": 19.90625,
+          "text": "数量"
+        },
+        {
+          "id": 92032,
+          "score": 18.859375,
+          "text": "大小"
+        },
+        {
+          "id": 30709,
+          "score": 18.703125,
+          "text": "小"
+        },
+        {
+          "id": 101121,
+          "score": 18.59375,
+          "text": "范围"
+        },
+        {
+          "id": 111944,
+          "score": 18.515625,
+          "text": "数值"
+        },
+        {
+          "id": 24156,
+          "score": 18.4375,
+          "text": "位"
+        },
+        {
+          "id": 112810,
+          "score": 18.21875,
+          "text": "宽度"
+        }
+      ],
+      "top_two_gap": 0.03125,
+      "max_abs_difference_same_prefix": 0.0
+    }
+  ],
+  "note": "Instrumented length stops are intentional; no throughput or quality pass is claimed."
+}

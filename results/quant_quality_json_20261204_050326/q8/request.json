@@ -1,0 +1,14 @@
+{
+  "model": "quality-q8",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你现在是一个设备日志解析器。请从以下日志中提取设备ID、告警级别和故障原因，并严格以JSON格式输出，不要包含任何其他废话。日志：'设备ID: 8848, 级别: CRITICAL, 故障原因: 温度过高引发自动关机'"
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 128,
+  "stream": false,
+  "cache_prompt": false
+}

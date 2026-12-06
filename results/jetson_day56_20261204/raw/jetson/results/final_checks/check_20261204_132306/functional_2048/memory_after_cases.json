@@ -1,0 +1,87 @@
+[
+  {
+    "unix_s": 1796361836.240153,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3088344,
+    "mem_free_kib": 1542192,
+    "cached_kib": 1804768,
+    "swap_used_kib": 1829964,
+    "vmstat": {
+      "pswpin": 580360,
+      "pswpout": 1609351,
+      "pgmajfault": 648894,
+      "oom_kill": 0
+    },
+    "server_pid": 3472783,
+    "server_rss_kib": 1770024,
+    "server_swap_kib": 0
+  },
+  {
+    "unix_s": 1796361836.7418077,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3095048,
+    "mem_free_kib": 1544984,
+    "cached_kib": 1808928,
+    "swap_used_kib": 1829452,
+    "vmstat": {
+      "pswpin": 580429,
+      "pswpout": 1609351,
+      "pgmajfault": 648992,
+      "oom_kill": 0
+    },
+    "server_pid": 3472783,
+    "server_rss_kib": 1770016,
+    "server_swap_kib": 0
+  },
+  {
+    "unix_s": 1796361837.2435453,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3094468,
+    "mem_free_kib": 1545036,
+    "cached_kib": 1808112,
+    "swap_used_kib": 1829452,
+    "vmstat": {
+      "pswpin": 580479,
+      "pswpout": 1609351,
+      "pgmajfault": 649049,
+      "oom_kill": 0
+    },
+    "server_pid": 3472783,
+    "server_rss_kib": 1770016,
+    "server_swap_kib": 0
+  },
+  {
+    "unix_s": 1796361837.7449055,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3092252,
+    "mem_free_kib": 1542052,
+    "cached_kib": 1808884,
+    "swap_used_kib": 1829452,
+    "vmstat": {
+      "pswpin": 580500,
+      "pswpout": 1609351,
+      "pgmajfault": 649072,
+      "oom_kill": 0
+    },
+    "server_pid": 3472783,
+    "server_rss_kib": 1770016,
+    "server_swap_kib": 0
+  },
+  {
+    "unix_s": 1796361838.246553,
+    "mem_total_kib": 7790700,
+    "mem_available_kib": 3091512,
+    "mem_free_kib": 1541312,
+    "cached_kib": 1808884,
+    "swap_used_kib": 1829452,
+    "vmstat": {
+      "pswpin": 580504,
+      "pswpout": 1609351,
+      "pgmajfault": 649077,
+      "oom_kill": 0
+    },
+    "server_pid": 3472783,
+    "server_rss_kib": 1770016,
+    "server_swap_kib": 0
+  }
+]

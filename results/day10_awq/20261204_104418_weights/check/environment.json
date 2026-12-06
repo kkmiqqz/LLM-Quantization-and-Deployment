@@ -1,0 +1,9 @@
+{
+  "python": "3.10.14 (main, Mar 21 2024, 16:24:04) [GCC 11.2.0]",
+  "executable": "/opt/conda/bin/python3",
+  "torch": "2.4.0+cu121",
+  "safetensors": "0.8.0",
+  "architecture": "x86_64",
+  "device": "cpu",
+  "script_sha256": "3a6231e73fac4952f939e2ec68863172f0de6c554507a341ba5c1d10b50a5959"
+}

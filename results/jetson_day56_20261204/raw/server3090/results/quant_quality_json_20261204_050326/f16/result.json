@@ -1,0 +1,30 @@
+{
+  "model": "f16",
+  "model_path": "/root/rivermind-data/models/qwen-f16.gguf",
+  "model_bytes": 3093669536,
+  "api_success": true,
+  "answer": "```json\n{\n  \"设备ID\": \"8848\",\n  \"告警级别\": \"CRITICAL\",\n  \"故障原因\": \"温度过高引发自动关机\"\n}\n```",
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 101,
+    "total_tokens": 143,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 101,
+    "prompt_ms": 86.569,
+    "prompt_per_token_ms": 0.8571188118811881,
+    "prompt_per_second": 1166.6993958576395,
+    "predicted_n": 42,
+    "predicted_ms": 265.169,
+    "predicted_per_token_ms": 6.4675365853658535,
+    "predicted_per_second": 154.6183754511274
+  },
+  "finish_reason": "stop",
+  "strict_json_object": false,
+  "exact_fields_match": null,
+  "parse_error": "Expecting value: line 1 column 1 (char 0)"
+}

@@ -1,0 +1,33 @@
+{
+  "order": [
+    "source_fp16",
+    "awq_eager",
+    "marlin_eager",
+    "marlin_graph",
+    "marlin_graph",
+    "marlin_eager",
+    "awq_eager",
+    "source_fp16"
+  ],
+  "timing_scope": "Natural-EOS vLLM benchmark after AWQ tied-weight repair.\n\nMeasures synchronous local generate() wall time with pretokenized input IDs.\nIncludes scheduling, prefill, decode and output handling; excludes model load\nand input tokenization. This is neither HTTP TTFT nor decode-only throughput.\nEach configuration runs in a fresh process, twice in reversed order.\n",
+  "runs": [
+    {
+      "name": "01_source_fp16",
+      "config": "source_fp16",
+      "pass_number": 1,
+      "returncode": 0
+    },
+    {
+      "name": "02_awq_eager",
+      "config": "awq_eager",
+      "pass_number": 1,
+      "returncode": 0
+    },
+    {
+      "name": "03_marlin_eager",
+      "config": "marlin_eager",
+      "pass_number": 1,
+      "returncode": 1
+    }
+  ]
+}

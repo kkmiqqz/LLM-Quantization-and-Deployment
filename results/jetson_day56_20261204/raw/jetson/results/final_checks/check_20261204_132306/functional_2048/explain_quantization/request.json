@@ -1,0 +1,14 @@
+{
+  "model": "qwen-q4-closure",
+  "messages": [
+    {
+      "role": "user",
+      "content": "请用一句话解释什么是模型量化。"
+    }
+  ],
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 128,
+  "stream": false,
+  "cache_prompt": false
+}

@@ -1,0 +1,101 @@
+{
+  "source_archives": {
+    "all_notes_20261204_065047.tar.gz": "ad23641254b9ac5e6957d87bdbedaba420a34b8dc68aecb651f257175663f4de",
+    "project_code_results_20261204_070341.tar.gz": "95cdc637a1a09ded0706ea96ed13d702b2cfd46740a0fb4ad7fd420469b0d6ae",
+    "awq_final_evidence_20261204_115930.tar.gz": "456bf7695fe45448211b3ecc3e722111c722aa79424f0a52ed4f6dbf9288a4bd"
+  },
+  "chapters": [
+    {
+      "path": "notes/Day01_模型与张量基础.md",
+      "sha256": "099e0fcf2fc59ae691822197ac7a254e0216a87815e1c68ee1ca8147d02df35b"
+    },
+    {
+      "path": "notes/Day02_Transformer与因果注意力.md",
+      "sha256": "26240aafca7eb9452d5966583262798365ef7ce5b672b5a1f30acf7c45a711d6"
+    },
+    {
+      "path": "notes/Day03_KV缓存与显存测量.md",
+      "sha256": "4e99ea61056bf80a75452f36560cfa66687bd6eb4b42108d52d9ab3c1f0d95f7"
+    },
+    {
+      "path": "notes/Day04_固定输入与生成基线.md",
+      "sha256": "14ee810f8cc692797ea54548e7d6738a95a1189b135941acfde236ce96de3183"
+    },
+    {
+      "path": "notes/Day05_对称与非对称量化.md",
+      "sha256": "d7faf48bde3602a2a23722975893131642287239bf0ecdf30acbc12180cf39a2"
+    },
+    {
+      "path": "notes/Day06_llama_cpp编译与GGUF转换.md",
+      "sha256": "96fb620c0581fb69a7503e0a776fcffb7ec35622af02eb3e97a2e9da1b8f3dd6"
+    },
+    {
+      "path": "notes/Day07_GGUF量化与生成检查.md",
+      "sha256": "ff90825a5b7bfd2b0bf52083fba4c0084f1e2fe42e3d814bf31df975b9faa3e6"
+    },
+    {
+      "path": "notes/Day08_Prefill_Decode与微批次基准.md",
+      "sha256": "12be6c76f4a9f7f11bf9aca10623b74caef6cb64aedab7a76835ab0d3f134995"
+    },
+    {
+      "path": "notes/Day09_PPL与结构化输出评估.md",
+      "sha256": "448bb52958e7b950922bc7651e32abb71df3625d6ce78bbdceb776ec131e3bf4"
+    },
+    {
+      "path": "notes/Day10_AWQ量化与共享权重加载.md",
+      "sha256": "7f5bc326f218557b6515bfdd2a2731463ee5840008319465dca3da5b20c70fee"
+    },
+    {
+      "path": "notes/Day11_vLLM批量生成与性能评估.md",
+      "sha256": "2eac85066b5257a985f65dcb8ac0fd5047bd165500095776c710e42036489bf0"
+    },
+    {
+      "path": "notes/Day12_vLLM内核与生成稳定性.md",
+      "sha256": "651163089d0a74a332a40b08ea6ef569d4af0b8c444f40dc3a6bf4f9a748d588"
+    },
+    {
+      "path": "notes/Day13_ONNX导出与模型接口.md",
+      "sha256": "688a3e3f4236c68a37f895d578958d57df30951c740499229e8c0abd9a26e451"
+    },
+    {
+      "path": "notes/Day14_ORT_GenAI生成与计时.md",
+      "sha256": "cd928c43f5b1b404845468ed146eb735a9243e5a7388bf90f70fd20c3227dfa9"
+    },
+    {
+      "path": "notes/Day15_Q8权重无损编码分析.md",
+      "sha256": "fddb5c9591126ea4b9d20f70ad0fb7d55ff38bb7fdff98703f73782d6179e76a"
+    },
+    {
+      "path": "notes/Jetson_Day01_ARM部署与共同基准.md",
+      "sha256": "1742f8eca213778e1d281bbdae90142de3192a87d29fb9ea35c02c2b00a4ca64"
+    },
+    {
+      "path": "notes/Jetson_Day02_设备对照与功耗模式.md",
+      "sha256": "f4f273809e20aff7114550a84e76d10312ebf22966912e895cc4b302d6944924"
+    },
+    {
+      "path": "notes/Jetson_Day03_流式时延与前缀KV复用.md",
+      "sha256": "86833d5eb23945e029cb039569234e5328e3d26760bce5b6e2150cae4669da6c"
+    },
+    {
+      "path": "notes/Jetson_Day04_持续服务与ORT部署.md",
+      "sha256": "b89890a6bd6132728456dbe80ed282dc4cf431afc56ba04509623fbdc3851d6b"
+    },
+    {
+      "path": "notes/Jetson_Day05_ORT调优与长输入资源.md",
+      "sha256": "5ca960ab7dc3c5ab0f780227a00b00d80347ffd722ef4c10ab9c6ebf090451f3"
+    },
+    {
+      "path": "notes/Jetson_Day06_KV容量与质量验收.md",
+      "sha256": "39d51f2f38d8e95f98088ff7d3650cabfe1db2d9929d37147d5f7f2444f536e5"
+    },
+    {
+      "path": "notes/README.md",
+      "sha256": "e0f33ffc02c3dd86915f58d4698b86ebe619d053473976db8702a32880e3577b"
+    }
+  ],
+  "root_readme_sha256": "c432803414ebe8a700ff7f77fc695c6fc8f4c6fca2b06d5eb034b88187f8d2d7",
+  "awq_raw_files_preserved": 241,
+  "scope": "Documentation integration and archived-data verification; no new GPU measurements.",
+  "package": "qwen_day01-15_jetson_day01-06.zip"
+}

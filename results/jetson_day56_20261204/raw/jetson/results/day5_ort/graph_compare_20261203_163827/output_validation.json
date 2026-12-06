@@ -1,0 +1,24 @@
+{
+  "all": {
+    "same_prompt": true,
+    "formal_token_matches": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "all_match": true
+  },
+  "off": {
+    "same_prompt": true,
+    "formal_token_matches": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "all_match": true
+  }
+}
