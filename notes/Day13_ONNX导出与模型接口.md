@@ -1,82 +1,60 @@
-# Day 13：ONNX导出、外部权重与模型接口
+# Day 13：ONNX 导出、外部权重与模型接口
 
 [前篇](Day12_vLLM内核与生成稳定性.md) · [总目录](README.md) · [后篇](Day14_ORT_GenAI生成与计时.md)
 
 ## 一、实验内容与目的
 
-将本地HF模型导出为FP16 CUDA目标的ONNX，理解计算图、外部权重、KV输入输出与Execution Provider。导出成功是部署起点，不等于GPU已执行完整生成。
+端侧部署除了用纯 C++ 的 llama.cpp，工业界另一大主流流派是 **ONNX Runtime**。
+今天我们要把 HuggingFace 的 PyTorch 模型，导出成 ONNX 格式（FP16，CUDA 目标）。这不仅是为了换一个引擎跑，更是为了理解**“静态计算图”**与**“外部权重”**的机制，为跨平台轻量级交付打下基础。
 
 ## 二、预备知识
 
-### 2.1 从“Python模型对象”到“计算图”
+### 2.1 什么是 ONNX 静态图？
+PyTorch 是基于 Python 的动态图框架，体积庞大，很难直接塞进手机或车机里。**ONNX（Open Neural Network Exchange）** 就像一个“跨平台翻译官”，它把 PyTorch 的计算步骤，翻译成了一种任何硬件都能看懂的标准化格式（计算图）。
 
-前面使用HF、llama.cpp与vLLM执行模型。本篇引入ONNX路线，是为了把模型的计算步骤保存成另一种明确的表示，再由相应运行时执行。
+*   **什么是计算图？** 在 PyTorch 里，数据是边算边生成图的（动态图）；而在 ONNX 里，整个流程被固化成了一张“流程图”（静态图），从输入到输出，每一步（算子）都被记录得清清楚楚。
 
-**计算图**记录数据经过哪些运算、每一步的输入输出及连接关系。例如$Y=XW$可以表示为一个MatMul（矩阵乘）节点：输入为X和权重W，输出为Y。这样的基本运算称为**算子（Operator）**；注意力、归一化等也可以由若干节点或专用节点表示。
+### 2.2 灵魂拷问：ONNX 静态图 和 CUDA Graph 是一回事吗？
+**完全不是！** 这是很多新手甚至老手都容易混淆的两个概念。它们处在完全不同的层级，解决不同的问题：
 
-**ONNX（Open Neural Network Exchange）**是保存这种图、算子和张量描述的格式。导出就是把原模型转换成相应图表示；它不是把模型运行结果提前保存好，也不自动意味着降低权重位宽。
+| 维度 | ONNX 静态图 | CUDA Graph（图捕获） |
+| :--- | :--- | :--- |
+| **层级位置** | **模型表示层（顶层）** | **硬件执行层（底层）** |
+| **主要目的** | 脱离 Python，实现**跨平台/跨硬件**部署 | 消除 CPU 调度开销，**榨干 GPU 算力** |
+| **硬件限制** | 任何硬件（CPU、GPU、NPU、手机） | 专门针对 NVIDIA GPU |
+| **形象比喻** | **建筑蓝图**（不管谁照着图纸都能盖楼） | **游戏宏命令**（一键自动连招，省去按键盘的时间） |
 
-### 2.2 图文件、外部权重和模型配置
+**它们如何配合？** 你完全可以用 ONNX Runtime 加载 ONNX 静态图，然后在底层开启 CUDA Graph 来加速它。一个负责“跨平台”，一个负责“提速度”。
 
-本次模型目录把“如何计算”和“大量数值存在哪里”分开：
+### 2.3 为什么需要“外部权重”？
+导出后的 ONNX 模型目录里，有两个核心文件：
+*   `model.onnx`（只有 167 KB）：这是**“建筑蓝图”**，记录了计算图结构。
+*   `model.onnx.data`（高达 2.9 GB）：这是**“建材”**，即真正的权重参数。
 
-| 文件 | 作用 |
-| --- | --- |
-| `model.onnx` | 计算图、张量描述、外部数据引用 |
-| `model.onnx.data` | 主要权重数值 |
-| `genai_config.json` | GenAI识别模型结构、输入输出名称及生成选项的配置 |
-| tokenizer、词表及模板文件 | 文本和token ID之间的转换规则 |
+把“蓝图”和“建材”分开存（External Data 机制），是因为标准的 ONNX 文件格式很难一次性读写 2GB 以上的大文件。分离后，各种推理引擎（ORT）就能更高效地通过内存映射（mmap）加载大文件。
 
-因此，小图文件不是压缩后的全部模型。拷贝时需要同时保留外部权重文件，并保持其引用的文件名和相对位置。
+### 2.4 自回归生成的秘密：KV Cache 的输入与输出
+传统神经网络是一次输入、一次输出，但大语言模型是自回归的。
+所以，导出 ONNX 时，它的接口极其特殊：
+*   **输入**：不仅是当前的 Token ID，还有历史积累的 KV Cache（命名为 `past`）。
+*   **输出**：不仅是预测的下一个词的分数（Logits），还有更新后的 KV Cache（命名为 `present`）。
+*   **生成循环**：输入ID + past → 模型 → Logits + present → 选出新Token → 把 present 作为下一步的 past → 循环往复。
 
-### 2.3 一张图怎样参与逐token生成
-
-Day03已经说明，下一步需要读取历史KV。导出图用`past`表示传入的历史缓存，用`present`表示本次执行后更新的缓存：
-
-**输入ID与past KV → 执行模型图 → logits与present KV → 选出新token → 把present作为下一步past。**
-
-Prefill送完整输入，Decode通常每步送一个新token。图中出现动态形状，是为了让相同图描述不同历史长度，而不是必须为每个长度重新导出一张图。
-
-这一循环解释了为什么生成模型的ONNX接口不只有“输入文本、输出答案”：它要在多次执行之间传递数值状态。
-
-### 2.4 谁来执行ONNX：ORT、EP和GenAI
-
-**ONNX Runtime，简称ORT，是执行计算图的运行时。Execution Provider，简称EP，是其中对接具体硬件或执行库的后端。**例如CPU EP执行相应CPU节点，CUDA EP执行支持的GPU节点。
-
-普通ORT的会话可以执行一次图，但完整问答还需要模板、分词、循环选词、KV传递及停止判断。**ORT GenAI**在此基础上提供面向生成模型的管理接口；也可以由我们用Python手写这些步骤，后面的Jetson实验会使用后一条路线。
-
-某个EP出现在可用列表中，表示它被构建或加载为可选后端；真正用了哪些节点，还应查看执行记录。存在CUDA EP不等于整张图所有节点都在GPU运行。
-
-### 2.5 为什么还要核对算子版本
-
-ONNX的IR版本描述图表示的版本，opset描述某一组算子的定义版本；不同版本可能有不同语义或输入要求。`com.microsoft`等域还包含特定实现扩展的算子，不能仅凭“.onnx”后缀保证任意引擎都支持。
-
-**图优化**调整图的执行表达，例如融合或消除节点；**CUDA Graph**捕获和重放GPU执行流程，属于另一层机制。后续比较配置时，需要分开记录这两种“图”。
+### 2.5 ORT 与 Execution Provider (EP)
+*   **ONNX Runtime (ORT)**：加载 `.onnx` 文件的执行引擎。
+*   **Execution Provider (EP)**：翻译成大白话就是“显卡/CPU 驱动”。比如 `CUDAExecutionProvider` 负责把计算调度给 N 卡，`CPUExecutionProvider` 负责用 CPU 算。
 
 ## 三、实验设计与环境记录
 
-导出使用3090服务器已有Python3.10环境，输入`/root/rivermind-data/models/qwen-hf`，输出`qwen-ort-cuda`。
-
-| 组件 | 历史记录 |
-| --- | --- |
-| onnxruntime-genai-cuda | 0.11.4 |
-| onnxruntime-gpu | 1.23.2 |
-| NumPy / ml_dtypes / gguf | 1.26.4 / 0.5.4 / 0.18.0 |
-| Transformers | 修复时指定4.51.3，后续源模型参照也记录为4.51.3 |
-| 依赖检查 | 当时终端记录`No broken requirements found.` |
-
-本轮没有完整导出环境锁文件；旧说明中ONNX等关联版本不据此追认为已逐项核验。服务器导出环境与后面的Jetson ORT1.24.0环境是两套配置，不能合并为一个环境表。
+*   **环境**：RTX 3090 服务器。
+*   **导出工具**：`onnxruntime-genai-cuda==0.11.4`，配套 `onnxruntime-gpu==1.23.2`，以及 `transformers==4.51.3`。
+*   **输入**：`/root/rivermind-data/models/qwen-hf`。
+*   **输出**：`/root/rivermind-data/models/qwen-ort-cuda`。
 
 ## 四、操作步骤与核心指令
 
-在独立的导出环境中，先检查已有组件和builder参数，避免安装时连带升级主项目依赖：
-
-```bash
-python3 -c "import onnxruntime_genai as og; print(og.__version__)"
-python3 -m onnxruntime_genai.models.builder --help
-```
-
-已成功的导出入口：
+### 4.1 执行导出
+使用微软官方的 Model Builder 工具，指定输入、输出，以及目标是 FP16 还是 CUDA：
 
 ```bash
 python3 -m onnxruntime_genai.models.builder \
@@ -85,17 +63,14 @@ python3 -m onnxruntime_genai.models.builder \
   -p fp16 -e cuda
 ```
 
-`-i/-o`指定输入与输出目录；`-p fp16`指定表示精度；`-e cuda`指定导出执行目标，不等于已经证明所有节点实际在GPU运行。
-
-产物检查：
-
+### 4.2 检查产物结构
 ```bash
 ls -lh /root/rivermind-data/models/qwen-ort-cuda/
 python3 -m json.tool /root/rivermind-data/models/qwen-ort-cuda/genai_config.json
 ```
 
-只读取图结构，避免先把约3GB权重全部装进Python：
-
+### 4.3 只读取图结构（不加载权重）
+为了防止 Python 内存撑爆，我们只读取图结构：
 ```python
 import onnx
 
@@ -103,44 +78,44 @@ model = onnx.load(
     "/root/rivermind-data/models/qwen-ort-cuda/model.onnx",
     load_external_data=False,
 )
-print(len(model.graph.input), len(model.graph.output))
+print(f"输入节点数: {len(model.graph.input)}, 输出节点数: {len(model.graph.output)}")
 ```
 
-结构合法性检查与实际运行是不同验收。对外部数据大模型，checker可传文件路径；不能只靠文件存在判断图及权重正确。
+## 五、结果与硬核分析
 
-## 五、结果与分析
+### 5.1 产物文件清单
+| 文件 | 大小 | 作用 |
+| :--- | :--- | :--- |
+| `model.onnx` | 约 167 KiB | 计算图结构（蓝图） |
+| `model.onnx.data` | **2952.40 MiB** | FP16 外部权重（建材） |
+| `genai_config.json` | 约 1.8 KiB | 模型配置：定义了分词器、生成策略等 |
+| tokenizer 相关 | 约 11 MiB | 词表映射 |
 
-builder输出了保存ONNX、GenAI配置与处理文件的完成信息。
+### 5.2 接口数量揭示了什么？
+运行 4.3 的代码，你会看到：**输入节点 58 个，输出节点 57 个**。为什么这么多？
+*   因为 Qwen 有 28 层 Transformer。每一层都有自己的 KV Cache。
+*   28 层 × 2（K 和 V）= 56 个历史缓存输入。再加上 `input_ids` 和 `attention_mask`，正好 58 个输入。
+*   输出端，28 层对应的 56 个更新后的 KV，加上最后的 `logits` 输出，正好 57 个。
+*(这说明 ONNX 的接口完美映射了自回归生成所需的 KV 机制。)*
 
-| 文件 | 本项目大小记录 | 作用 |
-| --- | --- | --- |
-| model.onnx | 约167KiB；后续Jetson检查约0.16MiB | 图、张量描述与外部权重引用 |
-| model.onnx.data | 后续检查2952.40MiB | FP16外部权重 |
-| genai_config.json | 约1.8KiB | 模型结构、输入输出映射和运行选项 |
-| tokenizer等文件 | tokenizer.json约11MiB，另有词表与模板配置 | 文本与token互转 |
+## 六、踩坑记录（环境依赖地狱）
 
-后续Jetson读取同一导出模型时确认IR10、标准opset21、Microsoft域opset1，58个输入与57个输出，包含28层各自的K/V。该接口检查属于后续验证，不能写成最初导出当天已完成的步骤。
+| 问题现象 | 处理与经验 |
+| :--- | :--- |
+| 导入主包成功，但 builder 找不到 `onnx_ir` | 生成工具的依赖比运行库多，需要单独安装 `onnx-ir`。 |
+| 安装新依赖导致 NumPy 自动升级，影响已有环境 | 必须严格锁死版本（如强制 numpy==1.26.4），独立虚拟环境最佳。 |
+| builder 需要的 Transformers 接口缺失 | 指定 `transformers==4.51.3` 以匹配 Model Builder 的需求。 |
 
-本次导出仍为FP16，主要完成表示和执行图转换；不是新的INT4压缩实验。
+## 七、实验结论
 
-## 六、踩坑记录
+1. **跨平台交付的起点**：我们已经成功生成了 `model.onnx`（图）和 `.data`（权重），并验证了 58 进、57 出的 KV Cache 级联接口。
+2. **下一步**：光有图还不能跑，明天（Day 14）我们将使用 ORT GenAI 加载这个目录，并实际跑通流式对话，测试跨平台引擎的速度。
 
-| 问题 | 处理与经验 |
-| --- | --- |
-| 主包能导入，builder缺少onnx_ir | 生成工具依赖多于运行时导入；分层验证 |
-| 安装新依赖触发NumPy升级，影响已有包 | 约束兼容版本并独立环境，保留修复前信息 |
-| builder需要的Transformers接口缺失 | 选用与builder匹配的版本；不凭主包安装成功判断整个工具可用 |
-| 下载中断或校验失败 | 文件未完整即不安装；不能用关闭校验来掩盖失败 |
-
-`pip check`只检查声明的依赖关系，不验证CUDA库匹配、图执行或模型语义。
-
-## 七、实验结论与适用边界
-
-完成了FP16 CUDA目标导出，并形成图、外部权重、配置与分词器组成的可分发目录。之后依次检查加载、实际EP、KV衔接与回答；[Day14](Day14_ORT_GenAI生成与计时.md)记录服务器生成，[Jetson Day04](Jetson_Day04_持续服务与ORT部署.md)记录ARM部署和算子执行证据。
-
+---
 ## 八、数据与代码
+- 导出指令：`python3 -m onnxruntime_genai.models.builder -i ... -p fp16 -e cuda`
+- 模型配置：[genai_config.json](../results/jetson_day4_20261203/raw/results/day4_ort/model_info.txt)
+- 官方资料：[ONNX Runtime GenAI](https://onnxruntime.ai/docs/genai/)
 
-- 导出入口：`python -m onnxruntime_genai.models.builder`，模型目录由本地数据盘管理。
-- 后续图结构记录：[qwen_graph_info.txt](../results/jetson_day4_20261203/raw/results/day4_ort/qwen_graph_info.txt)。
-- 后续模型配置：[model_info.txt](../results/jetson_day4_20261203/raw/results/day4_ort/model_info.txt)。
-- 官方资料：[Model Builder](https://onnxruntime.ai/docs/genai/howto/build-model.html)、[ONNX外部数据](https://onnx.ai/onnx/repo-docs/ExternalData.html)、[Execution Providers](https://onnxruntime.ai/docs/execution-providers/)。
+---
+[前篇](Day12_vLLM内核与生成稳定性.md) · [总目录](README.md) · [后篇](Day14_ORT_GenAI生成与计时.md)

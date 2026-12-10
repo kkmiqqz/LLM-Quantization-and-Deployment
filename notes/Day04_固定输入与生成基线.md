@@ -1,7 +1,5 @@
 # Day 04：固定输入与生成基线
 
-[前篇](Day03_KV缓存与显存测量.md) · [总目录](README.md) · [后篇](Day05_对称与非对称量化.md)
-
 ## 一、实验内容与目的
 
 建立一小组固定提示，保存输入长度、新增输出长度和原始回答，为后续比较提供可追踪的参照。三条提示是功能冒烟集，不是通用能力评测集。
@@ -76,3 +74,6 @@ python3 scripts/hf_generate.py \
 - 固定输入：[prompts.json](../data/prompts.json)。
 - 批量生成：[day04_smoke.py](../scripts/day04_smoke.py)；单条入口：[hf_generate.py](../scripts/hf_generate.py)。
 - 原始回答：[hf_smoke.jsonl](../results/hf_smoke.jsonl)。
+
+---
+[前篇](Day03_KV缓存与显存测量.md) · [总目录](README.md) · [后篇](Day05_对称与非对称量化.md)
